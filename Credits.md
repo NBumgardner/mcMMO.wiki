@@ -18,7 +18,7 @@ The mcMMO project was started by nossr50 but is currently maintained by the mcMM
 
 ***
 
-### Past members of the mcMMO Dev team
+### Previous members of the mcMMO Dev team
 _'Palmam qui meruit ferat'_
 
 [![nossr50](http://www.gravatar.com/avatar/f2ee41eedfd645fb4a3a2c8f6cb1b18c.png)]
