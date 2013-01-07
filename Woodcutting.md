@@ -1,3 +1,6 @@
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
 Woodcutting is, well, the simple act of cutting wood from trees.
 Active Abilities
 
