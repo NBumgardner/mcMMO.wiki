@@ -7,12 +7,14 @@ Find out more about these skills here:
 * [[Herbalism|herbalism]]
 * [[Fishing|fishing]]
 * [[Excavation|excavation]]
+
 ### Combat:
 * [[Unarmed|unarmed]]
 * [[Archery|archery]]
 * [[Swords|swords]]
 * [[Axes|axes]]
 * [[Taming|taming]]
+
 ### Miscellaneous:
 * [[Repair|repair]]
 * [[Acrobatics|acrobatics]]
