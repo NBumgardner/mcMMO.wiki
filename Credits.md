@@ -1,3 +1,6 @@
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
 ### Who made mcMMO?
 The mcMMO project was started by nossr50 but is currently maintained by the mcMMO Dev-team.
 
