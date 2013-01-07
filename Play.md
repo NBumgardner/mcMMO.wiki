@@ -1,0 +1,5 @@
+### What is mcMMO?
+mcMMO is an open source plugin for the Minecraft multiplayer server mod Bukkit that was founded by Nossr50. This plugin allows for an RPG-like experience to exist in the world of Minecraft complete with experience points, special powers, parties, PvP and more!
+
+### What are all the skills?
+Find out more about the skills [[here|skills]].
