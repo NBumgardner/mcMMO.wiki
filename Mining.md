@@ -1,3 +1,6 @@
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
 ## Active Abilities
 
 ### Super Breaker
@@ -53,6 +56,5 @@ Experience Table
 </tbody>
 </table>
 These are the default values, which can be altered in the configuration file.
-
 
 
