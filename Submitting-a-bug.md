@@ -16,3 +16,5 @@ Hello,
 I'm having some trouble getting X, Y, and Z to work with mcMMO. I'm doing A and I expect to see B, but instead I get C.
 ### mcMMO Version and CraftBukkit version
 My mcMMO version is 1.3.13-1089 and my CraftBukkit version is 1.4.6-R0.3-b2586.
+### My permissions file and configs
+Here are my permissions and config files posted on pastie.org 
