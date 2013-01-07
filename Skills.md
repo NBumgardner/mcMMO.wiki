@@ -2,17 +2,17 @@ McMMO's main function is to incorporate an RPG-like skill system that players wi
 
 Find out more about these skills here:
 ### Gathering:
-[[Mining|mining]]
-[[Woodcutting|woodcutting]]
-[[Herbalism|herbalism]]
-[[Fishing|fishing]]
-[[Excavation|excavation]]
+* [[Mining|mining]]
+* [[Woodcutting|woodcutting]]
+* [[Herbalism|herbalism]]
+* [[Fishing|fishing]]
+* [[Excavation|excavation]]
 ### Combat:
-[[Unarmed|unarmed]]
-[[Archery|archery]]
-[[Swords|swords]]
-[[Axes|axes]]
-[[Taming|taming]]
+* [[Unarmed|unarmed]]
+* [[Archery|archery]]
+* [[Swords|swords]]
+* [[Axes|axes]]
+* [[Taming|taming]]
 ### Miscellaneous:
-[[Repair|repair]]
-[[Acrobatics|acrobatics]]
+* [[Repair|repair]]
+* [[Acrobatics|acrobatics]]
