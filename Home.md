@@ -1,4 +1,4 @@
-This wiki is still under construction. If you want to help out, please send an email to TfT_02.
+This wiki is still under construction. If you want to help out, please send an email to @TfT-02.
 # Welcome to the mcMMO wiki!
 
 
