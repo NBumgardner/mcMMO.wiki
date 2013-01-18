@@ -1,0 +1,17 @@
+Please read this if you have a question, it might have been answered before.
+
+## <a name="top" href="#wiki-top">•</a>Index
+1. [When will you update?](#wiki-update)
+1. [How can I disable x?](#wiki-disable)
+1. [How can I change my HUD?](#wiki-change_hud)
+
+## <a name="update" href="#wiki-update">•</a>When will you update mcMMO for CB x.x.x?
+We will have a release build out when we feel it's finished. In the meantime you can use a [dev build](http://ci.mcmmo.info/job/mcMMO/).
+
+## <a name="disable" href="#wiki-disable">•</a>How can  I disable feature X?
+There are two ways of disabling certain features of mcMMO. The first and most used way is by giving users certain permissions, or by giving them certain negative permissions.
+
+You can find a list of all the permission nodes [[here|List Of Permissions]].
+
+## <a name="change_hud" href="#wiki-change_hud">•</a>How can I change my HUD style? (Spoutcraft)
+You can use `/mchud standard`, `/mchud small` or `/mchud retro` to change the HUD style. It is also possible to change your HUD style by pressing the M key. A UI will popup where you can change the HUD style as well.
