@@ -1,6 +1,7 @@
 Here's a big list of every permission node that mcMMO has. For an always up-to-date list, check out the `plugin.yml` [here](https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/plugin.yml)
 
-```permissions:
+```
+permissions:
     mcmmo.*:
         default: false
         description: Implies all mcmmo permissions.
