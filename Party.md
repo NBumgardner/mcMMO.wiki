@@ -1,0 +1,46 @@
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
+This page is about the new party system! Everything you need to know about parties will be written here.
+
+
+##<a name="join" href="#wiki-join">•</a>Join the fun!
+Players used to be able to join other mcMMO's parties through party names, now you join other parties by joining another player.  
+`/party join <player-name>`
+
+##<a name="partycreate" href="#wiki-partycreate">•</a>Checkout your party!
+Players can check the party's status with:  
+`/party`  
+
+##<a name="partycreate" href="#wiki-partycreate">•</a>Create a party!
+Players can create a party by typing:  
+`/party create <party-name> [password]`  
+This new party will be locked by default, this means that other players will not be able to use `/party join <player-name>`.  
+
+##<a name="partyopen" href="#wiki-partyopen">•</a>Set your party to open?
+To allow anyone to join your party members with `/party join <player-name>` set your party to open with:
+`/party unlock`   
+_Command use is limited to the party leader._
+
+##<a name="partyopen" href="#wiki-partyopen">•</a>How can I set my party to invite-only again?
+To prevent anyone from joining your party members with `/party join <player-name>` set your party to invite-only with:  
+`/party lock`   
+_Command use is limited to the party leader._
+
+##<a name="password" href="#wiki-password">•</a>Password protect, locked parties?
+If you don't want to be bothered inviting your friends to your locked party, set a party password with `/party password <password>`. Now other players can join any of the party's members by typing `/party join <player-name> <password>`   
+_Command use is limited to the party leader._
+
+##<a name="owner" href="#wiki-owner">•</a>Transfer ownership?
+Set a new party leader with:   
+`/party owner <player-name>`    
+_Command use is limited to the party leader._
+
+##<a name="leave" href="#wiki-leave">•</a>Leave a party?
+Leave the current party with:   
+`/party quit` or `/party leave` or `/party q`   
+If you were the party leader, leadership will be automatically transferred to another online party member.
+
+##<a name="disband" href="#wiki-disband">•</a>Get rid of all the fun!
+If you're sick of your party and you want to get rid of it, use `/party disband` to instantly kick all members and delete the party.   
+_Command use is limited to the party leader._
