@@ -134,6 +134,7 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
             mcmmo.perks.lucky.herbalism: true
             mcmmo.perks.lucky.mining: true
             mcmmo.perks.lucky.repair: true
+            mcmmo.perks.lucky.smelting: true
             mcmmo.perks.lucky.swords: true
             mcmmo.perks.lucky.taming: true
             mcmmo.perks.lucky.unarmed: true
@@ -162,6 +163,9 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
     mcmmo.perks.lucky.repair:
         default: false
         description: Gives Repair abilities & skills a 33.3% better chance to activate.
+    mcmmo.perks.lucky.smelting:
+        default: false
+        description: Gives Smelting abilities & skills a 33.3% better chance to activate.
     mcmmo.perks.lucky.swords:
         default: false
         description: Gives Swords abilities & skills a 33.3% better chance to activate.
@@ -238,6 +242,7 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
             mcmmo.ability.axes.all: true
             mcmmo.ability.acrobatics.all: true
             mcmmo.ability.blastmining.all: true
+            mcmmo.ability.smelting.all: true
     mcmmo.ability.taming.*:
         description: Allows access to all Taming abilities
         children:
@@ -423,6 +428,7 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
             mcmmo.ability.herbalism.greenthumbpotatoes: true
             mcmmo.ability.herbalism.greenthumbnetherwart: true
             mcmmo.ability.herbalism.farmersdiet: true
+            mcmmo.ability.herbalism.hylianluck: true
     mcmmo.ability.herbalism.doubledrops:
         description: Allows double drop chance from Herbalism
     mcmmo.ability.herbalism.greenterra:
@@ -441,6 +447,8 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
         description: Allows access to the Green Thumb ability for netherwart
     mcmmo.ability.herbalism.farmersdiet:
         description: Allows access to the Farmer's Diet ability
+    mcmmo.ability.herbalism.hylianluck:
+        description: Allows access to the Hylian Luck ability
     mcmmo.ability.excavation.*:
         description: Allows access to all Excavation abilities
         children:
@@ -524,6 +532,25 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
         description: Allows access to the Demolitions Expertise ability
     mcmmo.ability.blastmining.detonate:
         description: Allows for remote TNT detonation
+    mcmmo.ability.smelting.*:
+        description: Allows access to all Smelting abilities
+        children:
+            mcmmo.ability.smelting.all: true
+    mcmmo.ability.smelting.all:
+        description: Allows access to all Smelting abilities
+        children:
+            mcmmo.ability.smelting.fluxmining: true
+            mcmmo.ability.smelting.fuelefficiency: true
+            mcmmo.ability.smelting.secondsmelt: true
+            mcmmo.ability.smelting.vanillaxpboost: true
+    mcmmo.ability.smelting.fluxmining:
+        description: Allows access to the Flux Mining ability
+    mcmmo.ability.smelting.fuelefficiency:
+        description: Allows access to the Fuel Efficiency ability
+    mcmmo.ability.smelting.secondsmelt:
+        description: Allows access to the Second Smelt ability
+    mcmmo.ability.smelting.vanillaxpboost:
+        description: Allows vanilla XP boost from Smelting
     mcmmo.item.*:
         description: Implies all mcmmo.item permissions
         children:
@@ -546,15 +573,30 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
             mcmmo.commands.ability: true  
             mcmmo.commands.ptp: true 
             mcmmo.commands.inspect: true 
-            mcmmo.commands.party: true 
+            mcmmo.commands.party.all: true 
     mcmmo.commands.ability:
         description: Allows access to the mcability command
     mcmmo.commands.ptp:
         description: Allows access to the ptp command
     mcmmo.commands.inspect:
         description: Allows access to the inspect command
-    mcmmo.commands.party:
-        description: Allows acces to the party command
+    mcmmo.commands.party.all:
+        description: Implies all mcmmo.commands.party permissions.
+        children:
+            mcmmo.commands.party: true 
+            mcmmo.commands.party.join: true 
+            mcmmo.commands.party.create: true 
+            mcmmo.commands.party.quit: true 
+            mcmmo.commands.party.expshare: true 
+            mcmmo.commands.party.itemshare: true 
+            mcmmo.commands.party.accept: true 
+            mcmmo.commands.party.invite: true 
+            mcmmo.commands.party.kick: true 
+            mcmmo.commands.party.disband: true 
+            mcmmo.commands.party.owner: true 
+            mcmmo.commands.party.lock: true 
+            mcmmo.commands.party.unlock: true 
+            mcmmo.commands.party.password: true 
     mcmmo.chat.*:
         description: Implies all mcmmo.chat permissions. (Warning, contains adminchat)
         children:
@@ -587,6 +629,7 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
             mcmmo.skills.swords: true 
             mcmmo.skills.axes: true 
             mcmmo.skills.acrobatics: true
+            mcmmo.skills.smelting: true
     mcmmo.skills.fishing:
         description: Allows access to the Fishing skill
     mcmmo.skills.taming:
@@ -611,6 +654,8 @@ Here's a big list of every permission node that mcMMO has. For an always up-to-d
         description: Allows access to the Axes skill
     mcmmo.skills.acrobatics:
         description: Allows access to the Acrobatics skill
+    mcmmo.skills.smelting:
+        description: Allows access to the Smelting skill
     mcmmo.skillreset:
         description: Allow reset of skill levels
 ```
