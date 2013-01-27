@@ -22,7 +22,7 @@ To allow anyone to join your party members with `/party join <player-name>` set 
 `/party unlock`   
 _Command use is limited to the party leader._
 
-##<a name="partyopen" href="#wiki-partyopen">•</a>How can I set my party to invite-only again?
+##<a name="partyopen" href="#wiki-partyopen">•</a>How can I set my party to invite-only?
 To prevent anyone from joining your party members with `/party join <player-name>` set your party to invite-only with:  
 `/party lock`   
 _Command use is limited to the party leader._
@@ -34,6 +34,11 @@ _Command use is limited to the party leader._
 ##<a name="owner" href="#wiki-owner">•</a>Transfer ownership?
 Set a new party leader with:   
 `/party owner <player-name>`    
+_Command use is limited to the party leader._
+
+##<a name="rename" href="#wiki-rename">•</a>Rename your party!
+Set a new party name with:   
+`/party rename <new-party-name>`    
 _Command use is limited to the party leader._
 
 ##<a name="leave" href="#wiki-leave">•</a>Leave a party?
