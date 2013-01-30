@@ -12,6 +12,12 @@ Players used to be able to join other mcMMO's parties through party names, now y
 Players can check the party's status with:  
 `/party`  
 
+##<a name="expshare" href="#wiki-expshare">•</a>Sharing is caring!
+Players can now share XP with their other party members. Use `/party expshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
+
+**Greedy? Disable XP sharing:**  
+`/party expshare none` Will disable party XP sharing.    
+
 ##<a name="partycreate" href="#wiki-partycreate">•</a>Create a party!
 Players can create a party by typing:  
 `/party create <party-name> [password]`  
