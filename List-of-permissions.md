@@ -298,7 +298,7 @@ permissions:
     mcmmo.ability.fishing.magic:
         description: Allows enchanted drops from Fishing
     mcmmo.ability.fishing.fishermansdiet:
-        description: Allows access to the Fishermans's Diet ability
+        description: Allows access to the Fishermans Diet ability
     mcmmo.ability.fishing.vanillaxpboost:
         description: Allows vanilla XP boost from Fishing
     mcmmo.ability.mining.*:
