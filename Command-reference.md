@@ -110,12 +110,15 @@ With the ptp command, you can teleport to your party members.
 
 ## <a name="party" href="#wiki-party">•</a>party Command
 #### Description:
-Create/join a party.   
+Manage your party.   
 #### Usage:
-`/party <party-name> <password>`  Create/join a party  
+`/party`  Check party information.  
+`/party create <party-name> <password>`  Create a party  
+`/party join <player> <password>`  Join a players party  
 `/party password <password>` Set a password for the party you currently own  
 `/party kick <player-name>` Kick a player from the party.  
 `/party owner <player-name>` Set a player as the party owner  
+`/party expshare [none/equal]` Set the party share mode.  
 `/party lock` Lock the party  
 `/party unlock` Unlock the party  
 `/party q` Quit the party you're currently in.  
