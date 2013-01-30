@@ -11,10 +11,11 @@ permissions:
         default: false
         description: Implies all mcmmo permissions.
         children:
+            mcmmo.bypass.all: true
+            mcmmo.commands.all: true
             mcmmo.defaults: true
             mcmmo.defaultsop: true
             mcmmo.perks.all: true
-            mcmmo.bypass.all: true
     mcmmo.defaults:
         default: true
         description: mcmmo permisions that default to true
@@ -22,7 +23,7 @@ permissions:
             mcmmo.ability.all: true 
             mcmmo.item.all: true   
             mcmmo.motd: true 
-            mcmmo.commands.all: true 
+            mcmmo.commands.defaults: true 
             mcmmo.chat.partychat: true 
             mcmmo.skills.all: true
     mcmmo.defaultsop:
@@ -33,7 +34,10 @@ permissions:
             mcmmo.admin: true
             mcmmo.tools.all: true
     mcmmo.admin:
-        description: Allows access to mmoupdate and other sensitive commands
+        default: false
+        description: Implies access to everything in mcMMO
+        children:
+            mcmmo.all: true
     mcmmo.perks.*:
         default: false
         description: implies access to all mcmmo perks
@@ -286,6 +290,7 @@ permissions:
             mcmmo.ability.fishing.treasures: true
             mcmmo.ability.fishing.magic: true
             mcmmo.ability.fishing.fishermansdiet: true
+            mcmmo.ability.fishing.vanillaxpboost: true
     mcmmo.ability.fishing.shakemob:
         description: Allows access to the Shake Mob ability
     mcmmo.ability.fishing.treasures:
@@ -294,6 +299,8 @@ permissions:
         description: Allows enchanted drops from Fishing
     mcmmo.ability.fishing.fishermansdiet:
         description: Allows access to the Fishermans's Diet ability
+    mcmmo.ability.fishing.vanillaxpboost:
+        description: Allows vanilla XP boost from Fishing
     mcmmo.ability.mining.*:
         description: Allows access to all Mining abilities
         children:
@@ -571,33 +578,229 @@ permissions:
     mcmmo.commands.all:
         description: Implies all mcmmo.commands permissions.
         children:
-            mcmmo.commands.ability: true  
-            mcmmo.commands.ptp: true 
-            mcmmo.commands.inspect: true 
-            mcmmo.commands.party.all: true 
+            mcmmo.commands.addlevels: true
+            mcmmo.commands.addlevels.others: true
+            mcmmo.commands.addxp: true
+            mcmmo.commands.addxp.others: true
+            mcmmo.commands.defaults: true
+            mcmmo.commands.inspect.far: true
+            mcmmo.commands.inspect.offline: true
+            mcmmo.commands.mmoedit: true
+            mcmmo.commands.mmoedit.others: true
+            mcmmo.commands.mmoupdate: true
+            mcmmo.commands.skillreset.all: true
+            mcmmo.commands.xprate: true
+    mcmmo.commands.defaults:
+        description: Implies all default mcmmo.commands permissions.
+        children:
+            mcmmo.commands.ability: true
+            mcmmo.commands.inspect: true
+            mcmmo.commands.mcstats: true
+            mcmmo.commands.party.all: true
+            mcmmo.commands.ptp: true
     mcmmo.commands.ability:
         description: Allows access to the mcability command
-    mcmmo.commands.ptp:
-        description: Allows access to the ptp command
+    mcmmo.commands.addlevels:
+        description: Allows access to the addlevels command
+    mcmmo.commands.addlevels.others:
+        description: Allows access to the addlevels command for other players
+    mcmmo.commands.addxp:
+        description: Allows access to the addxp command
+    mcmmo.commands.addxp.others:
+        description: Allows access to the addxp command for other players
+    mcmmo.commands.inspect.*:
+        description: Implies access to all mcmmo.commands.inspect permissions
+        children:
+            mcmmo.commands.inspect.all: true
+    mcmmo.commands.inspect.all:
+        description: Implies access to all mcmmo.commands.inspect permissions
+        children:
+            mcmmo.commands.inspect: true
+            mcmmo.commands.inspect.far: true
+            mcmmo.commands.inspect.offline: true
     mcmmo.commands.inspect:
         description: Allows access to the inspect command
-    mcmmo.commands.party.all:
-        description: Implies all mcmmo.commands.party permissions.
+    mcmmo.commands.inspect.far:
+        description: Allows access to the inspect command for far players
+    mcmmo.commands.inspect.offline:
+        description: Allows access to the inspect command for offline players
+    mcmmo.commands.mmoedit:
+        description: Allows access to the mmoedit command
+    mcmmo.commands.mmoedit.others:
+        description: Allows access to the mmoedit command for other players
+    mcmmo.commands.mmoupdate:
+        description: Allows access to the mmoupdate command
+    mcmmo.commands.party.*:
+        description: Implies access to all mcmmo.commands.party permissions.
         children:
-            mcmmo.commands.party: true 
-            mcmmo.commands.party.join: true 
-            mcmmo.commands.party.create: true 
-            mcmmo.commands.party.quit: true 
-            mcmmo.commands.party.expshare: true 
-            mcmmo.commands.party.itemshare: true 
-            mcmmo.commands.party.accept: true 
-            mcmmo.commands.party.invite: true 
-            mcmmo.commands.party.kick: true 
-            mcmmo.commands.party.disband: true 
-            mcmmo.commands.party.owner: true 
-            mcmmo.commands.party.lock: true 
-            mcmmo.commands.party.unlock: true 
-            mcmmo.commands.party.password: true 
+            mcmmo.commands.party.all: true
+    mcmmo.commands.party.all:
+        description: Implies access to all mcmmo.commands.party permissions.
+        children:
+            mcmmo.commands.party: true
+            mcmmo.commands.party.accept: true
+            mcmmo.commands.party.create: true
+            mcmmo.commands.party.disband: true
+            mcmmo.commands.party.expshare: true
+            mcmmo.commands.party.invite: true
+            mcmmo.commands.party.itemshare: true
+            mcmmo.commands.party.join: true
+            mcmmo.commands.party.kick: true
+            mcmmo.commands.party.lock: true
+            mcmmo.commands.party.owner: true
+            mcmmo.commands.party.password: true
+            mcmmo.commands.party.quit: true
+            mcmmo.commands.party.rename: true
+            mcmmo.commands.party.unlock: true
+    mcmmo.commands.party:
+        description: Allows access to the party command
+    mcmmo.commands.party.accept:
+        description: Allows access to the party accept command
+    mcmmo.commands.party.create:
+        description: Allows access to the party create command
+    mcmmo.commands.party.disband:
+        description: Allows access to the party disband command
+    mcmmo.commands.party.expshare:
+        description: Allows access to the party expshare command
+    mcmmo.commands.party.invite:
+        description: Allows access to the party invite command
+    mcmmo.commands.party.itemshare:
+        description: Allows access to the party itemshare command
+    mcmmo.commands.party.join:
+        description: Allows access to the party join command
+    mcmmo.commands.party.kick:
+        description: Allows access to the party kick command
+    mcmmo.commands.party.lock:
+        description: Allows access to the party lock command
+    mcmmo.commands.party.owner:
+        description: Allows access to the party owner command
+    mcmmo.commands.party.password:
+        description: Allows access to the party password command
+    mcmmo.commands.party.quit:
+        description: Allows access to the party quit command
+    mcmmo.commands.party.rename:
+        description: Allows access to the party rename command
+    mcmmo.commands.party.unlock:
+        description: Allows access to the party unlock command
+    mcmmo.commands.ptp:
+        description: Allows access to the ptp command
+    mcmmo.commands.skillreset.*:
+        description: Implies access to all mcmmo.commands.skillreset permissions
+        children:
+            mcmmo.commands.skillreset.all: true
+    mcmmo.commands.skillreset.all:
+        description: Implies access to all mcmmo.commands.skillreset permissions
+        children:
+            mcmmo.commands.skillreset: true
+            mcmmo.commands.skillreset.acrobatics: true
+            mcmmo.commands.skillreset.archery: true
+            mcmmo.commands.skillreset.axes: true
+            mcmmo.commands.skillreset.excavation: true
+            mcmmo.commands.skillreset.fishing: true
+            mcmmo.commands.skillreset.herbalism: true
+            mcmmo.commands.skillreset.mining: true
+            mcmmo.commands.skillreset.others.all: true
+            mcmmo.commands.skillreset.repair: true
+            mcmmo.commands.skillreset.smelting: true
+            mcmmo.commands.skillreset.swords: true
+            mcmmo.commands.skillreset.taming: true
+            mcmmo.commands.skillreset.unarmed: true
+            mcmmo.commands.skillreset.woodcutting: true
+    mcmmo.commands.skillreset:
+        description: Allows access to the skillreset command
+    mcmmo.commands.skillreset.acrobatics:
+        description: Allows access to the skillreset command for acrobatics
+    mcmmo.commands.skillreset.archery:
+        description: Allows access to the skillreset command for archery
+    mcmmo.commands.skillreset.axes:
+        description: Allows access to the skillreset command for axes
+    mcmmo.commands.skillreset.excavation:
+        description: Allows access to the skillreset command for excavation
+    mcmmo.commands.skillreset.fishing:
+        description: Allows access to the skillreset command for fishing
+    mcmmo.commands.skillreset.herbalism:
+        description: Allows access to the skillreset command for herbalism
+    mcmmo.commands.skillreset.mining:
+        description: Allows access to the skillreset command for mining
+    mcmmo.commands.skillreset.others.*:
+        description: Implies access to all mcmmo.commands.skillreset.others permissions
+        children:
+            mcmmo.commands.skillreset.others.all: true
+    mcmmo.commands.skillreset.others.all:
+        description: Implies access to all mcmmo.commands.skillreset.others permissions
+        children:
+            mcmmo.commands.skillreset.others: true
+            mcmmo.commands.skillreset.others.acrobatics: true
+            mcmmo.commands.skillreset.others.archery: true
+            mcmmo.commands.skillreset.others.axes: true
+            mcmmo.commands.skillreset.others.excavation: true
+            mcmmo.commands.skillreset.others.fishing: true
+            mcmmo.commands.skillreset.others.herbalism: true
+            mcmmo.commands.skillreset.others.mining: true
+            mcmmo.commands.skillreset.others.repair: true
+            mcmmo.commands.skillreset.others.smelting: true
+            mcmmo.commands.skillreset.others.swords: true
+            mcmmo.commands.skillreset.others.taming: true
+            mcmmo.commands.skillreset.others.unarmed: true
+            mcmmo.commands.skillreset.others.woodcutting: true
+    mcmmo.commands.skillreset.others:
+        description: Allows access to the skillreset command for other players
+    mcmmo.commands.skillreset.others.acrobatics:
+        description: Allows access to the skillreset command for acrobatics for other players
+    mcmmo.commands.skillreset.others.archery:
+        description: Allows access to the skillreset command for archery for other players
+    mcmmo.commands.skillreset.others.axes:
+        description: Allows access to the skillreset command for axes for other players
+    mcmmo.commands.skillreset.others.excavation:
+        description: Allows access to the skillreset command for excavation for other players
+    mcmmo.commands.skillreset.others.fishing:
+        description: Allows access to the skillreset command for fishing for other players
+    mcmmo.commands.skillreset.others.herbalism:
+        description: Allows access to the skillreset command for herbalism for other players
+    mcmmo.commands.skillreset.others.mining:
+        description: Allows access to the skillreset command for mining for other players
+    mcmmo.commands.skillreset.others.repair:
+        description: Allows access to the skillreset command for repair for other players
+    mcmmo.commands.skillreset.others.smelting:
+        description: Allows access to the skillreset command for smelting for other players
+    mcmmo.commands.skillreset.others.swords:
+        description: Allows access to the skillreset command for swords for other players
+    mcmmo.commands.skillreset.others.taming:
+        description: Allows access to the skillreset command for taming for other players
+    mcmmo.commands.skillreset.others.unarmed:
+        description: Allows access to the skillreset command for unarmed for other players
+    mcmmo.commands.skillreset.others.woodcutting:
+        description: Allows access to the skillreset command for woodcutting for other players
+    mcmmo.commands.skillreset.mining:
+        description: Allows access to the skillreset command for mining
+    mcmmo.commands.skillreset.repair:
+        description: Allows access to the skillreset command for repair
+    mcmmo.commands.skillreset.smelting:
+        description: Allows access to the skillreset command for smelting
+    mcmmo.commands.skillreset.swords:
+        description: Allows access to the skillreset command for swords
+    mcmmo.commands.skillreset.taming:
+        description: Allows access to the skillreset command for taming
+    mcmmo.commands.skillreset.unarmed:
+        description: Allows access to the skillreset command for unarmed
+    mcmmo.commands.skillreset.woodcutting:
+        description: Allows access to the skillreset command for woodcutting
+    mcmmo.commands.xprate.*:
+        description: Implies access to all mcmmo.commands.inspect permissions
+        children:
+            mcmmo.commands.xprate.all: true
+    mcmmo.commands.xprate.all:
+        description: Implies access to all mcmmo.commands.inspect permissions
+        children:
+            mcmmo.commands.xprate: true
+            mcmmo.commands.xprate.reset: true
+            mcmmo.commands.xprate.set: true
+    mcmmo.commands.xprate:
+        description: Allows access to the xprate command
+    mcmmo.commands.xprate.reset:
+        description: Allows access to the xprate reset command
+    mcmmo.commands.xprate.set:
+        description: Allows access to the xprate command to control xp events
     mcmmo.chat.*:
         description: Implies all mcmmo.chat permissions. (Warning, contains adminchat)
         children:
