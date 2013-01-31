@@ -3,9 +3,13 @@
 ---
 ### Who made mcMMO?
 The mcMMO project was started by nossr50 but is currently maintained by the mcMMO Dev-team.
+_'Palmam qui meruit ferat'_
 
+[![nossr50](http://www.gravatar.com/avatar/f2ee41eedfd645fb4a3a2c8f6cb1b18c.png)]
+(http://dev.bukkit.org/profiles/nossr50/)   
+**nossr50**
 
-### Who are in the mcMMO dev team?
+### Who are the current members of the mcMMO dev team?
 [![gmcferrin](http://www.gravatar.com/avatar/b64c52daf25d206b27650788b5813b7b.png)]
 (http://dev.bukkit.org/profiles/gmcferrin/)    
 **gmcferrin**
@@ -18,7 +22,6 @@ The mcMMO project was started by nossr50 but is currently maintained by the mcMM
 (http://dev.bukkit.org/profiles/Glitchfinder/)   
 **Glitchfinder**
 
-
 [![TfT_02](http://www.gravatar.com/avatar/b8914f9970e1f6ffd5281ce4770e20a7.png)](http://dev.bukkit.org/profiles/TfT_02/)    
 **TfT_02**
 
@@ -26,16 +29,9 @@ The mcMMO project was started by nossr50 but is currently maintained by the mcMM
 (http://dev.bukkit.org/profiles/TOOTHPlCK1/)     
 **t00thpick1**
 
-
-***
-
-### Previous members of the mcMMO Dev team:
-_'Palmam qui meruit ferat'_
-
-[![nossr50](http://www.gravatar.com/avatar/f2ee41eedfd645fb4a3a2c8f6cb1b18c.png)]
-(http://dev.bukkit.org/profiles/nossr50/)   
-**nossr50**
-
 [![NuclearW](http://www.gravatar.com/avatar/90926bdcf1c8a75918df5ea5fa801ce6.png)]
 (http://dev.bukkit.org/profiles/NuclearW/)    
 **NuclearW**
+***
+
+
