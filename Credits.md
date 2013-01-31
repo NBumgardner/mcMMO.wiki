@@ -2,12 +2,14 @@
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
 ### Who made mcMMO?
-The mcMMO project was started by nossr50 but is currently maintained by the mcMMO Dev-team.
+The mcMMO project was started by nossr50 but is currently maintained by the mcMMO Dev-team.  
 _'Palmam qui meruit ferat'_
 
 [![nossr50](http://www.gravatar.com/avatar/f2ee41eedfd645fb4a3a2c8f6cb1b18c.png)]
 (http://dev.bukkit.org/profiles/nossr50/)   
 **nossr50**
+
+***
 
 ### Who are the current members of the mcMMO dev team?
 [![gmcferrin](http://www.gravatar.com/avatar/b64c52daf25d206b27650788b5813b7b.png)]
@@ -32,6 +34,3 @@ _'Palmam qui meruit ferat'_
 [![NuclearW](http://www.gravatar.com/avatar/90926bdcf1c8a75918df5ea5fa801ce6.png)]
 (http://dev.bukkit.org/profiles/NuclearW/)    
 **NuclearW**
-***
-
-
