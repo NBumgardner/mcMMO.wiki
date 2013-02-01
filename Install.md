@@ -22,7 +22,6 @@ We highly recommend a permissions plugin. Here is a list of a few permission plu
  - [PermissionsBukkit](http://dev.bukkit.org/server-mods/permbukkit/)
  - [bPerms](http://dev.bukkit.org/server-mods/bpermissions/)
  - [GroupManager](http://dev.bukkit.org/server-mods/groupmanager/)
- - [PEX](http://dev.bukkit.org/server-mods/permissionsex/)
  - [Privileges](http://dev.bukkit.org/server-mods/privileges/)
 
 If you want to know how to setup permissions with mcMMO, [click here](Permissions).
