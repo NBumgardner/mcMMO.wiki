@@ -1,0 +1,240 @@
+This list covers every permission explicitly or implicitly used by mcMMO. Within, you will find detailed explanations of each permissions' effects, as well as a list of permissions with children, and what those children are. Each list is in fully alphabetical order, which should allow for easy perusal.
+
+==A Note on PermissionsEx==
+While mcMMO will work with PermissionsEx, we would like to note that we do not support its use. More specifically, we do not support the use of any permissions with an asterisk (the * character) in them. This is due to how PermissionsEx treats such permissions. If you use that character, it has the alarming tendency to treat any child permission as automatically inherited by that parent, regardless of whether or not you have subsequently denied that child permission. Note that while we have explicitly defined permissions with * characters in them, these permissions all inherit a related permission that replaces the asterisk with the word all. If you are using PermissionsEx, we highly recommend that if you must use such a permission, you use the ones that end in .all rather than the ones that end with an asterisk. This will not trigger the same effect, and will thus allow you to properly deny any child permissions you do not want players to have access to.
+
+==Base Permissions==
+These permission nodes are used to determine whether or not a player has access to specific features of mcMMO. While some of these permissions may have children, they are all explicitly checked by some part of the plugin. Further, parent permissions will be covered by another section.
+
+|=Permission Node|=Default|=Effect|
+|{{{mcmmo.ability.acrobatics.dodge}}}|Everyone|Allows access to the acrobatics ability [[Dodge|Acrobatics]].|
+|{{{mcmmo.ability.acrobatics.gracefulroll}}}|Everyone|Allows access to the acrobatics ability [[Graceful Roll|Acrobatics]].|
+|{{{mcmmo.ability.acrobatics.roll}}}|Everyone|Allows access to the acrobatics ability [[Roll|Acrobatics]].|
+|{{{mcmmo.ability.archery.bonusdamage}}}|Everyone|Allows access to the archery ability [[Skill Shot|Archery]].|
+|{{{mcmmo.ability.archery.daze}}}|Everyone|Allows access to the archery ability [[Daze|Archery]].|
+|{{{mcmmo.ability.archery.trackarrows}}}|Everyone|Allows access to the archery ability [[Arrow Retrieval|Archery]].|
+|{{{mcmmo.ability.axes.bonusdamage}}}|Everyone|Allows access to the axes ability [[Axe Mastery|Axes]].|
+|{{{mcmmo.ability.axes.criticalhit}}}|Everyone|Allows access to the axes ability [[Critical Strikes|Axes]].|
+|{{{mcmmo.ability.axes.greaterimpact}}}|Everyone|Allows access to the axes ability [[Greater Impact|Axes]].|
+|{{{mcmmo.ability.axes.impact}}}|Everyone|Allows access to the axes ability [[Armor Impact|Axes]].|
+|{{{mcmmo.ability.axes.skullsplitter}}}|Everyone|Allows access to the axes ability [[Skull Splitter|Axes]].|
+|{{{mcmmo.ability.excavation.gigadrillbreaker}}}|Everyone|Allows access to the excavation ability [[Giga Drill Breaker|Excavation]].|
+|{{{mcmmo.ability.excavation.treasures}}}|Everyone|Allows access to the excavation ability [[Treasure Hunter|Excavation]].|
+|{{{mcmmo.ability.fishing.fishermansdiet}}}|Everyone|Allows access to the fishing ability [[Fisherman's Diet|Fishing]].|
+|{{{mcmmo.ability.fishing.magic}}}|Everyone|Allows access to the fishing ability [[Magic Hunter|Fishing]]. Has no effect if the player does not have access to the fishing ability [[Treasure Hunter|Fishing]].|
+|{{{mcmmo.ability.fishing.shakemob}}}|Everyone|Allows access to the fishing ability [[Shake|Fishing]].|
+|{{{mcmmo.ability.fishing.treasures}}}|Everyone|Allows access to the fishing ability [[Treasure Hunter|Fishing]].|
+|{{{mcmmo.ability.fishing.vanillaxpboost}}}|Everyone|Allows players to gain enchanting experience from fishing.|
+|{{{mcmmo.ability.herbalism.doubledrops}}}|Everyone|Allows access to the herbalism ability [[Double Drops|Herbalism]].|
+|{{{mcmmo.ability.herbalism.farmersdiet}}}|Everyone|Allows access to the herbalism ability [[Farmer's Diet|Herbalism]].|
+|{{{mcmmo.ability.herbalism.greenterra}}}|Everyone|Allows access to the herbalism ability [[Green Terra|Herbalism]].|
+|{{{mcmmo.ability.herbalism.greenthumbblocks}}}|Everyone|Allows access to the herbalism ability [[Green Thumb|Herbalism]] for carrots.|
+|{{{mcmmo.ability.herbalism.greenthumbcarrots}}}|Everyone|Allows access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.|
+|{{{mcmmo.ability.herbalism.greenthumbcocoa}}}|Everyone|Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cocoa.|
+|{{{mcmmo.ability.herbalism.greenthumbnetherwart}}}|Everyone|Allows access to the herbalism ability [[Green Thumb|Herbalism]] for netherwart.|
+|{{{mcmmo.ability.herbalism.greenthumbpotatoes}}}|Everyone|Allows access to the herbalism ability [[Green Thumb|Herbalism]] for potatoes.|
+|{{{mcmmo.ability.herbalism.greenthumbwheat}}}|Everyone|Allows access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.|
+|{{{mcmmo.ability.herbalism.hylianluck}}}|Everyone|Allows access to the herbalism ability [[Hylian Luck|Herbalism]].|
+|{{{mcmmo.ability.mining.blastmining.biggerbombs}}}|Everyone|Allows access to the mining ability [[Bigger Bombs|Mining]].|
+|{{{mcmmo.ability.mining.blastmining.demolitionsexpertise}}}|Everyone|Allows access to the mining ability [[Demolitions Expertise|Mining]].|
+|{{{mcmmo.ability.mining.blastmining.detonate}}}|Everyone|Allows access to the mining ability [[Blast Mining|Mining]].|
+|{{{mcmmo.ability.mining.doubledrops}}}|Everyone|Allows access to the mining ability [[Double Drops|Mining]].|
+|{{{mcmmo.ability.mining.superbreaker}}}|Everyone|Allows access to the mining ability [[Super Breaker|Mining]].|
+|{{{mcmmo.ability.repair.arcaneforging}}}|Everyone|Allows access to the repair ability [[Arcane Forging|Repair]].|
+|{{{mcmmo.ability.repair.armorrepair}}}|Everyone|Allows players to repair armor. Lack of this permission prevents the repair of any armor, regardless of whether or not the player has the material-based permissions.|
+|{{{mcmmo.ability.repair.diamondrepair}}}|Everyone|Allows players to repair diamond tools and armor.|
+|{{{mcmmo.ability.repair.goldrepair}}}|Everyone|Allows players to repair gold tools and armor.|
+|{{{mcmmo.ability.repair.ironrepair}}}|Everyone|Allows players to repair iron tools and armor.|
+|{{{mcmmo.ability.repair.leatherrepair}}}|Everyone|Allows players to repair leather armor.|
+|{{{mcmmo.ability.repair.othermaterialrepair}}}|Everyone|Allows players to repair items in the mod config with no material, the material other, an invalid material, or a material that does not have a specific permission.|
+|{{{mcmmo.ability.repair.otherrepair}}}|Everyone|Allows players to repair items in the mod config with no type, the type other, an invalid type, or a type aside from tools or armor.|
+|{{{mcmmo.ability.repair.repairbonus}}}|Everyone|Allows access to the repair ability [[Super Repair|Repair]].|
+|{{{mcmmo.ability.repair.repairmastery}}}|Everyone|Allows access to the repair ability [[Repair Mastery|Repair]].|
+|{{{mcmmo.ability.repair.salvage}}}|Everyone|Allows access to the repair ability [[Salvage|Repair]].|
+|{{{mcmmo.ability.repair.stonerepair}}}|Everyone|Allows players to repair stone tools.|
+|{{{mcmmo.ability.repair.stringrepair}}}|Everyone|Allows players to repair bows and fishing rods.|
+|{{{mcmmo.ability.repair.toolrepair}}}|Everyone|Allows players to repair tools. Lack of this permission prevents the repair of any tool, regardless of whether or not the player has the material-based permissions.|
+|{{{mcmmo.ability.repair.woodrepair}}}|Everyone|Allows players to repair wood tools.|
+|{{{mcmmo.ability.smelting.fluxmining}}}|Everyone|Allows access to the smelting ability [[Flux Mining|Smelting]].|
+|{{{mcmmo.ability.smelting.fuelefficiency}}}|Everyone|Allows access to the smelting ability [[Fuel Efficiency|Smelting]].|
+|{{{mcmmo.ability.smelting.secondsmelt}}}|Everyone|Allows access to the smelting ability [[Second Smelt|Smelting]].|
+|{{{mcmmo.ability.smelting.vanillaxpboost}}}|Everyone|Allows players to receive boosted enchanting experience from smelting.|
+|{{{mcmmo.ability.swords.bleed}}}|Everyone|Allows access to the swords ability [[Bleed|Swords]].|
+|{{{mcmmo.ability.swords.counterattack}}}|Everyone|Allows access to the swords ability [[Counter Attack|Swords]].|
+|{{{mcmmo.ability.swords.serratedstrikes}}}|Everyone|Allows access to the swords ability [[Serrated Strikes|Swords]].|
+|{{{mcmmo.ability.taming.beastlore}}}|Everyone|Allows access to the taming ability [[Beast Lore|Taming]].|
+|{{{mcmmo.ability.taming.callofthewild}}}|Everyone|Allows access to the taming ability [[Call of the Wild|Taming]].|
+|{{{mcmmo.ability.taming.environmentallyaware}}}|Everyone|Allows access to the taming ability [[Environmentally Aware|Taming]].|
+|{{{mcmmo.ability.taming.fastfoodservice}}}|Everyone|Allows access to the taming ability [[Fast Food Service|Taming]].|
+|{{{mcmmo.ability.taming.gore}}}|Everyone|Allows access to the taming ability [[Gore|Taming]].|
+|{{{mcmmo.ability.taming.sharpenedclaws}}}|Everyone|Allows access to the taming ability [[Sharpened Claws|Taming]].|
+|{{{mcmmo.ability.taming.shockproof}}}|Everyone|Allows access to the taming ability [[Shock Proof|Taming]].|
+|{{{mcmmo.ability.taming.thickfur}}}|Everyone|Allows access to the taming ability [[Thick Fur|Taming]].|
+|{{{mcmmo.ability.unarmed.berserk}}}|Everyone|Allows access to the unarmed ability [[Berserk|Unarmed]].|
+|{{{mcmmo.ability.unarmed.bonusdamage}}}|Everyone|Allows access to the unarmed ability [[Iron Arm Style|Unarmed]].|
+|{{{mcmmo.ability.unarmed.deflect}}}|Everyone|Allows access to the unarmed ability [[Arrow Deflect|Unarmed]].|
+|{{{mcmmo.ability.unarmed.disarm}}}|Everyone|Allows access to the unarmed ability [[Disarm|Unarmed]].|
+|{{{mcmmo.ability.unarmed.irongrip}}}|Everyone|Allows access to the unarmed ability [[Iron Grip|Unarmed]].|
+|{{{mcmmo.ability.woodcutting.doubledrops}}}|Everyone|Allows players to receive double drops when woodcutting.|
+|{{{mcmmo.ability.woodcutting.leafblower}}}|Everyone|Allows access to the woodcutting ability [[Leaf Blower|Woodcutting]].|
+|{{{mcmmo.ability.woodcutting.treefeller}}}|Everyone|Allows access to the woodcutting ability [[Tree Feller|Woodcutting]].|
+|{{{mcmmo.bypass.arcanebypass}}}|False|Allows a user to bypass [[Arcane Repair|Repair]] so that they will never lose or damage enchantments.|
+|{{{mcmmo.bypass.hardcoremode}}}|False|Allows a user to bypass the negative penalties of hardcore mode.|
+|{{{mcmmo.chat.adminchat}}}|Op|Allows access to admin chat.|
+|{{{mcmmo.chat.partychat}}}|Op|Allows access to party chat.|
+|{{{mcmmo.commands.acrobatics}}}|Everyone|Allows access to the [[acrobatics|Acrobatics]] command.|
+|{{{mcmmo.commands.addlevels}}}|Op|Allows access to the addlevels command.|
+|{{{mcmmo.commands.addlevels.others}}}|Op|Allows access to use the addlevels command on other players. Will not work without access to the basic addlevels command.|
+|{{{mcmmo.commands.addxp}}}|Op|Allows access to the addxp command.|
+|{{{mcmmo.commands.addxp.others}}}|Op|Allows access to use the addxp command on other players. Will not work without access to the basic addxp command.|
+|{{{mcmmo.commands.archery}}}|Everyone|Allows access to the [[archery|Archery]] command.|
+|{{{mcmmo.commands.axes}}}|Everyone|Allows access to the [[axes|Axes]] command.|
+|{{{mcmmo.commands.excavation}}}|Everyone|Allows access to the [[excavation|Excavation]] command.|
+|{{{mcmmo.commands.fishing}}}|Everyone|Allows access to the [[fishing|Fishing]] command.|
+|{{{mcmmo.commands.herbalism}}}|Everyone|Allows access to the [[herbalism|Herbalism]] command.|
+|{{{mcmmo.commands.inspect}}}|Everyone|Allows access to the inspect command.|
+|{{{mcmmo.commands.inspect.far}}}|Op|Allows access to use the inspect command on far players. Will not work without access to the basic inspect command.|
+|{{{mcmmo.commands.inspect.offline}}}|Op|Allows access to use the inspect command on offline players. Will not work without access to the basic inspect command.|
+|{{{mcmmo.commands.mcability}}}|Everyone|Allows access to the mcability command.|
+|{{{mcmmo.commands.mcability.others}}}|Op|Allows access to use the mcability command on other players. Will not work without access to the basic mcability command.|
+|{{{mcmmo.commands.mcc}}}|Everyone|Allows access to the mcc command.|
+|{{{mcmmo.commands.mcgod}}}|Op|Allows access to the mcgod command.|
+|{{{mcmmo.commands.mcgod.others}}}|Op|Allows access to use the mcgod command on other players. Will not work without access to the basic mcgod command.|
+|{{{mcmmo.commands.mchud}}}|Everyone|Allows access to the mchud command.|
+|{{{mcmmo.commands.mcmmo}}}|Everyone|Allows access to the mcmmo command.|
+|{{{mcmmo.commands.mcpurge}}}|Op|Allows access to the mcpurge command.|
+|{{{mcmmo.commands.mcrank}}}|Everyone|Allows access to the mcrank command.|
+|{{{mcmmo.commands.mcrank.others}}}|Op|Allows access to use the mcrank command on other players. Will not work without access to the basic mcrank command.|
+|{{{mcmmo.commands.mcrank.others.far}}}|Op|Allows access to use the mcrank command on far players. Will not work without access to the basic mcrank command.|
+|{{{mcmmo.commands.mcrank.others.offline}}}|Op|Allows access to use the mcrank command on offline players. Will not work without access to the basic mcrank command.|
+|{{{mcmmo.commands.mcrefresh}}}|Op|Allows access to the mcrefresh command.|
+|{{{mcmmo.commands.mcrefresh.others}}}|Op|Allows access to use the mcrefresh command on other players. Will not work without access to the basic mcrefresh command.|
+|{{{mcmmo.commands.mcremove}}}|Op|Allows access to the mcremove command.|
+|{{{mcmmo.commands.mcstats}}}|Everyone|Allows access to the mcstats command.|
+|{{{mcmmo.commands.mctop}}}|Everyone|Allows access to the mctop command.|
+|{{{mcmmo.commands.mctop.acrobatics}}}|Everyone|Allows access to the mctop command for [[acrobatics|Acrobatics]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.archery}}}|Everyone|Allows access to the mctop command for [[archery|Archery]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.axes}}}|Everyone|Allows access to the mctop command for [[axes|Axes]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.excavation}}}|Everyone|Allows access to the mctop command for [[excavation|Excavation]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.fishing}}}|Everyone|Allows access to the mctop command for [[fishing|Fishing]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.herbalism}}}|Everyone|Allows access to the mctop command for [[herbalism|Herbalism]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.mining}}}|Everyone|Allows access to the mctop command for [[mining|Mining]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.repair}}}|Everyone|Allows access to the mctop command for [[repair|Repair]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.smelting}}}|Everyone|Allows access to the mctop command for [[smelting|Smelting]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.swords}}}|Everyone|Allows access to the mctop command for [[swords|Swords]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.taming}}}|Everyone|Allows access to the mctop command for [[taming|Taming]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.unarmed}}}|Everyone|Allows access to the mctop command for [[unarmed|Unarmed]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mctop.woodcutting}}}|Everyone|Allows access to the mctop command for [[woodcutting|Woodcutting]]. Will not work without access to the basic mctop command.|
+|{{{mcmmo.commands.mining}}}|Everyone|Allows access to the [[mining|Mining]] command.|
+|{{{mcmmo.commands.mmoedit}}}|Op|Allows access to the mmoedit command.|
+|{{{mcmmo.commands.mmoedit.others}}}|Op|Allows access to use the mmoedit command on other players. Will not work without access to the mmoedit command.|
+|{{{mcmmo.commands.mmoupdate}}}|Op|Allows access to the mmoupdate command.|
+|{{{mcmmo.commands.party}}}|Everyone|Allows access to the party command.|
+|{{{mcmmo.commands.party.accept}}}|Everyone|Allows access to the party accept command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.create}}}|Everyone|Allows access to the party create command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.disband}}}|Everyone|Allows access to the party disband command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.expshare}}}|Everyone|Allows access to the party expshare command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.invite}}}|Everyone|Allows access to the party invite command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.itemshare}}}|Everyone|Allows access to the party itemshare command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.join}}}|Everyone|Allows access to the party join command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.kick}}}|Everyone|Allows access to the party kick command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.lock}}}|Everyone|Allows access to the party lock command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.owner}}}|Everyone|Allows access to the party owner command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.password}}}|Everyone|Allows access to the party password command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.quit}}}|Everyone|Allows access to the party quit command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.rename}}}|Everyone|Allows access to the party rename command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.party.unlock}}}|Everyone|Allows access to the party unlock command. Will not work without access to the basic party command.|
+|{{{mcmmo.commands.ptp}}}|Everyone|Allows access to the ptp command.|
+|{{{mcmmo.commands.ptp.accept}}}|Everyone|Allows access to the ptp accept command. Will not work without access to the basic ptp command.|
+|{{{mcmmo.commands.ptp.acceptall}}}|Everyone|Allows access to the ptp acceptall command. Will not work without access to the basic ptp command.|
+|{{{mcmmo.commands.ptp.toggle}}}|Everyone|Allows access to the ptp toggle command. Will not work without access to the basic ptp command.|
+|{{{mcmmo.commands.ptp.world.[Worldname]}}}|Op|Allows access to use the ptp command to teleport to, from, or within the world specified by [Worldname]. Will not work without access to the basic ptp command. Not checked by default, checks can be enabled in the config.|
+|{{{mcmmo.commands.repair}}}|Everyone|Allows access to the [[repair|Repair]] command.|
+|{{{mcmmo.commands.skillreset}}}|Op|Allows access to the skillreset command.|
+|{{{mcmmo.commands.skillreset.acrobatics}}}|Op|Allows access to use the skillreset command on [[acrobatics|Acrobatics]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.archery}}}|Op|Allows access to use the skillreset command on [[archery|Archery]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.axes}}}|Op|Allows access to use the skillreset command on [[axes|Axes]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.excavation}}}|Op|Allows access to use the skillreset command on [[excavation|Excavation]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.fishing}}}|Op|Allows access to use the skillreset command on [[fishing|Fishing]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.herbalism}}}|Op|Allows access to use the skillreset command on [[herbalism|Herbalism]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.mining}}}|Op|Allows access to use the skillreset command on [[mining|Mining]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.others}}}|Op|Allows access to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.acrobatics}}}|Op|Allows access to use the skillreset command on another player's [[acrobatics|Acrobatics]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.archery}}}|Op|Allows access to use the skillreset command on another player's [[archery|Archery]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.axes}}}|Op|Allows access to use the skillreset command on another player's [[axes|Axes]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.excavation}}}|Op|Allows access to use the skillreset command on another player's [[excavation|Excavation]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.fishing}}}|Op|Allows access to use the skillreset command on another player's [[fishing|Fishing]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.herbalism}}}|Op|Allows access to use the skillreset command on another player's [[herbalism|Herbalism]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.mining}}}|Op|Allows access to use the skillreset command on another player's [[mining|Mining]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.repair}}}|Op|Allows access to use the skillreset command on another player's [[repair|Repair]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.smelting}}}|Op|Allows access to use the skillreset command on another player's [[smelting|Smelting]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.swords}}}|Op|Allows access to use the skillreset command on another player's [[swords|Swords]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.taming}}}|Op|Allows access to use the skillreset command on another player's [[taming|Taming]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.unarmed}}}|Op|Allows access to use the skillreset command on another player's [[unarmed|Unarmed]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.others.woodcutting}}}|Op|Allows access to use the skillreset command on another player's [[woodcutting|Woodcutting]] skill. Will not work without access to the basic skillreset command and the ability to use the skillreset command on other players.|
+|{{{mcmmo.commands.skillreset.repair}}}|Op|Allows access to use the skillreset command on [[repair|Repair]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.smelting}}}|Op|Allows access to use the skillreset command on [[smelting|Smelting]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.swords}}}|Op|Allows access to use the skillreset command on [[swords|Swords]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.taming}}}|Op|Allows access to use the skillreset command on [[taming|Taming]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.unarmed}}}|Op|Allows access to use the skillreset command on [[unarmed|Unarmed]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.skillreset.woodcutting}}}|Op|Allows access to use the skillreset command on [[woodcutting|Woodcutting]]. Will not work without access to the basic skillreset command.|
+|{{{mcmmo.commands.smelting}}}|Everyone|Allows access to the [[smelting|Smelting]] command.|
+|{{{mcmmo.commands.swords}}}|Everyone|Allows access to the [[swords|Swords]] command.|
+|{{{mcmmo.commands.taming}}}|Everyone|Allows access to the [[taming|Taming]] command.|
+|{{{mcmmo.commands.unarmed}}}|Everyone|Allows access to the [[unarmed|Unarmed]] command.|
+|{{{mcmmo.commands.woodcutting}}}|Everyone|Allows access to the [[woodcutting|Woodcutting]] command.|
+|{{{mcmmo.commands.xplock}}}|Everyone|Allows access to the xplock command.|
+|{{{mcmmo.commands.xplock.acrobatics}}}|Everyone|Allows access to use the xplock command on [[acrobatics|Acrobatics]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.archery}}}|Everyone|Allows access to use the xplock command on [[archery|Archery]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.axes}}}|Everyone|Allows access to use the xplock command on [[axes|Axes]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.excavation}}}|Everyone|Allows access to use the xplock command on [[excavation|Excavation]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.fishing}}}|Everyone|Allows access to use the xplock command on [[fishing|Fishing]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.herbalism}}}|Everyone|Allows access to use the xplock command on [[herbalism|Herbalism]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.mining}}}|Everyone|Allows access to use the xplock command on [[mining|Mining]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.repair}}}|Everyone|Allows access to use the xplock command on [[repair|Repair]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.smelting}}}|Everyone|Allows access to use the xplock command on [[smelting|Smelting]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.swords}}}|Everyone|Allows access to use the xplock command on [[swords|Swords]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.taming}}}|Everyone|Allows access to use the xplock command on [[taming|Taming]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.unarmed}}}|Everyone|Allows access to use the xplock command on [[unarmed|Unarmed]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xplock.woodcutting}}}|Everyone|Allows access to use the xplock command on [[woodcutting|Woodcutting]]. Will not work without access to the basic xplock command.|
+|{{{mcmmo.commands.xprate}}}|Op|Allows access to the xprate command.|
+|{{{mcmmo.commands.xprate.reset}}}|Op|Allows access to use the xprate command to reset an xp event. Will not work without access to the basic xprate command.|
+|{{{mcmmo.commands.xprate.set}}}|Op|Allows access to use the xprate command to set an xp event. Will not work without access to the basic xprate command.|
+|{{{mcmmo.motd}}}|Everyone|Allows players to see the mcMMO message of the day.|
+|{{{mcmmo.perks.activationtime.eightseconds}}}|False|Increases the activation time of all skills by eight seconds. Overrides shorter activation time perks.|
+|{{{mcmmo.perks.activationtime.fourseconds}}}|False|Increases the activation time of all skills by four seconds.|
+|{{{mcmmo.perks.activationtime.twelveseconds}}}|False|Increases the activation time of all skills by twelve seconds. Overrides shorter activation time perks.|
+|{{{mcmmo.perks.cooldowns.halved}}}|False|Decreases the cool-down period of all skills by 1/2 of its total length. Overrides lesser cool-down reduction perks.|
+|{{{mcmmo.perks.cooldowns.quartered}}}|False|Decreases the cool-down period of all skills by 1/4 of its total length.|
+|{{{mcmmo.perks.cooldowns.thirded}}}|False|Decreases the cool-down period of all skills by 1/3 of its total length. Overrides lesser cool-down reduction perks.|
+|{{{mcmmo.perks.lucky.acrobatics}}}|False|Gives acrobatics abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.archery}}}|False|Gives archery abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.axes}}}|False|Gives axes abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.excavation}}}|False|Gives excavation abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.fishing}}}|False|Gives fishing abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.herbalism}}}|False|Gives herbalism abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.mining}}}|False|Gives mining abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.repair}}}|False|Gives repair abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.smelting}}}|False|Gives smelting abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.swords}}}|False|Gives swords abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.taming}}}|False|Gives taming abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.unarmed}}}|False|Gives unarmed abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.lucky.woodcutting}}}|False|Gives woodcutting abilities and skills a 33.3% better chance to activate.|
+|{{{mcmmo.perks.xp.150percentboost}}}|False|Multiplies any mcMMO experience earned by 2.5. Overrides lesser experience perks.|
+|{{{mcmmo.perks.xp.50percentboost}}}|False|Multiplies any mcMMO experience earned by 1.5.|
+|{{{mcmmo.perks.xp.double}}}|False|Multiplies any mcMMO experience earned by 2. Overrides lesser experience perks.|
+|{{{mcmmo.perks.xp.quadruple}}}|False|Multiplies any mcMMO experience earned by 4. Overrides lesser experience perks.|
+|{{{mcmmo.perks.xp.triple}}}|False|Multiplies any mcMMO experience earned by 3. Overrides lesser experience perks.|
+|{{{mcmmo.skills.acrobatics}}}|Everyone|Allows access to the [[acrobatics|Acrobatics]] skill.
+|{{{mcmmo.skills.archery}}}|Everyone|Allows access to the [[archery|Archery]] skill.
+|{{{mcmmo.skills.axes}}}|Everyone|Allows access to the [[axes|Axes]] skill.
+|{{{mcmmo.skills.excavation}}}|Everyone|Allows access to the [[excavation|Excavation]] skill.
+|{{{mcmmo.skills.fishing}}}|Everyone|Allows access to the [[fishing|Fishing]] skill.
+|{{{mcmmo.skills.herbalism}}}|Everyone|Allows access to the [[herbalism|Herbalism]] skill.
+|{{{mcmmo.skills.mining}}}|Everyone|Allows access to the [[mining|Mining]] skill.
+|{{{mcmmo.skills.repair}}}|Everyone|Allows access to the [[repair|Repair]] skill.
+|{{{mcmmo.skills.smelting}}}|Everyone|Allows access to the [[smelting|Smelting]] skill.
+|{{{mcmmo.skills.swords}}}|Everyone|Allows access to the [[swords|Swords]] skill.
+|{{{mcmmo.skills.taming}}}|Everyone|Allows access to the [[taming|Taming]] skill.
+|{{{mcmmo.skills.unarmed}}}|Everyone|Allows access to the [[unarmed|Unarmed]] skill.
+|{{{mcmmo.skills.woodcutting}}}|Everyone|Allows access to the [[woodcutting|Woodcutting]] skill.
