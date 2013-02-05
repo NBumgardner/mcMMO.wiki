@@ -65,6 +65,24 @@ When harvesting fully-grown wheat, there is a chance for the player to instantly
 </tbody>
 </table>
 
+### Hylian Luck  
+
+Hylian Luck gives players a passive chance to find treasures. Drops are rewarded when breaking:
+
+* Grass
+* Saplings
+* Dead Bushes
+* Flowers
+* Flower Pots
+
+_Grass/Saplings/Dead Bushes_ drop **Melon Seeds**, **Pumpkin Seeds**, or **Cocoa**.  
+_Flowers_ drop **potatoes**, **carrots**, or **apples**.  
+_Flower pots_ break **Emeralds**, **Diamonds**, or **Gold Nuggets**.  
+
+You have a 1% chance at level 100 for this drop to occur every time this block is broken, The chance goes up by 1% every 100 levels, so at level 1000% you'd have a 10% chance for the drop to occur.
+
+---
+
 **Experience Table**
 This chart details the amount of experience gained from harvesting the respective crops.
 <table>
