@@ -27,9 +27,9 @@ There is a 6.67% to 33.33% chance for the item pulled to be randomly enchanted. 
 |4|Ghast Tear|600+|35%|
 |4|Music Discs: mall, mellohi, stal, strad, ward, and 11|600+|35%|
 |5|Diamonds (1 - 5)|800+|40%|
-|5|Iron Ingots (1 - 5)|800+|35%|
-|5|Gold Ingots (1 - 5)|800+|35%|
-|5|Lapis Lazuli (10 - 20)|800+|35%|
+|5|Iron Ingots (1 - 5)|800+|40%|
+|5|Gold Ingots (1 - 5)|800+|40%|
+|5|Lapis Lazuli (10 - 20)|800+|40%|
 
 === Magic Hunter
 Magic hunter is the probability of fishing an enchanted treasure with the probability of an enchanted item appearing, starting at 6.67% (rank 1/5) at level 1-199, and increasing by 6.67% per 200 Fishing levels. At level 800, the probability caps at a maximum of 33.3% (rank 5/5).
