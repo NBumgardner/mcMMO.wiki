@@ -15,7 +15,7 @@ Place it in your plugins folder like so:
 ## Step 2
 Start your server. That's it. Seriously.
 
-###<a name="optional" href="#wiki-optional">•</a>Optional:
+###<a name="optional" href="#wiki-optional">Optional:</a>
 **Permissions**  
 We highly recommend a permissions plugin. Here is a list of a few permission plugins:
 
