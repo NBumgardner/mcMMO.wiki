@@ -3078,7 +3078,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.mmoedit</code></li>
         <li><code>mcmmo.commands.mmoedit.others</code></li>
       </ul>
-      implies access to all permissions related to the addlevels command, the addxp command, the mcpurge command, and the mmoedit command.<br><br><b>Children:</b>
+      Implies access to all permissions related to the addlevels command, the addxp command, the mcpurge command, and the mmoedit command.<br><br><b>Children:</b>
       <ul>
         <li><code>mcmmo.commands.addlevels</code></li>
         <li><code>mcmmo.commands.addlevels.others</code></li>
