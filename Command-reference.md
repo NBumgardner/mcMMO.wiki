@@ -115,6 +115,8 @@ Manage your party.
 `/party`  Check party information.  
 `/party create <party-name> <password>`  Create a party  
 `/party join <player> <password>`  Join a players party  
+`/party invite <player>`  Invite a player to join your party   
+`/party accept <player>`  Accept a party invite   
 `/party password <password>` Set a password for the party you currently own  
 `/party kick <player-name>` Kick a player from the party.  
 `/party owner <player-name>` Set a player as the party owner  
@@ -124,44 +126,12 @@ Manage your party.
 `/party q` Quit the party you're currently in.  
 `/party ?` More information about parties.  
 #### Example:
-`/party CoolGrindersParty pass1234`
+`/party create CoolGrindersParty pass1234`
 #### Aliases:
 `none`     
 #### Permission:
 `mcmmo.commands.party`
 #### Details:
 With the party command, you can create parties and join existing ones.   
-
-[Back to Top](#wiki-top)
-
-## <a name="invite" href="#wiki-invite">•</a>invite Command
-#### Description:
-Invite a player into your party.    
-#### Usage:
-`/invite [name]`
-#### Example:
-`/invite nossr50`
-#### Aliases:
-`none`     
-#### Permission:
-`none`
-#### Details:
-Invite a player into your party.  
-
-[Back to Top](#wiki-top)
-
-## <a name="accept" href="#wiki-accept">•</a>accept Command
-#### Description:
-Accept a party invite   
-#### Usage:
-`/accept [name]`
-#### Example:
-`/accept nossr50`
-#### Aliases:
-`none`     
-#### Permission:
-`none`
-#### Details:
-Accept a party invite  
 
 [Back to Top](#wiki-top)
