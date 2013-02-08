@@ -5,8 +5,6 @@ Welcome. This is a very brief installation guide for server administrators who w
 
 ## Step 1
 Grab the jar.
-Download the mcMMO JAR from the [BukkitDev](http://dev.bukkit.org/server-mods/mcmmo/files/) or grab a dev build from [the mcMMO Jenkins](http://nuclearw.com:8080/job/mcMMO/)
-
 Place it in your plugins folder like so:  
 [[http://i.imgur.com/fPkHT.png]]  
 
