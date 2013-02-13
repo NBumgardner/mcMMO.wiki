@@ -36,27 +36,13 @@ Iron Arm Style
 
 Maximum damage you can do in sum is 
 
-
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-
 
 (this might be a glitch though, as it does 1 more damage than it says it should)
-
-
 
 </li>
 <li>
@@ -65,29 +51,15 @@ Maximum damage you can do in sum is
 With a Minecraft Critical that would be 
 
 
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 
 
 (A minecraft critical calculates damage before McMMO increases the damage. Meaning you only get 1 extra damage when doing a jump critical even though some may think you get higher)
-
-
 
 </li>
 </ul>
@@ -128,20 +100,11 @@ With a Minecraft Critical that would be
 Damage per hit when using fists with your iron Arm Style maxed out: 
 
 
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 </b>
 </p>
 <p>
@@ -150,41 +113,21 @@ Damage per hit when using fists with your iron Arm Style maxed out:
 The fist says it does only 9 damage (
 
 
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" class="image" data-image-name="MineCraftHalfHeart.png">
 <img alt="MineCraftHalfHeart" src="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" width="18" height="18" data-src="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 
 
 ) when checking with the /unarmed command. However, when your Iron Arm Style is maxed out, it inflicts 10 points of damage (
 
 
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 
 
 ) naturally.
@@ -197,30 +140,14 @@ The fist says it does only 9 damage (
 </p>
 <p>
 <b>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" class="image" data-image-name="MineCraftHalfHeart.png">
 <img alt="MineCraftHalfHeart" src="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" width="18" height="18" data-src="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 </b>
 </p>
 <p>
@@ -228,39 +155,17 @@ The fist says it does only 9 damage (
 </p>
 <p>
 <b>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 </b>
 </p>
 <p>
@@ -268,57 +173,23 @@ The fist says it does only 9 damage (
 </p>
 <p>
 <b>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="image" data-image-name="MineCraftWholeHeart.png">
 <img alt="MineCraftWholeHeart" src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" width="18" height="18" data-src="http://images4.wikia.nocookie.net/__cb20110325220248/mcmmo/images/5/5c/MineCraftWholeHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
-<a href="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" class="image" data-image-name="MineCraftHalfHeart.png">
 <img alt="MineCraftHalfHeart" src="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" width="18" height="18" data-src="http://images2.wikia.nocookie.net/__cb20110325220238/mcmmo/images/9/97/MineCraftHalfHeart.png" class="lzyPlcHld lzyTrns lzyLoaded" onload="if(typeof ImgLzy==&quot;object&quot;){ImgLzy.load(this)}">
-</a>
 </b>
 </p>
 <p>An Invisibility Potion paired with the unarmed fighting is excellent for PvP, as it is less likely to give you away than a sword or an axe.
