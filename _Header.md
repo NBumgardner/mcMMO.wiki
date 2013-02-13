@@ -1,1 +1,2 @@
 <center>[[/images/titlebar.png|mcMMO]]</center>
+[Home](https://github.com/mcMMO-Dev/mcMMO/wiki) | [Installation](https://github.com/mcMMO-Dev/mcMMO/wiki/Install) | [Permissions](https://github.com/mcMMO-Dev/mcMMO/wiki/List-of-permissions) |  [Commands](https://github.com/mcMMO-Dev/mcMMO/wiki/Command-reference) | [Skills](https://github.com/mcMMO-Dev/mcMMO/wiki/Skills)
