@@ -1,0 +1,1 @@
+<center>[[/images/titlebar.png|mcMMO]]</center>
