@@ -17,6 +17,20 @@ Players can now share XP with their other party members. Use `/party expshare eq
 
 ![XP Sharing](http://i.imgur.com/6liJEGR.png)
 
+While XP sharing is enabled, a share bonus will get added to the shared XP.
+
+<table>
+<tbody>
+<tr><td><em>Near Party members</em></td><td><em>XP Share bonus</em></td></tr>
+<tr><td>1</td><td>10%</td></tr>
+<tr><td>2</td><td>15%</td></tr>
+<tr><td>3</td><td>20%</td></tr>
+<tr><td>9</td><td>45%</td></tr>
+<tr><td>10</td><td>50%</td></tr>
+<tr><td>11</td><td>50%</td></tr>
+</tbody>
+</table>
+
 **Greedy? Disable XP sharing:**  
 `/party expshare none` Will disable party XP sharing.    
 
