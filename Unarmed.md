@@ -34,7 +34,7 @@ Iron Arm Style
 <li>
 
 
-Maximum damage you can do in sum is 
+Maximum damage you can do in sum is
 
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
@@ -48,7 +48,8 @@ Maximum damage you can do in sum is
 <li>
 
 
-With a Minecraft Critical that would be 
+With a Minecraft Critical that would be
+
 
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
@@ -56,6 +57,7 @@ With a Minecraft Critical that would be
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
+
 
 (A minecraft critical calculates damage before McMMO increases the damage. Meaning you only get 1 extra damage when doing a jump critical even though some may think you get higher)
 
@@ -81,7 +83,7 @@ With a Minecraft Critical that would be
 <h3>
 <span class="mw-headline" id="Iron_Grip">Iron Grip</span>
 </h3>
-<p>Allows you to perform a counter chance against an opponent's disarm to make his disarm unsuccessful. This chance increases by .1% every level. It is unknown if your Iron Grip chance can increase past level 1000 or if you are able to obtain a 100% chance. 
+<p>Allows you to perform a counter chance against an opponent's disarm to make his disarm unsuccessful. This chance increases by .1% every level. It is unknown if your Iron Grip chance can increase past level 1000 or if you are able to obtain a 100% chance.
 </p>
 <h3>
 <span class="mw-headline" id="Strength_Potion_Proficiency:">Strength Potion Proficiency:</span>
@@ -94,7 +96,9 @@ With a Minecraft Critical that would be
 <p>
 <b>
 
-Damage per hit when using fists with your iron Arm Style maxed out: 
+
+Damage per hit when using fists with your iron Arm Style maxed out:
+
 
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
@@ -105,7 +109,9 @@ Damage per hit when using fists with your iron Arm Style maxed out:
 </p>
 <p>
 
+
 The fist says it does only 9 damage (
+
 
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
@@ -113,15 +119,20 @@ The fist says it does only 9 damage (
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/halfheart.png|Half Heart]]
 
+
 ) when checking with the /unarmed command. However, when your Iron Arm Style is maxed out, it inflicts 10 points of damage (
 
+
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
 [[/images/wholeheart.png|Whole Heart]]
 
+
 ) naturally.
+
+
 
 </p>
 <p>
