@@ -6,7 +6,7 @@ Welcome. This is a very brief installation guide for server administrators who w
 ## Step 1
 Grab the jar.
 Place it in your plugins folder like so:  
-[[http://i.imgur.com/fPkHT.png]]  
+[[/images/install.png|Installing is fun and easy!]]  
 
 ---
 
