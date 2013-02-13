@@ -15,8 +15,7 @@ Players can check the party's status with:
 ##<a name="expshare" href="#wiki-expshare">•</a>Sharing is caring!
 Players can now share XP with their other party members. Use `/party expshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
 
-![XP Sharing](http://i.imgur.com/53xzBy5.png)
-_Better image coming soon._
+![XP Sharing](http://i.imgur.com/6liJEGR.png)
 
 **Greedy? Disable XP sharing:**  
 `/party expshare none` Will disable party XP sharing.    
