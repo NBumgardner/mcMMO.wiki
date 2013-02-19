@@ -2774,17 +2774,6 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
   </tr>
   <tr>
     <td>
-      <code></code>
-    </td>
-    <td>Everyone</td>
-    <td>Implies access to all  abilities.<br><br><b>Children:</b>
-      <ul>
-        <li><code></code></li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>
       <code>mcmmo.commands.ptp.*</code>
     </td>
     <td>False</td>
