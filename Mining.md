@@ -10,8 +10,6 @@ The duration of the skill starts at 2 seconds, increases by 1 second every 50 le
 
 Cool down time is 240 seconds by default unaffected by level. This ability also allows you to triple the chance of getting double drops.
 
-If the pickaxe breaks while this ability is being used, the player will suffer damage. Therefore a high durability pickaxe is recommended.
-
 ### Blast Mining
 Instead of using a pickaxe to break blocks, Blast Mining is done with TNT and Flint & Steel. This ability is activated by crouching and lighting TNT with a Flint & Steel. At higher levels the player will recieve Triple drops and no debris.
 As the amount of drops gained from the explosion increases with your Mining level, so does the radius of the explosion. Damage taken by TNT lit with this ability is decreased, but not negated.    
