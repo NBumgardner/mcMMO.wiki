@@ -3,8 +3,6 @@
 ---
 **Taming** allows you to summon, examine and use pets as effective support in combat.
 
-Right clicking on the pet with a bone in hand will make it sit.
-
 ##Active Abilities
 
 ###Call of the Wild
