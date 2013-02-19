@@ -8,7 +8,7 @@ Super Breaker, while activated (by right-clicking with a pickaxe in hand), will 
 
 The duration of the skill starts at 2 seconds, increases by 1 second every 50 levels, up to 22 seconds at level 1000.
 
-Cool down time is 240 seconds by default unaffected by level. This ability also allows you to triple the chance of getting double drops, though it does do more damage to the pickaxe you are using.
+Cool down time is 240 seconds by default unaffected by level. This ability also allows you to triple the chance of getting double drops.
 
 If the pickaxe breaks while this ability is being used, the player will suffer damage. Therefore a high durability pickaxe is recommended.
 
