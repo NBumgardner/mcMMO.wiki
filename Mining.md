@@ -4,7 +4,10 @@
 ## Active Abilities
 
 ### Super Breaker
-Super Breaker, while activated (by right-clicking with a pickaxe in hand), allows you to instantly mine blocks (when there isn't any lag that is) for a period of time depending on your mining level.
+Super Breaker, while activated (by right-clicking with a pickaxe in hand), enchants the pick held
+increasing the efficiency lvl by 5 ontop of the picks current enchant for a period of time depending on
+your mining level.
+
 The duration of the skill starts at 2 seconds, increases by 1 second every 50 levels, up to 22 seconds at level 1000.
 
 Cool down time is 240 seconds by default unaffected by level. This ability also allows you to triple the chance of getting double drops, though it does do more damage to the pickaxe you are using.
