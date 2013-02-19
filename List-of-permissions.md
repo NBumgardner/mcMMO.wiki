@@ -161,45 +161,66 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.herbalism.greenthumbblocks</code>
+      <code>mcmmo.ability.herbalism.greenthumb.blocks.cobblestone</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cobblestone.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.blocks.cobblewall</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cobblestone walls.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.blocks.dirt</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for dirt.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.blocks.smoothbrick</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for stone brick.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.carrot</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for carrots.</td>
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.herbalism.greenthumbcarrots</code>
-    </td>
-    <td>Everyone</td>
-    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.</td>
-  </tr>
-  <tr>
-    <td>
-      <code>mcmmo.ability.herbalism.greenthumbcocoa</code>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.cocoa</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cocoa.</td>
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.herbalism.greenthumbnetherwart</code>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.crops</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.netherwarts</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for netherwart.</td>
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.herbalism.greenthumbpotatoes</code>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.potato</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for potatoes.</td>
-  </tr>
-  <tr>
-    <td>
-      <code>mcmmo.ability.herbalism.greenthumbwheat</code>
-    </td>
-    <td>Everyone</td>
-    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.</td>
   </tr>
   <tr>
     <td>
@@ -350,6 +371,13 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.ability.smelting.doubledrops</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the smelting ability [[Second Smelt|Smelting]].</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.ability.smelting.fluxmining</code>
     </td>
     <td>Everyone</td>
@@ -361,13 +389,6 @@ These permission nodes are used to determine whether or not a player has access 
     </td>
     <td>Everyone</td>
     <td>Allows access to the smelting ability [[Fuel Efficiency|Smelting]].</td>
-  </tr>
-  <tr>
-    <td>
-      <code>mcmmo.ability.smelting.secondsmelt</code>
-    </td>
-    <td>Everyone</td>
-    <td>Allows access to the smelting ability [[Second Smelt|Smelting]].</td>
   </tr>
   <tr>
     <td>
@@ -459,6 +480,13 @@ These permission nodes are used to determine whether or not a player has access 
     </td>
     <td>Everyone</td>
     <td>Allows access to the unarmed ability [[Berserk|Unarmed]].</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.unarmed.blockcracker</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the unarmed ability [[Block Cracker|Unarmed]].</td>
   </tr>
   <tr>
     <td>
@@ -602,6 +630,27 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.commands.hardcore</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to the hardcore command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.hardcore.modify</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to the hardcore command to modify the hardcore rate. Will not work without access to the basic hardcore command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.hardcore.toggle</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to the hardcore command to toggle hardcore mode on or off. Will not work without access to the basic hardcore command.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.commands.herbalism</code>
     </td>
     <td>Everyone</td>
@@ -644,13 +693,6 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.commands.mcc</code>
-    </td>
-    <td>Everyone</td>
-    <td>Allows access to the mcc command.</td>
-  </tr>
-  <tr>
-    <td>
       <code>mcmmo.commands.mcgod</code>
     </td>
     <td>Op</td>
@@ -672,10 +714,17 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.commands.mcmmo</code>
+      <code>mcmmo.commands.mcmmo.description</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the mcmmo command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.mcmmo.help</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the mcmmo help command.</td>
   </tr>
   <tr>
     <td>
@@ -900,6 +949,20 @@ These permission nodes are used to determine whether or not a player has access 
     </td>
     <td>Everyone</td>
     <td>Allows access to the party expshare command. Will not work without access to the basic party command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.party.help</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the party help command. Will not work without access to the basic party command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.party.info</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the party info command. Will not work without access to the basic party command.</td>
   </tr>
   <tr>
     <td>
@@ -1246,6 +1309,27 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.commands.vampirism</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to the vampirism command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.vampirism.modify</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to the vampirism command to modify the vampirism rate. Will not work without access to the basic vampirism command.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.vampirism.toggle</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to the vampirism command to toggle vampirism on or off. Will not work without access to the basic vampirism command.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.commands.woodcutting</code>
     </td>
     <td>Everyone</td>
@@ -1372,10 +1456,24 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.item.chimaerawing</code>
+    </td>
+    <td>Op</td>
+    <td>Allows use of Chimaera Wing item.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.motd</code>
     </td>
     <td>Everyone</td>
     <td>Allows players to see the mcMMO message of the day.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.party.friendlyfire</code>
+    </td>
+    <td>False</td>
+    <td>Allows in-party friendly fire if both the attacker and the victim have this permission.</td>
   </tr>
   <tr>
     <td>
@@ -1636,6 +1734,13 @@ These permission nodes are used to determine whether or not a player has access 
     <td>Everyone</td>
     <td>Allows access to the [[woodcutting|Woodcutting]] skill.</td>
   </tr>
+  <tr>
+    <td>
+      <code>mcmmo.tools.updatecheck</code>
+    </td>
+    <td>Op</td>
+    <td>Notifies admins if there is a new version of mcMMO available.</td>
+  </tr>
 </table>
 
 ## Parent Permissions
@@ -1670,6 +1775,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.all</code></li>
         <li><code>mcmmo.defaults</code></li>
         <li><code>mcmmo.defaultsop</code></li>
+        <li><code>mcmmo.party.all</code></li>
         <li><code>mcmmo.perks.all</code></li>
       </ul>
     </td>
@@ -1909,13 +2015,148 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.ability.herbalism.doubledrops</code></li>
         <li><code>mcmmo.ability.herbalism.farmersdiet</code></li>
         <li><code>mcmmo.ability.herbalism.greenterra</code></li>
-        <li><code>mcmmo.ability.herbalism.greenthumbblocks</code></li>
-        <li><code>mcmmo.ability.herbalism.greenthumbcarrots</code></li>
-        <li><code>mcmmo.ability.herbalism.greenthumbcocoa</code></li>
-        <li><code>mcmmo.ability.herbalism.greenthumbnetherwart</code></li>
-        <li><code>mcmmo.ability.herbalism.greenthumbpotatoes</code></li>
-        <li><code>mcmmo.ability.herbalism.greenthumbwheat</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.all</code></li>
         <li><code>mcmmo.ability.herbalism.hylianluck</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all herbalism [[Green Thumb|Herbalism]] abilities.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.all</code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to all herbalism [[Green Thumb|Herbalism]] abilities.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.all</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.blocks.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all herbalism [[Green Thumb|Herbalism]] abilities for blocks.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.blocks.all</code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to all herbalism [[Green Thumb|Herbalism]] abilities for blocks.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.cobblestone</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.cobblewall</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.dirt</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.smoothbrick</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all herbalism [[Green Thumb|Herbalism]] abilities for plants.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumb.plants.all</code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to all herbalism [[Green Thumb|Herbalism]] abilities for plants.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.carrot</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.cocoa</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.crops</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.netherwarts</code></li>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.potato</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumbblocks</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.herbalism.greenthumb.blocks.all</code> instead.<br><br>Implies access to the herbalism ability [[Green Thumb|Herbalism]] for blocks.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.blocks.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumbcarrots</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.herbalism.greenthumb.plants.carrot</code> instead.<br><br>Implies access to the herbalism ability [[Green Thumb|Herbalism]] for carrots.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.carrot</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumbcocoa</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.herbalism.greenthumb.plants.cocoa</code> instead.<br><br>Implies access to the herbalism ability [[Green Thumb|Herbalism]] for cocoa.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.cocoa</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumbnetherwart</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.herbalism.greenthumb.plants.netherwarts</code> instead.<br><br>Implies access to the herbalism ability [[Green Thumb|Herbalism]] for netherwart.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.netherwarts</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumbpotatoes</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.herbalism.greenthumb.plants.potato</code> instead.<br><br>Implies access to the herbalism ability [[Green Thumb|Herbalism]] for potatoes.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.potato</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.herbalism.greenthumbwheat</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.herbalism.greenthumb.plants.crops</code> instead.<br><br>Implies access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.herbalism.greenthumb.plants.crops</code></li>
       </ul>
     </td>
   </tr>
@@ -2021,10 +2262,21 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
     <td>Everyone</td>
     <td>Implies access to all [[smelting|Smelting]] abilities.<br><br><b>Children:</b>
       <ul>
+        <li><code>mcmmo.ability.smelting.doubledrops</code></li>
         <li><code>mcmmo.ability.smelting.fluxmining</code></li>
         <li><code>mcmmo.ability.smelting.fuelefficiency</code></li>
-        <li><code>mcmmo.ability.smelting.secondsmelt</code></li>
         <li><code>mcmmo.ability.smelting.vanillaxpboost</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.ability.smelting.secondsmelt</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.smelting.doubledrops</code> instead.<br><br>Implies access to the smelting ability [[Second Smelt|Smelting]]<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.ability.smelting.doubledrops</code></li>
       </ul>
     </td>
   </tr>
@@ -2100,6 +2352,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
     <td>Implies access to all [[unarmed|Unarmed]] abilities.<br><br><b>Children:</b>
       <ul>
         <li><code>mcmmo.ability.unarmed.berserk</code></li>
+        <li><code>mcmmo.ability.unarmed.blockcracker</code></li>
         <li><code>mcmmo.ability.unarmed.bonusdamage</code></li>
         <li><code>mcmmo.ability.unarmed.deflect</code></li>
         <li><code>mcmmo.ability.unarmed.disarm</code></li>
@@ -2254,9 +2507,8 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.herbalism</code></li>
         <li><code>mcmmo.commands.inspect</code></li>
         <li><code>mcmmo.commands.mcability</code></li>
-        <li><code>mcmmo.commands.mcc</code></li>
         <li><code>mcmmo.commands.mchud</code></li>
-        <li><code>mcmmo.commands.mcmmo</code></li>
+        <li><code>mcmmo.commands.mcmmo.all</code></li>
         <li><code>mcmmo.commands.mcrank</code></li>
         <li><code>mcmmo.commands.mcstats</code></li>
         <li><code>mcmmo.commands.mctop.all</code></li>
@@ -2288,6 +2540,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.addxp</code></li>
         <li><code>mcmmo.commands.addxp.others</code></li>
         <li><code>mcmmo.commands.defaults</code></li>
+        <li><code>mcmmo.commands.hardcore.all</code></li>
         <li><code>mcmmo.commands.inspect.far</code></li>
         <li><code>mcmmo.commands.inspect.offline</code></li>
         <li><code>mcmmo.commands.mcability.others</code></li>
@@ -2300,6 +2553,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.mmoedit.others</code></li>
         <li><code>mcmmo.commands.ptp.world.all</code></li>
         <li><code>mcmmo.commands.skillreset.all</code></li>
+        <li><code>mcmmo.commands.vampirism.all</code></li>
         <li><code>mcmmo.commands.xprate.all</code></li>
       </ul>
     </td>
@@ -2312,6 +2566,30 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
     <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.commands.mcability</code> instead.<br><br>Allows access to the mcability command.<br><br><b>Children:</b>
       <ul>
         <li><code>mcmmo.commands.mcability</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.hardcore.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all permissions for the hardcore command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.hardcore.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.hardcore.all</code>
+    </td>
+    <td>Op</td>
+    <td>Implies access to all permissions for the hardcore command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.hardcore</code></li>
+        <li><code>mcmmo.commands.hardcore.modify</code></li>
+        <li><code>mcmmo.commands.hardcore.toggle</code></li>
       </ul>
     </td>
   </tr>
@@ -2336,6 +2614,40 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.inspect</code></li>
         <li><code>mcmmo.commands.inspect.far</code></li>
         <li><code>mcmmo.commands.inspect.offline</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.mcc</code>
+    </td>
+    <td>False</td>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.commands.mcmmo.help</code> instead.<br><br>Implies access to the mcmmo help command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.mcmmo.help</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.mcmmo.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all permissions for the mcmmo command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.mcmmo.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.mcmmo.all</code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to all permissions for the mcmmo command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.mcmmo.description</code></li>
+        <li><code>mcmmo.commands.mcmmo.help</code></li>
       </ul>
     </td>
   </tr>
@@ -2418,9 +2730,12 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
       <ul>
         <li><code>mcmmo.commands.party</code></li>
         <li><code>mcmmo.commands.party.accept</code></li>
+        <li><code>mcmmo.commands.party.chat</code></li>
         <li><code>mcmmo.commands.party.create</code></li>
         <li><code>mcmmo.commands.party.disband</code></li>
         <li><code>mcmmo.commands.party.expshare</code></li>
+        <li><code>mcmmo.commands.party.help</code></li>
+        <li><code>mcmmo.commands.party.info</code></li>
         <li><code>mcmmo.commands.party.invite</code></li>
         <li><code>mcmmo.commands.party.itemshare</code></li>
         <li><code>mcmmo.commands.party.join</code></li>
@@ -2430,7 +2745,41 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.party.password</code></li>
         <li><code>mcmmo.commands.party.quit</code></li>
         <li><code>mcmmo.commands.party.rename</code></li>
+        <li><code>mcmmo.commands.party.teleport</code></li>
         <li><code>mcmmo.commands.party.unlock</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.party.chat</code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to party chat.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.chat.partychat</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.party.teleport</code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to the ptp command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.ptp</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code></code>
+    </td>
+    <td>Everyone</td>
+    <td>Implies access to all  abilities.<br><br><b>Children:</b>
+      <ul>
+        <li><code></code></li>
       </ul>
     </td>
   </tr>
@@ -2544,6 +2893,30 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
   </tr>
   <tr>
     <td>
+      <code>mcmmo.commands.vampirism.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all permissions for the vampirism command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.vampirism.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.commands.vampirism.all</code>
+    </td>
+    <td>Op</td>
+    <td>Implies access to all permissions for the vampirism command.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.commands.vampirism</code></li>
+        <li><code>mcmmo.commands.vampirism.modify</code></li>
+        <li><code>mcmmo.commands.vampirism.toggle</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.commands.xplock.*</code>
     </td>
     <td>False</td>
@@ -2624,7 +2997,52 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
       <ul>
         <li><code>mcmmo.chat.adminchat</code></li>
         <li><code>mcmmo.commands.defaultsop</code></li>
-        <li><code>mcmmo.tools.all</code></li>
+        <li><code>mcmmo.item.all</code></li>
+        <li><code>mcmmo.tools.updatecheck</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.item.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all mcMMO items.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.item.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.item.all</code>
+    </td>
+    <td>Op</td>
+    <td>Implies access to all mcMMO items.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.item.chimaerawing</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.party.*</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all mcMMO party permissions.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.party.all</code></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.party.all</code>
+    </td>
+    <td>False</td>
+    <td>Implies access to all mcMMO party permissions.<br><br><b>Children:</b>
+      <ul>
+        <li><code>mcmmo.party.friendlyfire</code></li>
       </ul>
     </td>
   </tr>
@@ -2994,6 +3412,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.mcremove</code></li>
         <li><code>mcmmo.commands.mmoedit</code></li>
         <li><code>mcmmo.commands.mmoedit.others</code></li>
+        <li><code>mcmmo.tools.updatecheck</code></li>
       </ul>
       Implies access to all old mcMMO op tools.<br><br><b>Children:</b>
       <ul>
@@ -3019,6 +3438,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.mcremove</code></li>
         <li><code>mcmmo.commands.mmoedit</code></li>
         <li><code>mcmmo.commands.mmoedit.others</code></li>
+        <li><code>mcmmo.tools.updatecheck</code></li>
       </ul>
       Implies access to all old mcMMO op tools.<br><br><b>Children:</b>
       <ul>
@@ -3026,6 +3446,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.tools.mcrefresh</code></li>
         <li><code>mcmmo.tools.mcremove</code></li>
         <li><code>mcmmo.tools.mmoedit</code></li>
+        <li><code>mcmmo.tools.updatecheck</code></li>
       </ul>
     </td>
   </tr>
