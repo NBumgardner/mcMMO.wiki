@@ -4,9 +4,7 @@
 ## Active Abilities
 
 ### Super Breaker
-Super Breaker, while activated (by right-clicking with a pickaxe in hand), enchants the pick held
-increasing the efficiency lvl by 5 ontop of the picks current enchant for a period of time depending on
-your mining level.
+Super Breaker, while activated (by right-clicking with a pickaxe in hand), will add Efficiency V on your pickaxe, for a period of time depending on your mining level. If your pickaxe already had an Efficiency enchantment, 5 levels will get added to the pickaxes previous enchantment.
 
 The duration of the skill starts at 2 seconds, increases by 1 second every 50 levels, up to 22 seconds at level 1000.
 
@@ -59,5 +57,4 @@ Experience Table
 </tbody>
 </table>
 These are the default values, which can be altered in the configuration file.
-
 
