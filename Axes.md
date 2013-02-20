@@ -1,8 +1,6 @@
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
-Under construction.
----
 **Axes**
 
 ##Active Abilities
