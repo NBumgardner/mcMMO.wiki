@@ -7,7 +7,7 @@
 <span class="mw-headline" id="Berserk">Berserk</span>
 </h2>
 <p>Increases unarmed damage by 50%. Higher levels do not increase this bonus, but increases its duration by 1 second every 50 levels. Its base duration is of 2 seconds. To activate this skill, right-click with the mouse while unarmed. While active weak blocks like dirt can be broken with the fist and stone bricks
-are cracked.
+are cracked. During berserk items can't be picked up.
 </p>
 <h2>
 <span class="mw-headline" id="Passive_Skills">Passive Skills</span>
