@@ -7,16 +7,14 @@ Herbalism provides a series of benefits tied to food items in the minecraft univ
 ## Active Abilities
 
 ### Green Terra
-:Right-clicking while holding a hoe activates Green Terra.
-:Effects while activated:
+Right-clicking while holding a hoe activates Green Terra.
+Effects while activated:
 
 Chance to get 3x drops from harvesting plants.
 100% chance to convert the following blocks as long as you have seeds in your inventory by left-clicking the blocks:
 * Cobblestone into Mossy Cobblestone
 * Stone Brick into Mossy Stone Brick
 * Dirt into Grass
-
-## Passive Abilities
 
 ### Green Thumb
 
@@ -50,6 +48,8 @@ Green Thumb is triggered by right-clicking the blocks listed below while holding
 </table>
 
 
+## Passive Abilities
+
 ### Instant Wheat-Regrowth
 
 When harvesting fully-grown wheat, there is a chance for the player to instantly re-plant the wheat.The growth stage of the planted wheat is based on Herbalism level. *This skill does not require seeds to trigger, nor will it consume the seeds in inventory.*
@@ -66,7 +66,7 @@ When harvesting fully-grown wheat, there is a chance for the player to instantly
 </table>
 
 ### Farmer's Diet
-:Your past experience with growth hormones has taught you how to get the most out of your food. This passive skill increases the amount of hunger herbalism foods restore as your Herbalism level increases.
+Your past experience with growth hormones has taught you how to get the most out of your food. This passive skill increases the amount of hunger herbalism foods restore as your Herbalism level increases.
 <table>
 <tbody>
 <tr><td><em>Herbalism Level</em></td><td><em>Rank</em></td><td><em>Bonus Hunger Restoration</em></td></tr>
