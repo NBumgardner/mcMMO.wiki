@@ -20,7 +20,7 @@ Chance to get 3x drops from harvesting plants.
 
 ### Green Thumb
 
-A passive ability that turns blocks into their plant-related counterparts.
+An active ability that turns blocks into their plant-related counterparts.
 Green Thumb is triggered by right-clicking the blocks listed below while holding seeds, however it has a low trigger chance unlike Green Terra, and the seeds will be consumed even if it fails.
 
 When successful, using Seeds on Cobblestone turns it into Mossy Cobblestone 
@@ -35,6 +35,20 @@ Dirt turns it into Grass Block
 <tr><td>1000</td><td>100%</td></tr>
 </tbody>
 </table>
+
+### Shroom Thumb
+
+An active ability that turns dirt & grass into mycelium.
+Green Thumb is triggered by right-clicking the blocks listed below while holding red or brown mushrooms, the mushrooms will be consumed even if the ability fails.
+
+<table>
+<tbody>
+<tr><td><em>Herbalism Level</em></td><td><em>Chance of success</em></td></tr>
+<tr><td>750</td><td>25%</td></tr>
+<tr><td>1500</td><td>50%</td></tr>
+</tbody>
+</table>
+
 
 ### Instant Wheat-Regrowth
 
