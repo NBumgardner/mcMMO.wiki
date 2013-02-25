@@ -17,25 +17,41 @@ Left click on pet to use. Shows the pets owner name and it's health.
 ##Passive Abilities
 
 ###Gore
+Whenever tamed wolves attack a target, there is a chance that they will inflict a critical strike that applies bleed.
+<table>
+<tbody>
+<tr><td><em>Taming Level</em></td><td><em>Chance of success</em></td></tr>
+<tr><td>500</td><td>50%</td></tr>
+<tr><td>1000</td><td>100%</td></tr>
+</tbody>
+</table>
 
-Critical strike that applies bleed.
+###Fast Food Service
+_Unlocks at Taming level: **50**_
 
-###Sharpened Claws
-
-Adds damage bonus to the pets attack.
+Gives the wolf a chance to heal on attack. Chance to heal: 50%
 
 ###Environmentally Aware
+_Unlocks at Taming level: **100**_
 
 Gives the pet phobia to lava and cactus and makes it immune to fall damage.
 
 ###Thick Fur
+_Unlocks at Taming level: **250**_
 
 Reduces damage to the pet and gives fire resistance.
 
+###Holy Hound
+_Unlocks at Taming level: **375**_
+
+Wolves regain health when damaged by magic or poison.
+
 ###Shock Proof
+_Unlocks at Taming level: **500**_
 
 Reduces explosive damage to the pet.
 
-###Fast Food Service
+###Sharpened Claws
+_Unlocks at Taming level: **750**_
 
-Gives the wolf a chance to heal on attack.
+Adds damage bonus to the pets attack.
