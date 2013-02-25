@@ -27,10 +27,9 @@ Dirt turns it into Grass Block
 
 <table>
 <tbody>
-<tr><td><em>Herbalism Level</em></td><td><em>Chance of activation</em></td></tr>
-<tr><td>100</td><td>10%</td></tr>
-<tr><td>500</td><td>50%</td></tr>
-<tr><td>1000</td><td>100%</td></tr>
+<tr><td><em>Herbalism Level</em></td><td><em>Chance of success</em></td></tr>
+<tr><td>750</td><td>25%</td></tr>
+<tr><td>1500</td><td>50%</td></tr>
 </tbody>
 </table>
 
