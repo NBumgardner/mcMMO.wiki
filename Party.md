@@ -13,7 +13,10 @@ Players can check the party's status with:
 `/party`  
 
 ##<a name="expshare" href="#wiki-expshare">•</a>Sharing is caring!
-Players can now share XP with their other party members. Use `/party expshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
+Players can now share XP and item with their party members.  
+
+###XP Sharing
+Use `/party expshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
 
 [[/images/partyradius.png|XP Sharing]]
 
@@ -31,8 +34,24 @@ While XP sharing is enabled, a share bonus will get added to the shared XP.
 </tbody>
 </table>
 
-**Greedy? Disable XP sharing:**  
-`/party expshare none` Will disable party XP sharing.    
+
+###Item Sharing  
+Party item sharing has two different modes that the party leader can choose between. Random and Equal.
+
+#####Random
+With the random item share mode, all the near party members will have the same random chance of receiving the item, regardless of the values of the item.
+
+Use `/party itemshare random` to activate.  
+
+#####Equal
+With the Equal item share mode, the chance of receiving an item is determined by it's value and how many valuable items a player has received.
+If Player A receives the first diamond, Player B will have more chance to receive the second diamond. Resulting in equally shared items by rarity.   
+
+Use `/party itemshare equal` to activate.  
+
+**Greedy? Disable XP / Item sharing:**  
+`/party expshare none` Will disable party XP sharing.   
+`/party itemshare none` Will disable party item sharing.   
 
 ##<a name="partycreate" href="#wiki-partycreate">•</a>Create a party!
 Players can create a party by typing:  
