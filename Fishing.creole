@@ -6,7 +6,7 @@ Fishing skills are all passive.
 
 == Passive Abilities
 
-=== Treasure Hunter
+=== <a name="Treasure Hunter"/> Treasure Hunter
 Player has a chance to find random items in addition to the fishes they reel in. Chance and quality of items increase as Fishing skill is leveled up!
 
 There is a 6.67% to 33.33% chance for the item pulled to be randomly enchanted. The strength/level of enchantment and odds of said item being enchanted depends on Fishing level and Treasure Hunter Tier.
@@ -31,12 +31,12 @@ There is a 6.67% to 33.33% chance for the item pulled to be randomly enchanted. 
 |5|Gold Ingots (1 - 5)|800+|40%|
 |5|Lapis Lazuli (10 - 20)|800+|40%|
 
-=== Magic Hunter
+=== <a name="Magic Hunter"/> Magic Hunter
 Magic hunter is the probability of fishing an enchanted treasure with the probability of an enchanted item appearing, starting at 6.67% (rank 1/5) at level 1-199, and increasing by 6.67% per 200 Fishing levels. At level 800, the probability caps at a maximum of 33.3% (rank 5/5).
 
 Sometimes the message "You feel a touch of magic in this cast." will appear to indicate the skill activating.
 
-=== Shake
+=== <a name="Shake"/> Shake
 From fishing level 150 onwards, the player will be able to shake items loose from mobs by hooking them with the fishing pole.
 
 Shake can be used repeatedly for a large number of items depending on the remaining health of the mob (Fishing Rod deals 1 damage to mobs). For instance, a Skeleton at full health can drop up to 37 arrows before they die.
