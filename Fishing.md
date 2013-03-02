@@ -1,0 +1,260 @@
+ "It's more than a challenge to make Fishing rewarding and interesting enough to spend time on, so what I've done is gone the traditional RPG route. When you fish you will have a chance to find treasure. The lowest chance to find treasure starts at 20%. Among this treasure you can find magic items. You will find better items as your skill progresses and the chance of finding magic items will also increase." - mcMMO Team.
+
+At skill level 150+ you will be able to hook items off of mobs, allowing an easier way to farm certain mob items. For example, if you desperately need eggs you can simply use the fishing rod to obtain the item by casting your line into a chicken.
+
+Fishing skills are all passive.
+
+## Passive Abilities
+
+### <a name="Treasure Hunter"/> Treasure Hunter
+Player has a chance to find random items in addition to the fishes they reel in. Chance and quality of items increase as Fishing skill is leveled up!
+
+There is a 6.67% to 33.33% chance for the item pulled to be randomly enchanted. The strength/level of enchantment and odds of said item being enchanted depends on Fishing level and Treasure Hunter Tier.
+
+<table>
+  <tr>
+    <th>Tier</th>
+    <th>Drop</th>
+    <th>Level Range</th>
+    <th>Drop Chance</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Wooden Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td>0-300</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Leather Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>0-600</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Stone Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td>0+</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Iron Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td>200+</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Iron Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>200+</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Ender Pearl</td>
+    <td>200+</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Gold Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td>400+</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Gold Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>400+</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Blaze Rod</td>
+    <td>400+</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Music Discs: blocks, chirp, and far</td>
+    <td>400+</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Diamond Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td>600+</td>
+    <td>35%</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Diamond Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>600+</td>
+    <td>35%</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Ghast Tear</td>
+    <td>600+</td>
+    <td>35%</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Music Discs: mall, mellohi, stal, strad, ward, and 11</td>
+    <td>600+</td>
+    <td>35%</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Diamonds (1 - 5)</td>
+    <td>800+</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Iron Ingots (1 - 5)</td>
+    <td>800+</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Gold Ingots (1 - 5)</td>
+    <td>800+</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Lapis Lazuli (10 - 20)</td>
+    <td>800+</td>
+    <td>40%</td>
+  </tr>
+</table>
+
+### <a name="Magic Hunter"/> Magic Hunter
+Magic hunter is the probability of fishing an enchanted treasure with the probability of an enchanted item appearing, starting at 6.67% (rank 1/5) at level 1-199, and increasing by 6.67% per 200 Fishing levels. At level 800, the probability caps at a maximum of 33.3% (rank 5/5).
+
+Sometimes the message "You feel a touch of magic in this cast." will appear to indicate the skill activating.
+
+### <a name="Shake"/> Shake
+From fishing level 150 onwards, the player will be able to shake items loose from mobs by hooking them with the fishing pole.
+
+Shake can be used repeatedly for a large number of items depending on the remaining health of the mob (Fishing Rod deals 1 damage to mobs). For instance, a Skeleton at full health can drop up to 37 arrows before they die.
+
+The below chart shows drops at Fishing level 150:
+
+<table>
+  <tr>
+    <th>Monster</th>
+    <th>Loot</td>
+  </tr>
+  <tr>
+    <td>Blaze</td>
+    <td>100% Blaze Rod</td>
+  </tr>
+  <tr>
+    <td>Cave Spider</td>
+    <td>50% String, 50% Spider Eye</td>
+  </tr>
+  <tr>
+    <td>Chicken</td>
+    <td>34% Feather, 33% Raw Chicken, 33% Egg</td>
+  </tr>
+  <tr>
+    <td>Cow</td>
+    <td>49% Leather, 49% Raw Beef, 2% Milk Bucket</td>
+  </tr>
+  <tr>
+    <td>Creeper</td>
+    <td>99% Gunpowder, 1% Creeper head</td>
+  </tr>
+  <tr>
+    <td>Enderdragon</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Enderman</td>
+    <td>Enderpearl (Teleportation causes pearls to appear in odd places)</td>
+  </tr>
+  <tr>
+    <td>Ghast</td>
+    <td>50% Ghast Tear, 50% Gunpowder</td>
+  </tr>
+  <tr>
+    <td>Iron Golem</td>
+    <td>85% Rose, 12% Iron Ingot, 3% Pumpkin</td>
+  </tr>
+  <tr>
+    <td>Magma Cube</td>
+    <td>100% Magma Cream</td>
+  </tr>
+  <tr>
+    <td>Mooshroom</td>
+    <td>30% Leather, 30% Raw Beef, 30% Red Mushroom (1-3), 5% Milk Bucket, 5% Mushroom Soup</td>
+  </tr>
+  <tr>
+    <td>Pig</td>
+    <td>100% Raw Porkchop</td>
+  </tr>
+  <tr>
+    <td>Sheep</td>
+    <td>100% Wool (1-6)</td>
+  </tr>
+  <tr>
+    <td>Silverfish</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Skeleton</td>
+    <td>49% Bone, 49% Arrow (1-3) 2% Skeleton Skull</td>
+  </tr>
+  <tr>
+    <td>Slime</td>
+    <td>100% Slimeball</td>
+  </tr>
+  <tr>
+    <td>Snow Golem</td>
+    <td>97% Snowball (1-4), 3% Pumpkin</td>
+  </tr>
+  <tr>
+    <td>Spider</td>
+    <td>50% String, 50% Spider Eye</td>
+  </tr>
+  <tr>
+    <td>Squid</td>
+    <td>100% Ink Sack</td>
+  </tr>
+  <tr>
+    <td>Witch</td>
+    <td>13% Glowstone Dust, 13% Redstone, 13% Stick, 13% Water Bottle, 12% Gunpowder, 12% Spider Eye, 12% Sugar, 9% Glass Bottle, 1% Potion of Healing, 1% Potion of Fire Resistance, 1% Potion of Swiftness</td>
+  </tr>
+  <tr>
+    <td>Wither</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Wither Skeleton</td>
+    <td>49% Bone, 49% Coal (1-3), 2% Wither Skeleton Skull</td>
+  </tr>
+  <tr>
+    <td>Zombie</td>
+    <td>98% Rotten flesh, 2% Zombie Head</td>
+  </tr>
+  <tr>
+    <td>Zombie Pigman</td>
+    <td>50% Rotten Flesh, 50% Gold Nugget</td>
+  </tr>
+</table>
+### Experience Table
+Note: These are the default settings. They can be changed in the configuration file, so stats may vary from server to server.
+<table>
+  <tr>
+    <th>Activity</th>
+    <th>Experience gained</td>
+  </tr>
+  <tr>
+    <td>Catching a fish</td>
+    <td>800</td>
+  </tr>
+  <tr>
+    <td>Getting Treasure</td>
+    <td>1000 (Calculated as "Catching a fish" + 200)</td>
+  </tr>
+</table>
