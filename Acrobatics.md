@@ -5,17 +5,17 @@
 
 ##Active Ability
 
-###Graceful Roll
+### <a name="Graceful Roll"/> Graceful Roll
 
 Hold down shift to activate. This ability has much greater chance of success than roll and protects
 more from damage.
 
 ##Passive Abilities
 
-###Roll
+### <a name="Roll"/> Roll
 
 Allows the player a chance to take less damage during a fall.
 
-###Dodge
+### <a name="Dodge"/> Dodge
 
 Gives the player a chance to halve the damage taken in combat.
