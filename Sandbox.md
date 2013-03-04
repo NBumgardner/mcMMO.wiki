@@ -18,7 +18,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.acrobatics.dodge</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the acrobatics ability [[Dodge|Acrobatics]].</td>
   </tr>
 
   <tr>
