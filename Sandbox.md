@@ -26,7 +26,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.acrobatics.gracefulroll</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the acrobatics ability [[Graceful Roll|Acrobatics]].</td>
   </tr>
 
   <tr>
@@ -34,7 +34,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.acrobatics.roll</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the acrobatics ability [[Roll|Acrobatics]].</td>
   </tr>
 
   <tr>
@@ -42,7 +42,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.archery.bonusdamage</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the archery ability [[Skill Shot|Archery]].</td>
   </tr>
 
   <tr>
@@ -50,7 +50,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.archery.daze</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the archery ability [[Daze|Archery]].</td>
   </tr>
 
   <tr>
@@ -58,7 +58,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.archery.trackarrows</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the archery ability [[Arrow Retrieval|Archery]].</td>
   </tr>
 
   <tr>
@@ -66,7 +66,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.axes.bonusdamage</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the axes ability [[Axe Mastery|Axes]].</td>
   </tr>
 
   <tr>
@@ -74,7 +74,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.axes.criticalhit</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the axes ability [[Critical Strikes|Axes]].</td>
   </tr>
 
   <tr>
@@ -82,7 +82,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.axes.greaterimpact</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the axes ability [[Greater Impact|Axes]].</td>
   </tr>
 
   <tr>
@@ -90,7 +90,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.axes.impact</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the axes ability [[Armor Impact|Axes]].</td>
   </tr>
 
   <tr>
@@ -98,7 +98,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.axes.skullsplitter</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the axes ability [[Skull Splitter|Axes]].</td>
   </tr>
 
   <tr>
@@ -106,7 +106,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.excavation.gigadrillbreaker</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the excavation ability [[Giga Drill Breaker|Excavation]].</td>
   </tr>
 
   <tr>
@@ -114,7 +114,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.excavation.treasures</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the excavation ability [[Treasure Hunter|Excavation]].</td>
   </tr>
 
   <tr>
@@ -122,7 +122,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.fishing.fishermansdiet</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the fishing ability [[Fisherman's Diet|Fishing]].</td>
   </tr>
 
   <tr>
@@ -130,7 +130,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.fishing.magic</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the fishing ability [[Magic Hunter|Fishing]]. Has no effect if the player does not have access to the fishing ability [[Treasure Hunter|Fishing]].</td>
   </tr>
 
   <tr>
@@ -138,7 +138,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.fishing.shakemob</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the fishing ability [[Shake|Fishing]].</td>
   </tr>
 
   <tr>
@@ -146,7 +146,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.fishing.treasures</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the fishing ability [[Treasure Hunter|Fishing]].</td>
   </tr>
 
   <tr>
@@ -154,7 +154,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.fishing.vanillaxpboost</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows players to gain enchanting experience from fishing.</td>
   </tr>
 
   <tr>
