@@ -162,7 +162,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.doubledrops</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Double Drops|Herbalism]].</td>
   </tr>
 
   <tr>
@@ -170,7 +170,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.farmersdiet</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Farmer's Diet|Herbalism]].</td>
   </tr>
 
   <tr>
@@ -178,7 +178,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenterra</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Terra|Herbalism]].</td>
   </tr>
 
   <tr>
@@ -186,7 +186,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.blocks.cobblestone</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cobblestone.</td>
   </tr>
 
   <tr>
@@ -194,7 +194,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.blocks.cobblewall</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cobblestone walls.</td>
   </tr>
 
   <tr>
@@ -202,7 +202,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.blocks.dirt</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for dirt.</td>
   </tr>
 
   <tr>
@@ -210,7 +210,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.blocks.smoothbrick</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for stone brick.</td>
   </tr>
 
   <tr>
@@ -218,7 +218,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.plants.carrot</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for carrots.</td>
   </tr>
 
   <tr>
@@ -226,7 +226,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.plants.cocoa</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for cocoa.</td>
   </tr>
 
   <tr>
@@ -234,7 +234,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.plants.crops</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for wheat.</td>
   </tr>
 
   <tr>
@@ -242,7 +242,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.plants.netherwarts</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for netherwart.</td>
   </tr>
 
   <tr>
@@ -250,7 +250,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.greenthumb.plants.potato</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Green Thumb|Herbalism]] for potatoes.</td>
   </tr>
 
   <tr>
@@ -258,7 +258,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.hylianluck</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Hylian Luck|Herbalism]].</td>
   </tr>
 
   <tr>
@@ -266,7 +266,7 @@ These permission nodes are used to determine whether or not a player has access 
       <code>mcmmo.ability.herbalism.shroomthumb</code>
     </td>
     <td>True</td>
-    <td></td>
+    <td>Allows access to the herbalism ability [[Shroom Thumb|Herbalism]].</td>
   </tr>
 
   <tr>
