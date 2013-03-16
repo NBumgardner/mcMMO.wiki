@@ -13,4 +13,4 @@ Players can craft a Chimaera Wing using 5 feather in a shapeless recipe.
 
 To be able to use a Chimaera Wing, players will need to have the permission node `mcmmo.item.chimaerawing`.  
 Right click while holding a Chimaera Wing to teleport. By default, 1 Chimaera Wing will get consumed upon use.
-You can only use a Chimaera Wing while you are outside. If you do happen to try to use them inside, you'll bang your head against the ceiling and receive a small amount of damage.
+You can only use a Chimaera Wing while you are outside. If you do happen to try to use them inside, you'll jump up a little bit and receive a small (random) amount of damage.
