@@ -1,9 +1,13 @@
 Please read this if you have a question, it might have been answered before.
 
 ## <a name="top" href="#wiki-top">•</a>Index
+1. [Why doesn't SuperBreaker insta-break Obsidian anymore!?](#wiki-superbreaker)
 1. [When will you update?](#wiki-update)
 1. [How can I disable x?](#wiki-disable)
 1. [How can I change my HUD?](#wiki-change_hud)
+
+## <a name="update" href="#wiki-superbreaker">•</a>Why doesn't SuperBreaker insta-break Obsidian anymore!?
+This is intended behavior, we have changed how SuperBreaker works. This ability used to instantly break blocks (including Obsidian). SuperBreaker is now adds an Enchantment- or Potion-based speed boost when Mining. This works a lot better in combination with already enchanted tools opposed to the old system.
 
 ## <a name="update" href="#wiki-update">•</a>When will you update mcMMO for CB x.x.x?
 We will have a release build out when we feel it's finished. In the meantime you can use a [dev build](http://ci.mcmmo.info/job/mcMMO/).
