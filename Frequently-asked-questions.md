@@ -2,6 +2,7 @@ Please read this if you have a question, it might have been answered before.
 
 ## <a name="top" href="#wiki-top">•</a>Index
 1. [Why doesn't SuperBreaker insta-break Obsidian anymore!?](#wiki-superbreaker)
+1. [Where can I translate mcMMO?](#wiki-translate)
 1. [When will you update?](#wiki-update)
 1. [How can I disable x?](#wiki-disable)
 1. [How can I change my HUD?](#wiki-change_hud)
