@@ -9,6 +9,9 @@ Please read this if you have a question, it might have been answered before.
 ## <a name="update" href="#wiki-superbreaker">•</a>Why doesn't SuperBreaker insta-break Obsidian anymore!?
 This is intended behavior, we have changed how SuperBreaker works. This ability used to instantly break blocks (including Obsidian). SuperBreaker is now adds an Enchantment- or Potion-based speed boost when Mining. This works a lot better in combination with already enchanted tools opposed to the old system.
 
+## <a name="translate" href="#wiki-translate">•</a>Where can I translate mcMMO?
+We use [GetLocalization.com](http://www.getlocalization.com/mcmmo/) for the translation of mcMMO. Create an account on [GetLocalization.com](http://www.getlocalization.com/mcmmo/) and start translating mcMMO! We will put your changes in one of the next mcMMO updates for everyone to enjoy!
+
 ## <a name="update" href="#wiki-update">•</a>When will you update mcMMO for CB x.x.x?
 We will have a release build out when we feel it's finished. In the meantime you can use a [dev build](http://ci.mcmmo.info/job/mcMMO/).
 
