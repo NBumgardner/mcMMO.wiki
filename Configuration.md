@@ -3,7 +3,13 @@ mcMMO has quite a few configuration files which allow you to configure the plugi
 This can be a little big overwhelming at first, here's what each config is for:
 
 ### config.yml
-This file contains general plugin settings, party settings, experience values, database settings, and more.  
+This file contains:
+* general plugin settings
+* party settings
+* experience values
+* database settings
+* particle effect settings
+* various other things
 [View default file](https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/config.yml)
 
 ### treasures.yml
