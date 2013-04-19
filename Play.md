@@ -7,6 +7,9 @@ mcMMO is an open source plugin for the Minecraft multiplayer server mod Bukkit t
 ### What are all the skills?
 Find out more about the skills [[here|skills]].
 
+### About using mcMMO commands.
+Find out more about how to use the mcMMO [[player commands|player-commands]], such as checking your stats or the leaderboards. 
+
 ### Team up!
 What would be a MMO without playing together with other players? Find everything about the party system  [[here|Party]].
 
