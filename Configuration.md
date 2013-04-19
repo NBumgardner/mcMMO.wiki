@@ -10,6 +10,7 @@ This file contains:
 * database settings
 * particle effect settings
 * various other things
+
 [View default file](https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/config.yml)
 
 ### treasures.yml
