@@ -15,4 +15,4 @@ When smelting, there is a chance of the resources smelted doubling. The chance o
 The amount of vanilla XP that comes from smelting in a furnace is increased with this ability. This ability is only unlocked after 100+ smelting skill.
 
 ### Flux Mining
-Whenever a player mines an ore, the ore has a chance to smelt itself. This ability is unlocked after level 250+ smelting.
+Whenever a player mines an ore, the ore has a chance to smelt itself (E.g. an iron bar will drop instead of an iron ore). This ability is unlocked after level 250+ smelting.
