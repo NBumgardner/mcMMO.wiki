@@ -4,6 +4,8 @@
 McMMO's main function is to incorporate an RPG-like skill system that players will have access to right from the beginning. Depending on how much a certain tool is used or a certain action is performed, players will gain experience that will eventually add bonuses such as double drops, rare drops, or ability enhancement.
 
 Find out more about these skills here:
+
+## Parent skills:
 ### Gathering:
 * [[Mining|mining]]
 * [[Woodcutting|woodcutting]]
@@ -21,3 +23,6 @@ Find out more about these skills here:
 ### Miscellaneous:
 * [[Repair|repair]]
 * [[Acrobatics|acrobatics]]
+
+## Child skills:
+* [[Smelting|smelting]] ([[Repair|repair]] + [[Mining|mining]])
