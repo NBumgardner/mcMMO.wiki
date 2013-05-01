@@ -9,6 +9,10 @@ Fishing skills are all passive.
 ### <a name="Master Angler"/> Master Angler
 This passive ability improves the chance of catching a fish, this means that it will take less time before you get a bite!
 
+### <a name="Ice Fishing"/> Ice Fishing
+This ability allows you to fish in icy biomes. Cast your fishing rod on an ice block and a water hole will appear.  
+_Unlocks at level 50_
+
 ### <a name="Treasure Hunter"/> Treasure Hunter
 Player has a chance to find random items in addition to the fishes they reel in. Chance and quality of items increase as Fishing skill is leveled up!
 
