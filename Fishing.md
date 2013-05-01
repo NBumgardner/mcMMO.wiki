@@ -6,6 +6,9 @@ Fishing skills are all passive.
 
 ## Passive Abilities
 
+### <a name="Master Angler"/> Master Angler
+This passive ability improves the chance of catching a fish, this means that it will take less time before you get a bite!
+
 ### <a name="Treasure Hunter"/> Treasure Hunter
 Player has a chance to find random items in addition to the fishes they reel in. Chance and quality of items increase as Fishing skill is leveled up!
 
