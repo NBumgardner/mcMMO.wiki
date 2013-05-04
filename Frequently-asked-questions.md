@@ -6,6 +6,7 @@ Please read this if you have a question, it might have been answered before.
 1. [When will you update?](#wiki-update)
 1. [How can I disable x?](#wiki-disable)
 1. [How can I change my HUD?](#wiki-change_hud)
+1. [How do the new Mob healthbars work?](#wiki-healthbars)
 
 ## <a name="update" href="#wiki-superbreaker">•</a>Why doesn't SuperBreaker insta-break Obsidian anymore!?
 This is intended behavior, we have changed how SuperBreaker works. This ability used to instantly break blocks (including Obsidian). SuperBreaker is now adds an Enchantment- or Potion-based speed boost when Mining. This works a lot better in combination with already enchanted tools opposed to the old system.
@@ -23,3 +24,17 @@ You can find a list of all the permission nodes [[here|List Of Permissions]].
 
 ## <a name="change_hud" href="#wiki-change_hud">•</a>How can I change my HUD style? (Spoutcraft)
 You can use `/mchud standard`, `/mchud small` or `/mchud retro` to change the HUD style. It is also possible to change your HUD style by pressing the M key. A UI will popup where you can change the HUD style as well.
+
+## <a name="healthbars" href="#wiki-healthbars">•</a>How do the new Mob healthbars work?
+"During combat, players will now see a healthbar appear over the head of hostile mobs when they are damaged.  
+This healthbar will have two display options - HEARTS and BAR - which can be changed via the /mobhealth
+command.
+
+New Permissions:  
+`mcmmo.mobhealthdisplay` - Allows viewing of mob health display  
+`mcmmo.commands.mobhealth` - Allows access to the /mobhealth command
+
+New Config Options (config.yml):  
+`Mob_Healthbar.Display_Type` - the default health display type  
+`Mob_Healthbar.Display_Time` - the amount of time to show health display
+"
