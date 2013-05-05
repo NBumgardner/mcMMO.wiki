@@ -1456,6 +1456,13 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.commands.mobhealth</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the /mobhealth command.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.item.chimaerawing</code>
     </td>
     <td>Op</td>
@@ -1733,6 +1740,13 @@ These permission nodes are used to determine whether or not a player has access 
     </td>
     <td>Everyone</td>
     <td>Allows access to the [[woodcutting|Woodcutting]] skill.</td>
+  </tr>
+  <tr>
+    <td>
+      <code>mcmmo.mobhealthdisplay</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows viewing of mob health display.</td>
   </tr>
   <tr>
     <td>
