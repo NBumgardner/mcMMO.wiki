@@ -31,7 +31,7 @@ This healthbar will have two display options - HEARTS and BAR - which can be cha
 command.
 
 New Permissions:  
-`mcmmo.mobhealthdisplay` - Allows viewing of mob health display  
+`mcmmo.mobhealthdisplay` - Allows viewing of mob health display, negate this permission node to disable health bars.  
 `mcmmo.commands.mobhealth` - Allows access to the /mobhealth command
 
 New Config Options (config.yml):  
