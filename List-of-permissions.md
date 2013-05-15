@@ -553,6 +553,13 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.bypass.kraken</code>
+    </td>
+    <td>False</td>
+    <td>Allows user to bypass the effects of the exploit prevention when Fishing.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.chat.adminchat</code>
     </td>
     <td>Op</td>
@@ -2430,6 +2437,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
       <ul>
         <li><code>mcmmo.bypass.arcanebypass</code></li>
         <li><code>mcmmo.bypass.hardcoremode</code></li>
+        <li><code>mcmmo.bypass.kraken</code></li>
         <li><code>mcmmo.bypass.inspect.distance</code></li>
         <li><code>mcmmo.bypass.inspect.offline</code></li>
       </ul>
@@ -3597,6 +3605,7 @@ mcmmo.ability.woodcutting.leafblower
 mcmmo.ability.woodcutting.treefeller
 mcmmo.bypass.arcanebypass
 mcmmo.bypass.hardcoremode
+mcmmo.bypass.kraken
 mcmmo.chat.adminchat
 mcmmo.chat.partychat
 mcmmo.commands.acrobatics
