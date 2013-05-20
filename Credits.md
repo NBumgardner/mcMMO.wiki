@@ -27,7 +27,7 @@ _'Palmam qui meruit ferat'_
 [![TfT_02](http://www.gravatar.com/avatar/b8914f9970e1f6ffd5281ce4770e20a7.png)](http://dev.bukkit.org/profiles/TfT_02/)    
 **TfT_02**
 
-[![t00thpick1](http://www.gravatar.com/avatar/??.png)]
+[![t00thpick1](http://www.gravatar.com/avatar/ee23c7794a0c40120c3474287c7bce06.png)]
 (http://dev.bukkit.org/profiles/TOOTHPlCK1/)     
 **t00thpick1**
 
