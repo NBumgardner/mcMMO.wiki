@@ -679,6 +679,13 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.commands.inspect.hidden</code>
+    </td>
+    <td>Op</td>
+    <td>Allows access to use the inspect command on hidden players. Will not work without access to the basic inspect command.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.commands.inspect.offline</code>
     </td>
     <td>Op</td>
@@ -2439,6 +2446,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.bypass.hardcoremode</code></li>
         <li><code>mcmmo.bypass.kraken</code></li>
         <li><code>mcmmo.bypass.inspect.distance</code></li>
+        <li><code>mcmmo.bypass.inspect.hidden</code></li>
         <li><code>mcmmo.bypass.inspect.offline</code></li>
       </ul>
     </td>
@@ -2564,6 +2572,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.defaults</code></li>
         <li><code>mcmmo.commands.hardcore.all</code></li>
         <li><code>mcmmo.commands.inspect.far</code></li>
+        <li><code>mcmmo.commands.inspect.hidden</code></li>
         <li><code>mcmmo.commands.inspect.offline</code></li>
         <li><code>mcmmo.commands.mcability.others</code></li>
         <li><code>mcmmo.commands.mcgod</code></li>
@@ -2635,6 +2644,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
       <ul>
         <li><code>mcmmo.commands.inspect</code></li>
         <li><code>mcmmo.commands.inspect.far</code></li>
+        <li><code>mcmmo.commands.inspect.hidden</code></li>
         <li><code>mcmmo.commands.inspect.offline</code></li>
       </ul>
     </td>
@@ -3623,6 +3633,7 @@ mcmmo.commands.hardcore.toggle
 mcmmo.commands.herbalism
 mcmmo.commands.inspect
 mcmmo.commands.inspect.far
+mcmmo.commands.inspect.hidden
 mcmmo.commands.inspect.offline
 mcmmo.commands.mcability
 mcmmo.commands.mcability.others
