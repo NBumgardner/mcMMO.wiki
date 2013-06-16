@@ -1,4 +1,9 @@
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
 So you have a really cool idea for mcMMO? Thats great! Now, before you submit a new issue ticket in our issue tracker, please read the following guidelines.
 
- * No duplicates! Please use the search function to search for similar issues. If you find something that resembles your request, comment on that ticket with your exact implementation of your idea.
- * No multiple requests in a single tickets! Please create separate tickets for separate requests.
+ * **No duplicates!**  
+Please use the search function to search for similar issues. If you find something that resembles your request, comment on that ticket with your exact implementation of your idea.
+ * **No multiple requests in a single ticket!**  
+Please create separate tickets for separate requests.
