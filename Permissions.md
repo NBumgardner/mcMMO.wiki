@@ -16,3 +16,48 @@ However, if you feel like `mcmmo.defaults` is giving users access to features of
 
 ### My admins don't have OP, what permission should I give them?
 `mcmmo.defaultsop` Implies access to all op features of mcMMO.
+
+
+
+###Using Permissions to give certain groups Perks
+mcMMO has special perks you can grant groups or users. They boost a player's XP rate or ability success rate. Here's a list of all of them:
+
+_**Increase ability activation length.**_
+```
+mcmmo.perks.activationtime.eightseconds
+mcmmo.perks.activationtime.fourseconds
+mcmmo.perks.activationtime.twelveseconds
+```
+
+_**Reduce ability cool downs**_
+```
+mcmmo.perks.cooldowns.halved
+mcmmo.perks.cooldowns.quartered
+mcmmo.perks.cooldowns.thirded
+```
+
+_**Increase chances of successful passive abilities**_
+```
+mcmmo.perks.lucky.acrobatics
+mcmmo.perks.lucky.archery
+mcmmo.perks.lucky.axes
+mcmmo.perks.lucky.excavation
+mcmmo.perks.lucky.fishing
+mcmmo.perks.lucky.herbalism
+mcmmo.perks.lucky.mining
+mcmmo.perks.lucky.repair
+mcmmo.perks.lucky.smelting
+mcmmo.perks.lucky.swords
+mcmmo.perks.lucky.taming
+mcmmo.perks.lucky.unarmed
+mcmmo.perks.lucky.woodcutting
+```
+
+_**Increase XP gained**_
+```
+mcmmo.perks.xp.150percentboost
+mcmmo.perks.xp.50percentboost
+mcmmo.perks.xp.double
+mcmmo.perks.xp.quadruple
+mcmmo.perks.xp.triple
+```
