@@ -20,9 +20,16 @@ However, if you feel like `mcmmo.defaults` is giving users access to features of
 
 
 ###Using Permissions to give certain groups Perks
-mcMMO has special perks you can grant groups or users. They boost a player's XP rate or ability success rate. Here's a list of all of them:
+mcMMO has special perks you can grant groups or users. They boost a player's XP rate or ability success rate. 
+
+If a certain group has multiple perks of the same type the best boost takes effect, ignoring the others.
+For example, if a group has `mcmmo.perks.xp.double` and `mcmmo.perks.xp.quadruple`, quadruple XP is in effect.
+
+Here's a list of all of them:
 
 _**Increase ability activation length.**_
+
+This perk boosts the active ability length for every skill the player has access to.
 ```
 mcmmo.perks.activationtime.eightseconds
 mcmmo.perks.activationtime.fourseconds
@@ -30,6 +37,8 @@ mcmmo.perks.activationtime.twelveseconds
 ```
 
 _**Reduce ability cool downs**_
+
+This perk reduces the time a player has to wait between using active abilities.
 ```
 mcmmo.perks.cooldowns.halved
 mcmmo.perks.cooldowns.quartered
@@ -37,6 +46,8 @@ mcmmo.perks.cooldowns.thirded
 ```
 
 _**Increase chances of successful passive abilities**_
+
+This perk makes a player "lucky", meaning that they will have a higher success rate for passive abilities. Success rate is boosted by 33%.
 ```
 mcmmo.perks.lucky.acrobatics
 mcmmo.perks.lucky.archery
@@ -54,6 +65,8 @@ mcmmo.perks.lucky.woodcutting
 ```
 
 _**Increase XP gained**_
+
+This perk will boost the amount of XP earned in every skill.
 ```
 mcmmo.perks.xp.150percentboost
 mcmmo.perks.xp.50percentboost
