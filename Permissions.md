@@ -17,7 +17,7 @@ However, if you feel like `mcmmo.defaults` is giving users access to features of
 ### My admins don't have OP, what permission should I give them?
 `mcmmo.defaultsop` Implies access to all op features of mcMMO.
 
-
+===
 
 ###Using Permissions to give certain groups Perks
 mcMMO has special perks you can grant groups or users. They boost a player's XP rate or ability success rate. 
