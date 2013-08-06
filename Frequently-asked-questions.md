@@ -5,6 +5,7 @@ Please read this if you have a question, it might have been answered before.
 1. [Where can I translate mcMMO?](#wiki-translate)
 1. [When will you update?](#wiki-update)
 1. [How can I disable x?](#wiki-disable)
+1. [How can I disable mcMMO in world x?](#wiki-worlds)
 1. [How can I change my HUD?](#wiki-change_hud)
 1. [How do the new Mob healthbars work?](#wiki-healthbars)
 
@@ -19,6 +20,11 @@ We will have a release build out when we feel it's finished. In the meantime you
 
 ## <a name="disable" href="#wiki-disable">•</a>How can  I disable feature X?
 There are two ways of disabling certain features of mcMMO. The first and most used way is by giving users certain permissions, or by giving them certain negative permissions.
+
+You can find a list of all the permission nodes [[here|List Of Permissions]].
+
+## <a name="worlds" href="#wiki-worlds">•</a>How can I disable mcMMO in world x?
+To disable mcMMO (or certain parts of mcMMO) in a specific world, you need to negate permission nodes. To disable all features you can negate the permission node `mcmmo.defaults` for that world.
 
 You can find a list of all the permission nodes [[here|List Of Permissions]].
 
