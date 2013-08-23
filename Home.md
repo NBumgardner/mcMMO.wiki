@@ -8,7 +8,7 @@ This wiki is still under construction. If you want to help out, please send an e
 <center>Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!</center>  
 
 ### <center>Player? Start Here >> [[Tutorial|play]]</center>
-### <center>Admin? Start Here >> [[Tutorial|install]]</center>
+### <center>Admin? Start Here >> [[Tutorial|start]]</center>
 
 ## User Section
  * If you've never used mcMMO before you should check out the [[Basic mcMMO Tutorial|play]].
