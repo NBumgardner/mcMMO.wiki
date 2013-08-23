@@ -6,12 +6,16 @@ This can be a little big overwhelming at first, here's what each config is for:
 This file contains:
 * general plugin settings
 * party settings
-* experience values
 * database settings
 * particle effect settings
 * various other things
 
 [View default file](https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/config.yml)
+
+### experience.yml
+This file contains all experience related settings, as well as options to configure the experience formula.
+
+[View default file](https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/experience.yml)
 
 ### treasures.yml
 This file contains all the settings for the treasures dropped from the Excavation, Fishing and Herbalism abilities.  
