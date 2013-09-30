@@ -37,7 +37,6 @@ _Skill Commands_
 1. [a Command](#wiki-a)  
 1. [mcrefresh Command](#wiki-mcrefresh)  
 1. [mcgod Command](#wiki-mcgod)  
-1. [xplock Command](#wiki-xplock)  
 1. [xprate Command](#wiki-xprate)  
 1. [mmoedit Command](#wiki-mmoedit)  
 1. [addxp Command](#wiki-addxp)  
@@ -45,7 +44,7 @@ _Skill Commands_
 1. [mcremove Command](#wiki-mcremove)  
 1. [skillreset Command](#wiki-skillreset)  
 1. [mcpurge Command](#wiki-mcpurge)  
-1. [mmoupdate Command](#wiki-mmoupdate)  
+1. [mcconvert Command](#wiki-mcconvert)  
 
 ## <a name="mcc" href="#wiki-mcc">•</a>mcc Command
 #### Description:
@@ -133,5 +132,49 @@ Manage your party.
 `mcmmo.commands.party`
 #### Details:
 With the party command, you can create parties and join existing ones.   
+
+[Back to Top](#wiki-top)
+
+## <a name="a" href="#wiki-a">•</a>AdminChat Command
+#### Description:
+Toggle admin chat or send a message in admin chat.
+#### Usage:
+`/a` `/a [message]`
+#### Aliases:
+`/adminchat`   
+#### Permission:
+`mcmmo.chat.adminchat`
+#### Details:
+With this command, you can chat with your fellow admins in a private channel. Only player who can also use admin chat (have sufficient permissions) can view these messages.
+
+[Back to Top](#wiki-top)
+
+## <a name="mcrefresh" href="#wiki-mcrefresh">•</a>mcrefresh Command
+#### Description:
+Refresh all cooldowns for mcMMO
+#### Usage:
+`/mcrefresh [player]`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mcrefresh`  
+`mcmmo.commands.mcrefresh.others`  
+#### Details: 
+With this command, you can refresh your own ability cool downs, or those of the targeted player.
+
+[Back to Top](#wiki-top)
+
+## <a name="mcgod" href="#wiki-mcgod">•</a>mcgod Command
+#### Description:
+Toggle mcMMO god-mode on/off
+#### Usage:
+`/mcgod [player]`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mcgod`  
+`mcmmo.commands.mcgod.others`  
+#### Details: 
+With this command, you can toggle mcMMO god-mode on/off. While god-mode is enalbed you are invulnerable to all types of damage.
 
 [Back to Top](#wiki-top)
