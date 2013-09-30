@@ -163,3 +163,80 @@ Toggle mcMMO god-mode on/off
 With this command, you can toggle mcMMO god-mode on/off. While god-mode is enalbed you are invulnerable to all types of damage.
 
 [Back to Top](#wiki-top)
+
+## <a name="xprate" href="#wiki-xprate">•</a>xprate Command
+#### Description:
+Modify the xp rate or start an event
+#### Usage:
+`/xprate [rate]`
+`/xprate reset`
+#### Aliases:
+`/mcxprate`   
+#### Permission:
+`mcmmo.commands.xprate.all`  
+`mcmmo.commands.xprate`  
+`mcmmo.commands.xprate.reset`  
+`mcmmo.commands.xprate.set`    
+#### Details: 
+With this command, you can start an XP rate event. Type `/xprate 2` to multiply XP gained with two. More XP for everyone!
+
+[Back to Top](#wiki-top)
+
+## <a name="mmoedit" href="#wiki-mmoedit">•</a>mmoedit Command
+#### Description:
+Edit the mcMMO skill values for a user.
+#### Usage:
+`/mmoedit [player] <skill> <level>`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mmoedit`   
+`mcmmo.commands.mmoedit.others`    
+#### Details: 
+This command is used to edit a player's skill level to a specific value. Using `/mmoedit nossr50 herbalism 613` will set nossr50's Herbalism level to 613.
+
+[Back to Top](#wiki-top)
+
+## <a name="addxp" href="#wiki-addxp">•</a>addxp Command
+#### Description:
+Add mcMMO XP to a user.
+#### Usage:
+`/addxp [player] <skill> <xp>`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.addxp`   
+`mcmmo.commands.addxp.others`    
+#### Details: 
+This command is used to add XP to a user. Using `/addxp nossr50 mining 45` will add 45 XP to nossr50's current Mining XP.
+
+[Back to Top](#wiki-top)
+
+## <a name="addlevels" href="#wiki-addlevels">•</a>addlevels Command
+#### Description:
+Add mcMMO levels to a user.
+#### Usage:
+`/addlevels [player] <skill> <levels>`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.addlevels`   
+`mcmmo.commands.addlevels.others`    
+#### Details: 
+This command is used to add levels to a user. Using `/addlevels nossr50 acrobatics 12` will add 12 levels to nossr50's current Acrobatics level.
+
+[Back to Top](#wiki-top)
+
+## <a name="mcremove" href="#wiki-mcremove">•</a>mcremove Command
+#### Description:
+Remove a user from the database.
+#### Usage:
+`/mcremove [player]`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mcremove`      
+#### Details: 
+This command is used to remove a user from the database. Using `/mcremove nossr50` will remove nossr50 from the database.
+
+[Back to Top](#wiki-top)
