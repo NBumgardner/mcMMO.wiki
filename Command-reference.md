@@ -7,14 +7,15 @@ All the commands explained here.
 
 ## <a name="top" href="#wiki-top">•</a>Index
 
-#### General Commands
+   **General Commands**  
+
 1. [mcmmo Command](#wiki-mcmmo)    
 1. [mcstats Command](#wiki-mcstats)   
 1. [inspect Command](#wiki-inspect) **X**   
 1. [mctop Command](#wiki-mctop) **X**   
 1. [mcrank Command](#wiki-mcrank) **X**   
 1. [mcability Command](#wiki-mcability) **X**   
-_Skill Commands_ 
+_Skill Commands_   
 1. [acrobatics Command](#wiki-acrobatics) **X**  
 1. [archery Command](#wiki-archery) **X**  
 1. [axes Command](#wiki-axes) **X**  
@@ -27,7 +28,7 @@ _Skill Commands_
 1. [taming Command](#wiki-taming) **X**  
 1. [unarmed Command](#wiki-unarmed) **X**  
 1. [woodcutting Command](#wiki-woodcutting) **X**  
-**Party Commands**   
+**Party Commands**  
 1. [ptp Command](#wiki-ptp)  
 1. [party Command](#wiki-party)  
 1. [partychat Command](#wiki-partychat)  
