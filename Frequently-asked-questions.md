@@ -13,8 +13,11 @@ We use [GetLocalization.com](http://www.getlocalization.com/mcmmo/) for the tran
 
 ## <a name="disable" href="#wiki-disable">•</a>How can  I disable feature X?
 There are two ways of disabling certain features of mcMMO. The first and most used way is by giving users certain permissions, or by giving them certain negative permissions.
-
 You can find a list of all the permission nodes [[here|List Of Permissions]].
+
+The second way, is to disable a feature in a config file.
+
+In most occasions, you will need to handle it with permission nodes. Check the permission list first to see if you can disable the feature with permissions, if it's not there - check the config files.
 
 ## <a name="worlds" href="#wiki-worlds">•</a>How can I disable mcMMO in world x?
 To disable mcMMO (or certain parts of mcMMO) in a specific world, you need to negate permission nodes. To disable all features you can negate the permission node `mcmmo.defaults` for that world.
