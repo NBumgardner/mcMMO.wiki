@@ -13,7 +13,7 @@ All the commands explained here.
 1. [mctop Command](#wiki-mctop)   
 1. [mcrank Command](#wiki-mcrank)   
 1. [mcability Command](#wiki-mcability)   
-_Skill Commands_
+_Skill Commands_    
 1. [acrobatics Command](#wiki-acrobatics)  
 1. [archery Command](#wiki-archery)  
 1. [axes Command](#wiki-axes)  
