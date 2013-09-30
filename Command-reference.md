@@ -9,23 +9,23 @@ All the commands explained here.
 **General Commands**   
 1. [mcmmo Command](#wiki-mcmmo)   
 1. [mcstats Command](#wiki-mcstats)   
-1. [inspect Command](#wiki-inspect)   **X**
-1. [mctop Command](#wiki-mctop)   **X**
-1. [mcrank Command](#wiki-mcrank)   **X**
-1. [mcability Command](#wiki-mcability)   **X**
+1. [inspect Command](#wiki-inspect)**X**   
+1. [mctop Command](#wiki-mctop)**X**   
+1. [mcrank Command](#wiki-mcrank)**X**   
+1. [mcability Command](#wiki-mcability)**X**   
 _Skill Commands_    
-1. [acrobatics Command](#wiki-acrobatics)  
-1. [archery Command](#wiki-archery)  
-1. [axes Command](#wiki-axes)  
-1. [excavation Command](#wiki-excavation)  
-1. [fishing Command](#wiki-fishing)  
-1. [herbalism Command](#wiki-herbalism)  
-1. [mining Command](#wiki-mining)  
-1. [repair Command](#wiki-repair)  
-1. [swords Command](#wiki-swords)  
-1. [taming Command](#wiki-taming)  
-1. [unarmed Command](#wiki-unarmed)  
-1. [woodcutting Command](#wiki-woodcutting)  
+1. [acrobatics Command](#wiki-acrobatics)**X**  
+1. [archery Command](#wiki-archery)**X**  
+1. [axes Command](#wiki-axes)**X**  
+1. [excavation Command](#wiki-excavation)**X**  
+1. [fishing Command](#wiki-fishing)**X**  
+1. [herbalism Command](#wiki-herbalism)**X**  
+1. [mining Command](#wiki-mining)**X**  
+1. [repair Command](#wiki-repair)**X**  
+1. [swords Command](#wiki-swords)**X**  
+1. [taming Command](#wiki-taming)**X**  
+1. [unarmed Command](#wiki-unarmed)**X**  
+1. [woodcutting Command](#wiki-woodcutting)**X**  
 **Party Commands**   
 1. [ptp Command](#wiki-ptp)  
 1. [party Command](#wiki-party)  
