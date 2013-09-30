@@ -6,7 +6,6 @@ All the commands explained here.
 [[List Of Permissions]]  
 
 ## <a name="top" href="#wiki-top">•</a>Index
-1. [mcc Command](#wiki-mcc)   
 1. [mcmmo Command](#wiki-mcmmo)   
 1. [mcstats Command](#wiki-mcstats)   
 1. [inspect Command](#wiki-inspect)   
@@ -45,34 +44,20 @@ _Skill Commands_
 1. [skillreset Command](#wiki-skillreset)  
 1. [mcpurge Command](#wiki-mcpurge)  
 1. [mcconvert Command](#wiki-mcconvert)  
-
-## <a name="mcc" href="#wiki-mcc">•</a>mcc Command
-#### Description:
-Lists mcMMO commands.   
-#### Usage:
-`/mcc`
-#### Example:
-`/mcc`
-#### Aliases:
-`none`     
-#### Permission:
-`none`
-#### Details:
-The mcc command will show every available command.   
-
+ 
 [Back to Top](#wiki-top)
 
 ## <a name="mcmmo" href="#wiki-mcmmo">•</a>mcmmo Command
 #### Description:
-Shows a brief mod description.
+Shows a brief mod description and the available commands.
 #### Usage:
-`/mcmmo`
+`/mcmmo [commands]`
 #### Aliases:
 `none`   
 #### Permission:
 `none`
 #### Details:
-Shows a brief mod description.   
+Shows a brief mod description and the available commands.        
 
 [Back to Top](#wiki-top)
 
