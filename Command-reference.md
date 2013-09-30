@@ -6,14 +6,15 @@ All the commands explained here.
 [[List Of Permissions]]  
 
 ## <a name="top" href="#wiki-top">•</a>Index
-**General Commands**   
-1. [mcmmo Command](#wiki-mcmmo)   
+
+#### General Commands
+1. [mcmmo Command](#wiki-mcmmo)    
 1. [mcstats Command](#wiki-mcstats)   
 1. [inspect Command](#wiki-inspect) **X**   
 1. [mctop Command](#wiki-mctop) **X**   
 1. [mcrank Command](#wiki-mcrank) **X**   
 1. [mcability Command](#wiki-mcability) **X**   
-_Skill Commands_    
+_Skill Commands_ 
 1. [acrobatics Command](#wiki-acrobatics) **X**  
 1. [archery Command](#wiki-archery) **X**  
 1. [axes Command](#wiki-axes) **X**  
