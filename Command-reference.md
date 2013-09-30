@@ -240,3 +240,45 @@ Remove a user from the database.
 This command is used to remove a user from the database. Using `/mcremove nossr50` will remove nossr50 from the database.
 
 [Back to Top](#wiki-top)
+
+## <a name="skillreset" href="#wiki-skillreset">•</a>skillreset Command
+#### Description:
+Reset the level of one or all of your skills.
+#### Usage:
+`/skillreset [player] <skill>`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.skillreset`     
+`mcmmo.commands.skillreset.acrobatics`
+`mcmmo.commands.skillreset.archery`
+`mcmmo.commands.skillreset.axes`
+`mcmmo.commands.skillreset.excavation`
+`mcmmo.commands.skillreset.fishing`
+`mcmmo.commands.skillreset.herbalism`
+`mcmmo.commands.skillreset.mining`
+`mcmmo.commands.skillreset.others.all`
+`mcmmo.commands.skillreset.repair`
+`mcmmo.commands.skillreset.smelting`
+`mcmmo.commands.skillreset.swords`
+`mcmmo.commands.skillreset.taming`
+`mcmmo.commands.skillreset.unarmed`
+`mcmmo.commands.skillreset.woodcutting`
+#### Details: 
+This command is used to reset a users skill level. Using `/skillreset nossr50 herbalism` will set nossr50's Herbalism level and experience to 0. Using `/skillreset` will reset your own stats for every skill.
+
+[Back to Top](#wiki-top)
+
+## <a name="mcpurge" href="#wiki-mcpurge">•</a>mcpurge Command
+#### Description:
+Purge users with 0 powerlevel and/or who haven't connected in several months from the server DB.
+#### Usage:
+`/mcpurge`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mcpurge `  
+#### Details: 
+Using `/mcpurge` will immediately start a purge run using the settings in the config file. By default mcMMO will purge all powerless users and users who haven't connected in the last 6 months.
+
+[Back to Top](#wiki-top)
