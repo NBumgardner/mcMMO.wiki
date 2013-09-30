@@ -29,11 +29,9 @@ _Skill Commands_
 **Party Commands**   
 1. [ptp Command](#wiki-ptp)  
 1. [party Command](#wiki-party)  
-1. [p Command](#wiki-p)  
-1. [invite Command](#wiki-invite)  
-1. [accept Command](#wiki-accept)  
+1. [partychat Command](#wiki-partychat)  
 **Admin Commands**  
-1. [a Command](#wiki-a)  
+1. [adminchat Command](#wiki-adminchat)  
 1. [mcrefresh Command](#wiki-mcrefresh)  
 1. [mcgod Command](#wiki-mcgod)  
 1. [xprate Command](#wiki-xprate)  
@@ -120,17 +118,36 @@ With the party command, you can create parties and join existing ones.
 
 [Back to Top](#wiki-top)
 
-## <a name="a" href="#wiki-a">•</a>AdminChat Command
+## <a name="partychat" href="#wiki-partychat">•</a>partychat Command
+#### Description:
+Toggle Party chat or send party chat messages.   
+#### Usage:
+`/partychat [message]`
+#### Example:
+`/pc hello!`
+`/partychat`
+#### Aliases:
+`p` 
+`pc`     
+#### Permission:
+`mcmmo.chat.partychat`
+#### Details:
+With this command, you can chat with your fellow party members in a private channel. Only your party members can view these messages.  
+
+[Back to Top](#wiki-top)
+
+## <a name="adminchat" href="#wiki-adminchat">•</a>adminchat Command
 #### Description:
 Toggle admin chat or send a message in admin chat.
 #### Usage:
-`/a` `/a [message]`
+`/adminchat` `/a [message]`
 #### Aliases:
-`/adminchat`   
+`/a`   
+`/ac`   
 #### Permission:
 `mcmmo.chat.adminchat`
 #### Details:
-With this command, you can chat with your fellow admins in a private channel. Only player who can also use admin chat (have sufficient permissions) can view these messages.
+With this command, you can chat with your fellow admins in a private channel. Only players who can also use admin chat (have sufficient permissions) can view these messages.
 
 [Back to Top](#wiki-top)
 
@@ -280,5 +297,20 @@ Purge users with 0 powerlevel and/or who haven't connected in several months fro
 `mcmmo.commands.mcpurge `  
 #### Details: 
 Using `/mcpurge` will immediately start a purge run using the settings in the config file. By default mcMMO will purge all powerless users and users who haven't connected in the last 6 months.
+
+[Back to Top](#wiki-top)
+
+## <a name="mcconvert" href="#wiki-mcconvert">•</a>mcconvert Command
+#### Description:
+Convert between different database and formula types.
+#### Usage:
+`/mcconvert database <flatfile|sql>`
+`/mcconvert experience <linear|exponential>`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mcconvert`  
+#### Details: 
+This command can be used to convert a flatfile database to MySQL, or the other way round. It is also used to convert from a linear XP formula to an exponential shaped formula curve.
 
 [Back to Top](#wiki-top)
