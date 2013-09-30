@@ -9,10 +9,10 @@ All the commands explained here.
 **General Commands**   
 1. [mcmmo Command](#wiki-mcmmo)   
 1. [mcstats Command](#wiki-mcstats)   
-1. [inspect Command](#wiki-inspect)   
-1. [mctop Command](#wiki-mctop)   
-1. [mcrank Command](#wiki-mcrank)   
-1. [mcability Command](#wiki-mcability)   
+1. [inspect Command](#wiki-inspect)   **X**
+1. [mctop Command](#wiki-mctop)   **X**
+1. [mcrank Command](#wiki-mcrank)   **X**
+1. [mcability Command](#wiki-mcability)   **X**
 _Skill Commands_    
 1. [acrobatics Command](#wiki-acrobatics)  
 1. [archery Command](#wiki-archery)  
