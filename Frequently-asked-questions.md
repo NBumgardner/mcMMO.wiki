@@ -6,7 +6,6 @@ Please read this if you have a question, it might have been answered before.
 1. [When will you update?](#wiki-update)
 1. [How can I disable x?](#wiki-disable)
 1. [How can I disable mcMMO in world x?](#wiki-worlds)
-1. [How can I change my HUD?](#wiki-change_hud)
 1. [How do the new Mob healthbars work?](#wiki-healthbars)
 
 ## <a name="update" href="#wiki-superbreaker">•</a>Why doesn't SuperBreaker insta-break Obsidian anymore!?
@@ -27,9 +26,6 @@ You can find a list of all the permission nodes [[here|List Of Permissions]].
 To disable mcMMO (or certain parts of mcMMO) in a specific world, you need to negate permission nodes. To disable all features you can negate the permission node `mcmmo.defaults` for that world.
 
 You can find a list of all the permission nodes [[here|List Of Permissions]].
-
-## <a name="change_hud" href="#wiki-change_hud">•</a>How can I change my HUD style? (Spoutcraft)
-You can use `/mchud standard`, `/mchud small` or `/mchud retro` to change the HUD style. It is also possible to change your HUD style by pressing the M key. A UI will popup where you can change the HUD style as well.
 
 ## <a name="healthbars" href="#wiki-healthbars">•</a>How do the new Mob healthbars work?
 "During combat, players will now see a healthbar appear over the head of hostile mobs when they are damaged.  
