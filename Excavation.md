@@ -52,7 +52,7 @@ There might be more than one drop per one dug block. Occasionally, Treasure Hunt
 <tr><td>Cake</td><td>Grass, Dirt, Gravel, Sand, or Clay Blocks</td><td>750</td><td>3000</td><td>0.05%</td></tr>
 <tr><td>Netherrack</td><td>Gravel</td><td>850</td><td>30</td><td>0.5%</td></tr>
 <tr><td>Quartz</td><td>Dirt, Sand, Gravel, Mycelium or Soul Sand</td><td>850</td><td>100</td><td>0.5%</td></tr>
-<tr><td>Name Tags</td><td>Gravel</td><td>250</td><td>3000</td><td>0.05%</td></tr>
+<tr><td>Name Tags</td><td>Dirt, Grass, Sand, Gravel, Clay, Mycelium or Soul Sand</td><td>250</td><td>3000</td><td>0.05%</td></tr>
 </tablebody></table>
 
 *Note: If you are bewildered on why you are getting things not on the list (ie. coal from dirt, cobble from sand etc.),<span style="font-style: italic;"> </span>''please note that<span style="font-weight: bold;"> </span>''it is your server ''owner/admin'' modifying the plugin and it's not original McMMO.''
