@@ -42,19 +42,17 @@ There might be more than one drop per one dug block. Occasionally, Treasure Hunt
 <tr><td>Apple</td><td>Mycelium</td><td>250</td><td>100</td><td>0.1%</td></tr>
 <tr><td>String</td><td>Clay Block</td><td>250</td><td>200</td><td>5%</td></tr>
 <tr><td>Green Music Disc</td><td>Grass, Dirt, Gravel, Sand, or Clay Blocks</td><td>250</td><td>3000</td><td>0.05%</td></tr>
-<tr><td>Cocoa Beans</td><td>Grass</td><td>350</td><td>80</td><td>1.33%</td></tr>
-<tr><td>Cocoa Beans</td><td>Mycelium</td><td>350</td><td>80</td><td>1.33%</td></tr>
-<tr><td>Cocoa Beans</td><td>Dirt</td><td>350</td><td>100</td><td>1.33</td></tr>
+<tr><td>Cocoa Beans</td><td>Grass, Mycelium, Dirt</td><td>350</td><td>80</td><td>1.33%</td></tr>
 <tr><td>Diamond</td><td>Grass, Dirt, Gravel, Sand, or Clay Blocks</td><td>350</td><td>1000</td><td>0.13%</td></tr>
-<tr><td> Mushroom, Brown OR Red</td><td>Grass</td><td>500</td><td>80</td><td>0.5%</td></tr>
-<tr><td>Mushroom, Brown OR Red</td><td>Mycelium</td><td>500</td><td>80</td><td>0.5%</td></tr>
-<tr><td>Mushroom, Brown OR Red</td><td>Dirt</td><td>500</td><td>80</td><td>0.5%</td></tr>
+<tr><td> Mushroom, Brown OR Red</td><td>Grass, Mycelium, Dirt</td><td>500</td><td>80</td><td>0.5%</td></tr>
 <tr><td>Bucket (Empty)</td><td>Clay block</td><td>500</td><td>100</td><td>0.1%</td></tr>
 <tr><td>Clock (Watch)</td><td>Clay block</td><td>500</td><td>100</td><td>0.1%</td></tr>
 <tr><td>Soul Sand</td><td>Sand</td><td>650</td><td>80</td><td>0.5%</td></tr>
 <tr><td>Cobweb</td><td>Clay block</td><td>750</td><td>150</td><td>5%</td></tr>
 <tr><td>Cake</td><td>Grass, Dirt, Gravel, Sand, or Clay Blocks</td><td>750</td><td>3000</td><td>0.05%</td></tr>
-<tr><td>Netherrack</td><td>Gravel</td><td>850</td><td>3000</td><td>0.5%</td></tr>
+<tr><td>Netherrack</td><td>Gravel</td><td>850</td><td>30</td><td>0.5%</td></tr>
+<tr><td>Quartz</td><td>Dirt, Sand, Gravel, Mycelium or Soul Sand</td><td>850</td><td>100</td><td>0.5%</td></tr>
+<tr><td>Name Tags</td><td>Gravel</td><td>250</td><td>3000</td><td>0.05%</td></tr>
 </tablebody></table>
 
 *Note: If you are bewildered on why you are getting things not on the list (ie. coal from dirt, cobble from sand etc.),<span style="font-style: italic;"> </span>''please note that<span style="font-weight: bold;"> </span>''it is your server ''owner/admin'' modifying the plugin and it's not original McMMO.''
