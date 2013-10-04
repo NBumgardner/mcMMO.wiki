@@ -20,26 +20,20 @@ There might be more than one drop per one dug block. Occasionally, Treasure Hunt
 
 <table><tablebody>
 <tr><td>Drop</td><td>Dig block</td><td>Skill req.</td><td>XP rewarded</td><td>Chance</td></tr>
-<tr><td>Dirt</td><td>Grass</td><td>0</td><td>40</td><td>100%</td></tr>
-<tr><td>Dirt</td><td>Mycelium</td><td>0</td><td>40</td><td>100%</td></tr>
-<tr><td>Dirt</td><td>Dirt</td><td>0</td><td>40</td><td>100%</td></tr>
+<tr><td>Dirt</td><td>Grass, Mycelium or Dirt</td><td>0</td><td>40</td><td>100%</td></tr>
 <tr><td>Gravel</td><td>Gravel</td><td>0</td><td>40</td><td>90%</td></tr>
 <tr><td>Flint</td><td>Gravel</td><td>0</td><td>40</td><td>10%</td></tr>
 <tr><td>Sand</td><td>Sand</td><td>0</td><td>40</td><td>100%</td></tr>
 <tr><td>Soul Sand</td><td>Soul Sand</td><td>0</td><td>40</td><td>100%</td></tr>
 <tr><td>Clay (x4)</td><td>Clay block</td><td>0</td><td>40</td><td>100%</td></tr>
 <tr><td>Map</td><td>Clay block</td><td>25</td><td>200</td><td>2%</td></tr>
-<tr><td>Glowstone Dust</td><td>Grass</td><td>25</td><td>80</td><td>5%</td></tr>
-<tr><td>Glowstone Dust</td><td>Mycelium</td><td>25</td><td>80</td><td>5%</td></tr>
-<tr><td>Glowstone Dust</td><td>Dirt</td><td>25</td><td>80</td><td>5%</td></tr>
-<tr><td>Glowstone Dust</td><td>Sand</td><td>25</td><td>80</td><td>5%</td></tr>
+<tr><td>Glowstone Dust</td><td>Grass, Mycelium, Dirt or Sand</td><td>25</td><td>80</td><td>5%</td></tr>
 <tr><td>Gunpowder</td><td>Gravel</td><td>75</td><td>30</td><td>10%</td></tr>
 <tr><td>Slimeball</td><td>Clay block</td><td>150</td><td>10</td><td>1%</td></tr>
 <tr><td>Bone</td><td>Gravel</td><td>175</td><td>30</td><td>10%</td></tr>
 <tr><td>Egg</td><td>Grass</td><td>250</td><td>100</td><td>1%</td></tr>
 <tr><td>Gold Music Disc</td><td>Grass, Dirt, Gravel, Sand, or Clay Blocks</td><td>250</td><td>3000</td><td>0.05%</td></tr>
-<tr><td>Apple</td><td>Grass</td><td>250</td><td>100</td><td>0.1%</td></tr>
-<tr><td>Apple</td><td>Mycelium</td><td>250</td><td>100</td><td>0.1%</td></tr>
+<tr><td>Apple</td><td>Grass or Mycelium</td><td>250</td><td>100</td><td>0.1%</td></tr>
 <tr><td>String</td><td>Clay Block</td><td>250</td><td>200</td><td>5%</td></tr>
 <tr><td>Green Music Disc</td><td>Grass, Dirt, Gravel, Sand, or Clay Blocks</td><td>250</td><td>3000</td><td>0.05%</td></tr>
 <tr><td>Cocoa Beans</td><td>Grass, Mycelium, Dirt</td><td>350</td><td>80</td><td>1.33%</td></tr>
