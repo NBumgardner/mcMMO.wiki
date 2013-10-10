@@ -34,6 +34,10 @@ This perk boosts the active ability length for every skill the player has access
 mcmmo.perks.activationtime.eightseconds
 mcmmo.perks.activationtime.fourseconds
 mcmmo.perks.activationtime.twelveseconds
+OR
+mcmmo.perks.activationtime.eightseconds.<skillname>
+mcmmo.perks.activationtime.fourseconds.<skillname>
+mcmmo.perks.activationtime.twelveseconds.<skillname>
 ```
 
 _**Reduce ability cool downs**_
@@ -43,6 +47,10 @@ This perk reduces the time a player has to wait between using active abilities.
 mcmmo.perks.cooldowns.halved
 mcmmo.perks.cooldowns.quartered
 mcmmo.perks.cooldowns.thirded
+OR
+mcmmo.perks.cooldowns.halved.<skillname>
+mcmmo.perks.cooldowns.quartered.<skillname>
+mcmmo.perks.cooldowns.thirded.<skillname>
 ```
 
 _**Increase chances of successful passive abilities**_
@@ -73,4 +81,10 @@ mcmmo.perks.xp.50percentboost
 mcmmo.perks.xp.double
 mcmmo.perks.xp.quadruple
 mcmmo.perks.xp.triple
+OR
+mcmmo.perks.xp.150percentboost.<skillname>
+mcmmo.perks.xp.50percentboost.<skillname>
+mcmmo.perks.xp.double.<skillname>
+mcmmo.perks.xp.quadruple.<skillname>
+mcmmo.perks.xp.triple.<skillname>
 ```
