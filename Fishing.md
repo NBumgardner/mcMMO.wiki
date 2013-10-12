@@ -19,6 +19,7 @@ Player has a chance to find random items in addition to the fishes they reel in.
 
 There is a 6.12% to 25% chance for the item pulled to be randomly enchanted. The strength/level of enchantment and odds of said item being enchanted depends on Fishing level and Treasure Hunter Tier.
 
+#### <a name="Item drop rates"/> Item drop rates
 <table>
   <tr>
     <th>Rarity</th>
@@ -109,7 +110,8 @@ There is a 6.12% to 25% chance for the item pulled to be randomly enchanted. The
     <td>0.33%</td>
   </tr>
 </table>
-				
+	
+#### <a name="Item loot table"/> Item loot table			
 <table>
   <tr>
     <th>Common</th>
