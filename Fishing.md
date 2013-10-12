@@ -1,4 +1,4 @@
- "It's more than a challenge to make Fishing rewarding and interesting enough to spend time on, so what I've done is gone the traditional RPG route. When you fish you will have a chance to find treasure. The lowest chance to find treasure starts at 20%. Among this treasure you can find magic items. You will find better items as your skill progresses and the chance of finding magic items will also increase." - mcMMO Team.
+ "It's more than a challenge to make Fishing rewarding and interesting enough to spend time on, so what we've done is gone the traditional RPG route. When you fish you will have a chance to find treasure. Among this treasure you can find magic items. You will find better items as your skill progresses and the chance of finding magic items will also increase." - mcMMO Team.
 
 At skill level 150+ you will be able to hook items off of mobs, allowing an easier way to farm certain mob items. For example, if you desperately need eggs you can simply use the fishing rod to obtain the item by casting your line into a chicken.
 
@@ -17,123 +17,148 @@ _Unlocks at level 50_
 ### <a name="Treasure Hunter"/> Treasure Hunter
 Player has a chance to find random items in addition to the fishes they reel in. Chance and quality of items increase as Fishing skill is leveled up!
 
-There is a 6.67% to 33.33% chance for the item pulled to be randomly enchanted. The strength/level of enchantment and odds of said item being enchanted depends on Fishing level and Treasure Hunter Tier.
+There is a 6.12% to 25% chance for the item pulled to be randomly enchanted. The strength/level of enchantment and odds of said item being enchanted depends on Fishing level and Treasure Hunter Tier.
 
 <table>
   <tr>
-    <th>Tier</th>
-    <th>Drop</th>
-    <th>Level Range</th>
-    <th>Drop Chance</td>
+    <th>Rarity</th>
+    <th>Tier 1</th>
+    <th>Tier 2</th>
+    <th>Tier 3</th>
+    <th>Tier 4</th>
+    <th>Tier 5</th>
+    <th>Tier 6</th>
+    <th>Tier 7</th>
+    <th>Tier 8</th>
   </tr>
   <tr>
-    <td>1</td>
+    <td>Traps</td>
+    <td>7.68%</td>
+    <td>2.5%</td>
+    <td>1.5%</td>
+    <td>1%</td>
+    <td>0.25%</td>
+    <td>0.1%</td>
+    <td>0.05%</td>
+    <td>0.01%</td>
+  </tr>
+  <tr>
+    <td>Common</td>
+    <td>7.5%</td>
+    <td>6.5%</td>
+    <td>3.5%</td>
+    <td>2%</td>
+    <td>1.5%</td>
+    <td>1%</td>
+    <td>0.25%</td>
+    <td>0.1%</td>
+  </tr>
+  <tr>
+    <td>Uncommon</td>
+    <td>1.25%</td>
+    <td>1.75%</td>
+    <td>2.75%</td>
+    <td>3.5%</td>
+    <td>3.75%</td>
+    <td>3.25%</td>
+    <td>2.75%</td>
+    <td>1.5%</td>
+  </tr>
+  <tr>
+    <td>Rare</td>
+    <td>0.25%</td>
+    <td>0.75%</td>
+    <td>1.25%</td>
+    <td>2.25%</td>
+    <td>2.5%</td>
+    <td>3.75%</td>
+    <td>4%</td>
+    <td>6%</td>
+  </tr>
+  <tr>
+    <td>Epic</td>
+    <td>0.1%</td>
+    <td>0.5%</td>
+    <td>1%</td>
+    <td>1.5%</td>
+    <td>2%</td>
+    <td>2.5%</td>
+    <td>5%</td>
+    <td>7.5%</td>
+  </tr>
+  <tr>
+    <td>Legendary</td>
+    <td>0.01%</td>
+    <td>0.05%</td>
+    <td>0.1%</td>
+    <td>0.25%</td>
+    <td>1%</td>
+    <td>1.5%</td>
+    <td>2.5%</td>
+    <td>5%</td>
+  </tr>
+  <tr>
+    <td>Record</td>
+    <td>0.01%</td>
+    <td>0.01%</td>
+    <td>0.01%</td>
+    <td>0.01%</td>
+    <td>0.01%</td>
+    <td>0.1%</td>
+    <td>0.25%</td>
+    <td>0.33%</td>
+  </tr>
+</table>
+				
+<table>
+  <tr>
+    <th>Common</th>
+    <th>Uncommon</th>
+    <th>Rare</th>
+    <th>Epic</th>
+    <th>Legendary</th>
+    <th>Records</th>
+  </tr>
+  <tr>
     <td>Wooden Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
-    <td>0-300</td>
-    <td>20%</td>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Leather Armor (Boots, Legs, Chest, Helmet)</td>
-    <td>0-600</td>
-    <td>20%</td>
-  </tr>
-  <tr>
-    <td>1</td>
     <td>Stone Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
-    <td>0+</td>
-    <td>20%</td>
-  </tr>
-  <tr>
-    <td>2</td>
     <td>Iron Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
-    <td>200+</td>
-    <td>25%</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Iron Armor (Boots, Legs, Chest, Helmet)</td>
-    <td>200+</td>
-    <td>25%</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Ender Pearl</td>
-    <td>200+</td>
-    <td>25%</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>Gold Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
-    <td>400+</td>
-    <td>30%</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>Gold Armor (Boots, Legs, Chest, Helmet)</td>
-    <td>400+</td>
-    <td>30%</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>Blaze Rod</td>
-    <td>400+</td>
-    <td>30%</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>Music Discs: blocks, chirp, and far</td>
-    <td>400+</td>
-    <td>30%</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Diamond Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
-    <td>600+</td>
-    <td>35%</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Diamond Armor (Boots, Legs, Chest, Helmet)</td>
-    <td>600+</td>
-    <td>35%</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Ghast Tear</td>
-    <td>600+</td>
-    <td>35%</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Music Discs: mall, mellohi, stal, strad, ward, and 11</td>
-    <td>600+</td>
-    <td>35%</td>
-  </tr>
-  <tr>
-    <td>5</td>
     <td>Diamonds (1 - 5)</td>
-    <td>800+</td>
-    <td>40%</td>
+    <td>Diamond Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>Music Discs: mall, mellohi, stal, strad, ward, and 11</td>
   </tr>
   <tr>
-    <td>5</td>
-    <td>Iron Ingots (1 - 5)</td>
-    <td>800+</td>
-    <td>40%</td>
+    <td>Leather Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>Gold Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>Blaze Rod</td>
+    <td>Iron Armor (Boots, Legs, Chest, Helmet)</td>
+    <td>Diamond Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td></td>
   </tr>
   <tr>
-    <td>5</td>
-    <td>Gold Ingots (1 - 5)</td>
-    <td>800+</td>
-    <td>40%</td>
-  </tr>
-  <tr>
-    <td>5</td>
     <td>Lapis Lazuli (10 - 20)</td>
-    <td>800+</td>
-    <td>40%</td>
+    <td>Gold Tools (Shovel, Axe, Pickaxe, Hoe or Sword)</td>
+    <td>Bow</td>
+    <td>Ghast Tear</td>
+    <td></td>
+    <td></td>
   </tr>
+  <tr>
+    <td></td>
+    <td>Iron Ingots (1 - 5)</td>
+    <td>Ender Pearl</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Gold Ingots (1 - 5)</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>	
 </table>
 
 ### <a name="Magic Hunter"/> Magic Hunter
