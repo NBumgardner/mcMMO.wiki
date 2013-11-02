@@ -105,9 +105,9 @@ There is a 6.12% to 25% chance for the item pulled to be randomly enchanted. The
     <td>0.01%</td>
     <td>0.01%</td>
     <td>0.01%</td>
-    <td>0.1%</td>
+    <td>0.05%</td>
+    <td>0.10%</td>
     <td>0.25%</td>
-    <td>0.33%</td>
   </tr>
 </table>
 	
