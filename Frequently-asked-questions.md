@@ -4,6 +4,7 @@ Please read this if you have a question, it might have been answered before.
 1. [Where can I translate mcMMO?](#wiki-translate)
 1. [How can I disable x?](#wiki-disable)
 1. [How can I disable mcMMO in world x?](#wiki-worlds)
+1. [Hoc do I enable timings?](#wiki-timings)
 1. [When will you update?](#wiki-update)
 1. [How do the new Mob healthbars work?](#wiki-healthbars)
 1. [Why doesn't SuperBreaker insta-break Obsidian anymore!?](#wiki-superbreaker)
@@ -23,6 +24,14 @@ In most occasions, you will need to handle it with permission nodes. Check the p
 To disable mcMMO (or certain parts of mcMMO) in a specific world, you need to negate permission nodes. To disable all features you can negate the permission node `mcmmo.defaults` for that world.
 
 You can find a list of all the permission nodes [[here|List Of Permissions]].
+
+## <a name="timings" href="#wiki-timings">•</a>How do I enable timings?
+With Craftbukkit you can now log how long it takes for each plugin to do it’s thing. 
+
+* In the `bukkit.yml` file change this setting to true: `plugin-profiling: true`.
+* Restart the server and let it run for a few minutes with players playing normally.
+* Do the command /timings merged and then go to the `~/your_server_folder/timings` folder and find the latest file. This contains all the times for each plugin on the server.
+* Copy the contents of this file and paste it on http://www.aikar.co/timings.php and copy the shareable link
 
 ## <a name="update" href="#wiki-update">•</a>When will you update mcMMO for CB x.x.x?
 We will have a release build out when we feel it's finished. In the meantime you can use a [dev build](http://ci.mcmmo.info/job/mcMMO/).
