@@ -4,7 +4,7 @@ Please read this if you have a question, it might have been answered before.
 1. [Where can I translate mcMMO?](#wiki-translate)
 1. [How can I disable x?](#wiki-disable)
 1. [How can I disable mcMMO in world x?](#wiki-worlds)
-1. [Hoc do I enable timings?](#wiki-timings)
+1. [How do I enable timings?](#wiki-timings)
 1. [When will you update?](#wiki-update)
 1. [How do the new Mob healthbars work?](#wiki-healthbars)
 1. [Why doesn't SuperBreaker insta-break Obsidian anymore!?](#wiki-superbreaker)
