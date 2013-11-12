@@ -292,4 +292,8 @@ Note: These are the default settings. They can be changed in the configuration f
     <td>Getting Treasure</td>
     <td>1000 (Calculated as "Catching a fish" + 200)</td>
   </tr>
+  <tr>
+    <td>Successful Shake</td>
+    <td>50</td>
+  </tr>
 </table>
