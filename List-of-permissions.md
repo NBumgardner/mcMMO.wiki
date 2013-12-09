@@ -35,7 +35,7 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.archery.bonusdamage</code>
+      <code>mcmmo.ability.archery.skillshot</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the archery ability [[Skill Shot|Archery]].</td>
@@ -56,7 +56,7 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.axes.bonusdamage</code>
+      <code>mcmmo.ability.axes.axemastery</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the axes ability [[Axe Mastery|Axes]].</td>
@@ -490,7 +490,7 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.unarmed.bonusdamage</code>
+      <code>mcmmo.ability.unarmed.iromarm</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the unarmed ability [[Iron Arm Style|Unarmed]].</td>
@@ -1891,7 +1891,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
     <td>Everyone</td>
     <td>Implies access to all [[archery|Archery]] abilities.<br><br><b>Children:</b>
       <ul>
-        <li><code>mcmmo.ability.archery.bonusdamage</code></li>
+        <li><code>mcmmo.ability.archery.skillshot</code></li>
         <li><code>mcmmo.ability.archery.daze</code></li>
         <li><code>mcmmo.ability.archery.trackarrows</code></li>
       </ul>
@@ -1915,7 +1915,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
     <td>Everyone</td>
     <td>Implies access to all [[axes|Axes]] abilities.<br><br><b>Children:</b>
       <ul>
-        <li><code>mcmmo.ability.axes.bonusdamage</code></li>
+        <li><code>mcmmo.ability.axes.axemastery</code></li>
         <li><code>mcmmo.ability.axes.criticalhit</code></li>
         <li><code>mcmmo.ability.axes.greaterimpact</code></li>
         <li><code>mcmmo.ability.axes.impact</code></li>
@@ -2388,7 +2388,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
       <ul>
         <li><code>mcmmo.ability.unarmed.berserk</code></li>
         <li><code>mcmmo.ability.unarmed.blockcracker</code></li>
-        <li><code>mcmmo.ability.unarmed.bonusdamage</code></li>
+        <li><code>mcmmo.ability.unarmed.ironarm</code></li>
         <li><code>mcmmo.ability.unarmed.deflect</code></li>
         <li><code>mcmmo.ability.unarmed.disarm</code></li>
         <li><code>mcmmo.ability.unarmed.irongrip</code></li>
@@ -3549,10 +3549,10 @@ This is a full list of mcMMO permissions. It is not formatted, allowing for easy
 mcmmo.ability.acrobatics.dodge
 mcmmo.ability.acrobatics.gracefulroll
 mcmmo.ability.acrobatics.roll
-mcmmo.ability.archery.bonusdamage
+mcmmo.ability.archery.skillshot
 mcmmo.ability.archery.daze
 mcmmo.ability.archery.trackarrows
-mcmmo.ability.axes.bonusdamage
+mcmmo.ability.axes.axemastery
 mcmmo.ability.axes.criticalhit
 mcmmo.ability.axes.greaterimpact
 mcmmo.ability.axes.impact
@@ -3614,7 +3614,7 @@ mcmmo.ability.taming.shockproof
 mcmmo.ability.taming.thickfur
 mcmmo.ability.unarmed.berserk
 mcmmo.ability.unarmed.blockcracker
-mcmmo.ability.unarmed.bonusdamage
+mcmmo.ability.unarmed.ironarm
 mcmmo.ability.unarmed.deflect
 mcmmo.ability.unarmed.disarm
 mcmmo.ability.unarmed.irongrip
