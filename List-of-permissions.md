@@ -576,7 +576,7 @@ These permission nodes are used to determine whether or not a player has access 
     <td>
       <code>mcmmo.chat.partychat</code>
     </td>
-    <td>Op</td>
+    <td>Everyone</td>
     <td>Allows access to party chat.</td>
   </tr>
   <tr>
