@@ -33,5 +33,10 @@ We have a few pre-made mod config files, made by various mcMMO users. Credits to
 #### UndergroundBiomes 1.6.x - 0.4.2c 
 * [underground_biomes.blocks.yml](https://github.com/mcMMO-Dev/mcMMO/blob/master/extras/mods/underground_biomes.blocks.yml) 
 
+#### The Lord of the Rings Mod - Public Beta 11.1
+* [LOTR.tools.yml](https://github.com/mcMMO-Dev/mcMMO/blob/master/extras/mods/LOTR.tools.yml) 
+* [LOTR.armor.yml](https://github.com/mcMMO-Dev/mcMMO/blob/master/extras/mods/LOTR.armor.yml) 
+* [LOTR.blocks.yml](https://github.com/mcMMO-Dev/mcMMO/blob/master/extras/mods/LOTR.blocks.yml) 	
+
 ### Legacy
  * [Tekkit-1.2.5](https://github.com/mcMMO-Dev/mcMMO/wiki/Tekkit)
