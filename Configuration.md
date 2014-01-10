@@ -34,3 +34,7 @@ You do not need to modify this file except to change parents of child skills
 This file contains sensitive settings, only change things in here if you know what you're doing!
 You will need to reset any values in this config every time you update mcMMO!  
 [View default file](https://github.com/mcMMO-Dev/mcMMO/blob/master/src/main/resources/hidden.yml)
+
+----
+### Using mods?
+Check out [this page](https://github.com/mcMMO-Dev/mcMMO/wiki/Mod-Config-files) with mod config presets.
