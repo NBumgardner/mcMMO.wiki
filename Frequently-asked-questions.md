@@ -5,6 +5,7 @@ Please read this if you have a question, it might have been answered before.
 1. [How can I disable x?](#wiki-disable)
 1. [How can I disable mcMMO in world x?](#wiki-worlds)
 1. [How do I enable timings?](#wiki-timings)
+1. [How to convert flatfile to MySQL? (or the other way round)](#wiki-convertdatabase)
 1. [When will you update?](#wiki-update)
 1. [How do the new Mob healthbars work?](#wiki-healthbars)
 1. [Why doesn't SuperBreaker insta-break Obsidian anymore!?](#wiki-superbreaker)
@@ -32,6 +33,14 @@ With Craftbukkit you can now log how long it takes for each plugin to do it’s 
 * Restart the server and let it run for a few minutes with players playing normally.
 * Do the command /timings merged and then go to the `~/your_server_folder/timings` folder and find the latest file. This contains all the times for each plugin on the server.
 * Copy the contents of this file and paste it on http://www.aikar.co/timings.php and copy the shareable link
+
+## <a name="convertdatabase" href="#wiki-convertdatabase">•</a>How to convert flatfile to MySQL? (or the other way round)
+
+First, it is recommended that you stop the server and encourage people not to join during the conversion process.
+
+If you want to convert your users from Flatfile storage to MySQL storage, the first thing you need to do is set up the MySQL database connection in config.yml - i.e. mcMMO should print out "The connection to mySQL was a success!" in the server console when it starts up. Once the server starts up, type `mcconvert database flatfile` in the server console. It will give status reports and tell you when it is done.
+
+If you want to convert your users from MySQL storage to Flatfile, change `MySql: Enabled: true` in config.yml to false - but do not erase the other MySQL configuration data. The MySQL server must still be running when you do the conversion. Once you start up the server, and mcMMO does not connect to MySQL immediately, type `mcconvert database sql` in the server console. It will give status reports and tell you when it is done.
 
 ## <a name="update" href="#wiki-update">•</a>When will you update mcMMO for CB x.x.x?
 We will have a release build out when we feel it's finished. In the meantime you can use a [dev build](http://ci.mcmmo.info/job/mcMMO/).
