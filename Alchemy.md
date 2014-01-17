@@ -23,19 +23,19 @@ Concoctions allows brewing of more potions with custom ingredients. Which specia
   </tr>
   <tr>
     <td>2</td>
-    <td>Carrot <b>(Potion of Haste)</b>, Slimeball <b>(Potion of Dullness)</b></td>
+    <td>Carrot <b>(Potion of Haste)</b><br></br>Slimeball <b>(Potion of Dullness)</b></td>
   </tr>
   <tr>
     <td>3</td>
-    <td>Quartz <b>(Potion of Absorption)</b>, Red Mushroom <b>(Potion of Leaping)</b></td>
+    <td>Quartz <b>(Potion of Absorption)</b><br></br>Red Mushroom <b>(Potion of Leaping)</b></td>
   </tr>
   <tr>
     <td>4</td>
-    <td>Apple <b>(Potion of Health Boost)</b>, Rotten Flesh <b>(Potion of Hunger)</b></td>
+    <td>Apple <b>(Potion of Health Boost)</b><br></br>Rotten Flesh <b>(Potion of Hunger)</b></td>
   </tr>
   <tr>
     <td>5</td>
-    <td>Brown Mushroom <b>(Potion of Nausea)</b>, Ink Sack <b>(Potion of Blindness)</b></td>
+    <td>Brown Mushroom <b>(Potion of Nausea)</b><br></br>Ink Sack <b>(Potion of Blindness)</b></td>
   </tr>
   <tr>
     <td>6</td>
