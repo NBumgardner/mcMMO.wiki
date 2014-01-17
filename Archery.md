@@ -179,25 +179,4 @@
 </tr>
 </tbody>
 </table>
-<p>
-<br>
-</p>
-<h2>
-<span class="mw-headline" id="Leveling_Archery">Leveling Archery</span>
-</h2>
-<h3>
-<span class="mw-headline" id="Mob_Farm_Shooting_Gallery">Mob Farm Shooting Gallery</span>
-</h3>
-<p>Note: to do this, you'll be building a natural spawner, not using a mob spawner. (mob spawners don't give combat exp)
-</p>
-<p>
-
-
-First off, you need to make the mob grinder found
-
-
-<i>here</i>
-
-
-, whether it's above ground our underground. Remember to have the drop be 20 or so blocks, rather than 24, so the mobs don't die. At the drop where the mobs end up, build a square so that all you can see of the mob is it's feet, or lower-half, as this prevents the mob from targeting you. Now wait for mobs to spawn and shoot away! Works best with Infinity I, but if you have no shortage of arrows, then feel free to level up your repair using a normal bow.</p>
 
