@@ -23,6 +23,7 @@ Find out more about these skills here:
 ### Miscellaneous:
 * [[Repair|repair]]
 * [[Acrobatics|acrobatics]]
+* [[Alchemy|alchemy]]
 
 ## Child skills:
 * [[Smelting|smelting]] ([[Repair|repair]] + [[Mining|mining]])
