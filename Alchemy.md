@@ -11,30 +11,42 @@ Catalysis speeds of the brewing process, with a max speed of 4x at level 1000. T
 ###Concoctions
 Concoctions allows brewing of more potions with custom ingredients. Which special ingredients are unlocked is determined by your Rank. There are 8 ranks to unlock.
 
-####Concoctions tier 1 ingredients:
-Blaze Powder, Fermented Spider Eye, Ghast Tear, Redstone, Glowstone Dust, Sugar, Glistering Melon, Golden Carrot, Magma Cream, Nether Wart, Spider Eye, Suplhur, Water Lily, Pufferfish (Vanilla Potions)
 
-####Concoctions tier 2 ingredients:
-Carrot (Potion of Haste)
-Slimeball (Potion of Dullness)
-
-####Concoctions tier 3 ingredients:
-Quartz (Potion of Absorption)
-Red Mushroom (Potion of Leaping)
-
-####Concoctions tier 4 ingredients:
-Apple (Potion of Health Boost)
-Rotten Flesh (Potion of Hunger)
-
-####Concoctions tier 5 ingredients:
-Brown Mushroom (Potion of Nausea)
-Ink Sack (Potion of Blindness)
-
-####Concoctions tier 6 ingredients:
-Fern (Potion of Saturation)
-
-####Concoctions tier 7 ingredients:
-Poisonous Potato (Potion of Decay)
-
-####Concoctions tier 8 ingredients:
-Regular Golden Apple (Potion of Resistance)
+<table>
+  <tr>
+    <th>Rank</th>
+    <th>Unlocked ingredients (Potion which it is used in)</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Blaze Powder, Fermented Spider Eye, Ghast Tear, Redstone, Glowstone Dust, Sugar, Glistering Melon, Golden Carrot, Magma Cream, Nether Wart, Spider Eye, Suplhur, Water Lily, Pufferfish <b>(All Vanilla Potions)</b></td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Carrot <b>(Potion of Haste)</b>, Slimeball <b>(Potion of Dullness)</b></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Quartz <b>(Potion of Absorption)</b>, Red Mushroom <b>(Potion of Leaping)</b></td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Apple <b>(Potion of Health Boost)</b>, Rotten Flesh <b>(Potion of Hunger)</b></td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Brown Mushroom <b>(Potion of Nausea)</b>, Ink Sack <b>(Potion of Blindness)</b></td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Fern <b>(Potion of Saturation)</b></td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Poisonous Potato <b>(Potion of Decay)</b></td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Regular Golden Apple <b>(Potion of Resistance)</b></td>
+  </tr>
+</table>
