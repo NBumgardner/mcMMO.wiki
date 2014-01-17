@@ -1,9 +1,7 @@
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
-**Alchemy**
-
-Alchemy is about brewing potions. It provides a speed increase in the potion brew time, as well as the addition of new (previously) unobtainable potions.
+**Alchemy** is about brewing potions. It provides a speed increase in the potion brew time, as well as the addition of new (previously) unobtainable potions.
 
 ##Passive Abilities
 
