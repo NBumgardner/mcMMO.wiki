@@ -1659,6 +1659,13 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.perks.xp.customboost</code>
+    </td>
+    <td>False</td>
+    <td>Multiplies any mcMMO experience earned by the boost amount defined in the experience config.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.perks.xp.double</code>
     </td>
     <td>False</td>
@@ -3210,6 +3217,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.perks.xp.150percentboost</code></li>
         <li><code>mcmmo.perks.xp.50percentboost</code></li>
         <li><code>mcmmo.perks.xp.10percentboost</code></li>
+        <li><code>mcmmo.perks.xp.customboost</code></li>
         <li><code>mcmmo.perks.xp.double</code></li>
         <li><code>mcmmo.perks.xp.quadruple</code></li>
         <li><code>mcmmo.perks.xp.triple</code></li>
@@ -3787,6 +3795,7 @@ mcmmo.perks.lucky.woodcutting
 mcmmo.perks.xp.150percentboost
 mcmmo.perks.xp.50percentboost
 mcmmo.perks.xp.10percentboost
+mcmmo.perks.xp.customboost
 mcmmo.perks.xp.double
 mcmmo.perks.xp.quadruple
 mcmmo.perks.xp.triple
