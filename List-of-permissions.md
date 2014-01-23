@@ -1057,6 +1057,13 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
+      <code>mcmmo.commands.party.alliance</code>
+    </td>
+    <td>Everyone</td>
+    <td>Allows access to the party alliance command. Will not work without access to the basic party command.</td>
+  </tr>
+  <tr>
+    <td>
       <code>mcmmo.commands.ptp</code>
     </td>
     <td>Everyone</td>
@@ -2801,6 +2808,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.commands.party.rename</code></li>
         <li><code>mcmmo.commands.party.teleport</code></li>
         <li><code>mcmmo.commands.party.unlock</code></li>
+        <li><code>mcmmo.commands.party.alliance</code></li>
       </ul>
     </td>
   </tr>
@@ -3711,6 +3719,7 @@ mcmmo.commands.party.password
 mcmmo.commands.party.quit
 mcmmo.commands.party.rename
 mcmmo.commands.party.unlock
+mcmmo.commands.party.alliance
 mcmmo.commands.ptp
 mcmmo.commands.ptp.accept
 mcmmo.commands.ptp.acceptall
