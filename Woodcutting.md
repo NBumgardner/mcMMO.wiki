@@ -1,8 +1,12 @@
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
-Woodcutting is, well, the simple act of cutting wood from trees.
-Active Abilities
+**Woodcutting** is, well, the simple act of cutting wood from trees.
+
+##XP Gain
+You gain woodcutting XP by cutting down trees.
+
+##Active Abilities
 
 ### Tree Feller
 Activated by readying an axe (right-clicking while holding one) and chopping the bottom block of wood of a small tree. The tree will then drop all of its wood.
@@ -16,6 +20,7 @@ To use it:
 → Break Bottom Log of Tree
 It has a default cooldown of 5 minutes.
 In the config.yml file you can alter both the Durability Loss Rate (defaults to 2, as in 200% of the usual rate) and the cooldown duration. If your axe breaks during an active Tree Feller, the player will suffer damage (YOUR AXE SPLINTERS INTO DOZENS OF PIECES), and only the block that Tree Feller was used on will be broken.
+
 ## Passive Abilities
 
 ### Leafblower
