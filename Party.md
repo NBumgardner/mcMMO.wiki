@@ -12,11 +12,11 @@ Players used to be able to join other mcMMO's parties through party names, now y
 Players can check the party's status with:  
 `/party`  
 
-##<a name="expshare" href="#wiki-expshare">•</a>Sharing is caring!
+##<a name="xpshare" href="#wiki-xpshare">•</a>Sharing is caring!
 Players can now share XP and item with their party members.  
 
 ###XP Sharing
-Use `/party expshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
+Use `/party xpshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
 
 [[/images/partyradius.png|XP Sharing]]
 
@@ -50,7 +50,7 @@ If Player A receives the first diamond, Player B will have more chance to receiv
 Use `/party itemshare equal` to activate.  
 
 **Greedy? Disable XP / Item sharing:**  
-`/party expshare none` Will disable party XP sharing.   
+`/party xpshare none` Will disable party XP sharing.   
 `/party itemshare none` Will disable party item sharing.   
 
 ##<a name="partycreate" href="#wiki-partycreate">•</a>Create a party!
