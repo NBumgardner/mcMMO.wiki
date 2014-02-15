@@ -15,3 +15,6 @@ mcMMO has great bonus features for your VIP or donor groups. Check out the list 
 
 ### Configure all the config files!
 mcMMO has quite a few configuration files which allow you to configure a lot of aspects of the plugin. Read [this page](https://github.com/mcMMO-Dev/mcMMO/wiki/Configuration) for a brief breakdown of each file.
+
+### Get pre-made mod config files!
+We try to maintain a repository of community made mod config files, you can view what we currently have to offer [here](https://github.com/mcMMO-Dev/mcMMO/wiki/Mod-Config-files).
