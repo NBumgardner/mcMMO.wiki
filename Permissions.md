@@ -70,13 +70,19 @@ This perk will boost the amount of XP earned in every skill.
 ```
 mcmmo.perks.xp.150percentboost.all
 mcmmo.perks.xp.50percentboost.all
+mcmmo.perks.xp.10percentboost.all
 mcmmo.perks.xp.double.all
 mcmmo.perks.xp.quadruple.all
 mcmmo.perks.xp.triple.all
+mcmmo.perks.xp.customboost.all
 OR
 mcmmo.perks.xp.150percentboost.<skillname>
 mcmmo.perks.xp.50percentboost.<skillname>
+mcmmo.perks.xp.10percentboost.<skillname>
 mcmmo.perks.xp.double.<skillname>
 mcmmo.perks.xp.quadruple.<skillname>
 mcmmo.perks.xp.triple.<skillname>
+mcmmo.perks.xp.customboost.<skillname>
 ```
+
+The boost percentage of `mcmmo.perks.xp.customboost` is determined in the experience.yml config file.
