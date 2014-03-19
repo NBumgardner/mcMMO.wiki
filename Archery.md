@@ -12,7 +12,7 @@ Archery's abilities are all passive abilities.
 ## Passive Abilities
 
 ### <a name="Skill Shot"/> Skill Shot
-This passive ability increase the amount of damage you can deal with bow and arrows. Gains +10% extra damage every 50 levels, with a maximum of +200%. The damage will never exceed 9 though, preventing one-shot kills in PVP.
+This passive ability increase the amount of damage you can deal with bow and arrows. Gains +10% extra damage every 50 levels, with a maximum of +100%. The damage will never exceed 9 though, preventing one-shot kills in PVP.
 
 ### <a name="Arrow Retrieval"/> Arrow Retrieval
 <i>Who needs an infinity bow anyways</i>
