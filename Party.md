@@ -1,7 +1,29 @@
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
-This page is about the new party system! Everything you need to know about parties will be written here.
+mcMMO has an extensive party system feature. It allows multiple players to team up and play the game together. Party members have several features they can use to improve cooperative gameplay.
+
+A mcMMO party can have the following features:
+* **Party chat**  - allows party members to chat with each other.
+* **Party teleport** - allows party members to teleport to other party members.
+* **Alliances** - allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
+* **Item Sharing** - Picked up items are distributed between the nearby party members.
+* **Xp Sharing** - Earned experience is shared with nearby party members.
+
+A party can earn experience and level up, just like a player. Leveling up your party is really easy, every time a party member earns XP for him-/herself - the party earns XP as well. Depending on the server configuration, this only happens when other party members are nearby. The amount of XP needed to reach the next level is calculated with the exact same formula as the one used for a player, only it is multiplied by the amount of party members, plus 3 (configurable).
+
+In order to access the party features, the party must earn enough XP to reach the required unlock level of each feature. Below are the unlock levels of each party features with the default settings.
+
+<table>
+<tbody>
+<tr><td><em>Party feature</em></td><td><em>Unlock level</em></td></tr>
+<tr><td>Party Chat</td><td>1</td></tr>
+<tr><td>Party Teleport</td><td>2</td></tr>
+<tr><td>Alliances</td><td>5</td></tr>
+<tr><td>Item Share</td><td>8</td></tr>
+<tr><td>XP Share</td><td>10</td></tr>
+</tbody>
+</table>
 
 
 ##<a name="join" href="#wiki-join">•</a>Join the fun!
