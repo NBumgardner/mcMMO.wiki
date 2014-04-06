@@ -25,15 +25,12 @@ In order to access the party features, the party must earn enough XP to reach th
 </tbody>
 </table>
 
-##<a name="partycreate" href="#wiki-partycreate">•</a>Checkout your party!
-Players can check the party's status with:  
-`/party`  
-
-
 ###<a name="start" href="#wiki-start"></a>Get started!
 To get started with mcMMO parties, you need to either create a new party or join an existing one. If you want to create a new party, you need to use `/party create <party-name> [password]`. Setting a password is optional. This new party will be locked by default, this means that other players will not be able to use `/party join <player-name>`.
 
 To join an existing party, you use `/party join <player-name>`. Note that you can only use this command if the party is not locked. If you know what the party's password is, you can join locked parties by using `/party join <player-name> [password]`.
+
+Now that you've joined a party, you can check the party's status with: `/party`. Here you can see which party members are online, who is nearby and what party features are unlocked or enabled.
 
 If you want to leave a party, use: `/party leave` or `/party quit` or `/party q`. If you were the party leader, leadership will be automatically transferred to another online party member.
 
