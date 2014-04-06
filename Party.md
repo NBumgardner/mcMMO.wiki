@@ -25,19 +25,43 @@ In order to access the party features, the party must earn enough XP to reach th
 </tbody>
 </table>
 
-
-##<a name="join" href="#wiki-join">•</a>Join the fun!
-Players used to be able to join other mcMMO's parties through party names, now you join other parties by joining another player.  
-`/party join <player-name>`
-
 ##<a name="partycreate" href="#wiki-partycreate">•</a>Checkout your party!
 Players can check the party's status with:  
 `/party`  
 
-##<a name="xpshare" href="#wiki-xpshare">•</a>Sharing is caring!
-Players can now share XP and item with their party members.  
 
-###XP Sharing
+###<a name="start" href="#wiki-start"></a>Get started!
+To get started with mcMMO parties, you need to either create a new party or join an existing one. If you want to create a new party, you need to use `/party create <party-name> [password]`. Setting a password is optional. This new party will be locked by default, this means that other players will not be able to use `/party join <player-name>`.
+
+To join an existing party, you use `/party join <player-name>`. Note that you can only use this command if the party is not locked. If you know what the party's password is, you can join locked parties by using `/party join <player-name> [password]`.
+
+If you want to leave a party, use: `/party leave` or `/party quit` or `/party q`. If you were the party leader, leadership will be automatically transferred to another online party member.
+
+###<a name="chat" href="#wiki-chat"></a>Party Chat
+allows party members to chat with each other.
+
+###<a name="ptp" href="#wiki-ptp"></a>Party Teleport
+allows party members to teleport to other party members.
+
+###<a name="ally" href="#wiki-ally"></a>Alliance
+allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
+
+
+###<a name="itemshare" href="#wiki-itemshare"></a>Item Sharing  
+Party item sharing has two different modes that the party leader can choose between. Random and Equal.
+
+#####Random
+With the random item share mode, all the near party members will have the same random chance of receiving the item, regardless of the values of the item.
+
+Use `/party itemshare random` to activate.  
+
+#####Equal
+With the Equal item share mode, the chance of receiving an item is determined by it's value and how many valuable items a player has received.
+If Player A receives the first diamond, Player B will have more chance to receive the second diamond. Resulting in equally shared items by rarity.   
+
+Use `/party itemshare equal` to activate.  
+
+###<a name="xpshare" href="#wiki-xpshare"></a>XP Sharing
 Use `/party xpshare equal` to enable equal XP sharing. Now whenever a party member earns XP, all the other party members who are near will also receive XP!  
 
 [[/images/partyradius.png|XP Sharing]]
@@ -56,59 +80,22 @@ While XP sharing is enabled, a share bonus will get added to the shared XP.
 </tbody>
 </table>
 
-
-###Item Sharing  
-Party item sharing has two different modes that the party leader can choose between. Random and Equal.
-
-#####Random
-With the random item share mode, all the near party members will have the same random chance of receiving the item, regardless of the values of the item.
-
-Use `/party itemshare random` to activate.  
-
-#####Equal
-With the Equal item share mode, the chance of receiving an item is determined by it's value and how many valuable items a player has received.
-If Player A receives the first diamond, Player B will have more chance to receive the second diamond. Resulting in equally shared items by rarity.   
-
-Use `/party itemshare equal` to activate.  
-
 **Greedy? Disable XP / Item sharing:**  
 `/party xpshare none` Will disable party XP sharing.   
 `/party itemshare none` Will disable party item sharing.   
 
-##<a name="partycreate" href="#wiki-partycreate">•</a>Create a party!
-Players can create a party by typing:  
-`/party create <party-name> [password]`  
-This new party will be locked by default, this means that other players will not be able to use `/party join <player-name>`.  
+###<a name="manage" href="#wiki-manage"></a>Manage your party
+_Commands described here are limited to the party leader._
 
-##<a name="partyopen" href="#wiki-partyopen">•</a>Set your party to open?
-To allow anyone to join your party members with `/party join <player-name>` set your party to open with:
-`/party unlock`   
-_Command use is limited to the party leader._
+As the party leader, you have a couple of tools at your disposal to manage your party.
+First off, to control who can join your party you can lock or unlock your party. `/party lock` and `/party unlock`. By locking your party, other players can only join the party if their are either invited by the party leader or if they know the party password.
 
-##<a name="partyopen" href="#wiki-partyopen">•</a>How can I set my party to invite-only?
-To prevent anyone from joining your party members with `/party join <player-name>` set your party to invite-only with:  
-`/party lock`   
-_Command use is limited to the party leader._
+If you don't want to be bothered inviting your friends to your locked party, set a party password with `/party password <password>`. Now other players can join any of the party's members by typing `/party join <player-name> <password>`.
 
-##<a name="password" href="#wiki-password">•</a>Password protect, locked parties?
-If you don't want to be bothered inviting your friends to your locked party, set a party password with `/party password <password>`. Now other players can join any of the party's members by typing `/party join <player-name> <password>`   
-_Command use is limited to the party leader._
+As the party leader, you can enable/disable item and XP sharing. How these two features work is described here and here respectively.
 
-##<a name="owner" href="#wiki-owner">•</a>Transfer ownership?
-Set a new party leader with:   
-`/party owner <player-name>`    
-_Command use is limited to the party leader._
+Another party command which only the party leader can use is `/party rename <new-party-name>`, use this command to rename your party.
 
-##<a name="rename" href="#wiki-rename">•</a>Rename your party!
-Set a new party name with:   
-`/party rename <new-party-name>`    
-_Command use is limited to the party leader._
+There may be a time when you don't want to be the party's leader anymore. If this is the case, you can transfer the ownership of the party to another party member. Set a new party leader with `/party owner <player-name>`.
 
-##<a name="leave" href="#wiki-leave">•</a>Leave a party?
-Leave the current party with:   
-`/party quit` or `/party leave` or `/party q`   
-If you were the party leader, leadership will be automatically transferred to another online party member.
-
-##<a name="disband" href="#wiki-disband">•</a>Get rid of all the fun!
-If you're sick of your party and you want to get rid of it, use `/party disband` to instantly kick all members and delete the party.   
-_Command use is limited to the party leader._
+In case you're sick of your party and you want to get rid of it, use `/party disband` to instantly kick all members and delete the party.
