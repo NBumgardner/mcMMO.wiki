@@ -35,14 +35,17 @@ Now that you've joined a party, you can check the party's status with: `/party`.
 If you want to leave a party, use: `/party leave` or `/party quit` or `/party q`. If you were the party leader, leadership will be automatically transferred to another online party member.
 
 ###<a name="chat" href="#wiki-chat"></a>Party Chat
-allows party members to chat with each other.
+The party chat feature allows party members to chat with each other. There are a few was to use this feature. You can toggle party chat on by using `/party chat` or `/pc`. All messages send in chat will be send to the party members while it's toggled on.
+
+The party leaders name will be displayed in gold, to make it easy to distinguish.
+
+If you want to send just one quick message to your party, but don't feel like toggling party chat on and off again, you can use `/party chat <message>` or `/pc <message>`. This will not toggle party chat on, it will only send that one message to your party. After it is send, chat is handled normally again.
 
 ###<a name="ptp" href="#wiki-ptp"></a>Party Teleport
 allows party members to teleport to other party members.
 
 ###<a name="ally" href="#wiki-ally"></a>Alliance
 allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
-
 
 ###<a name="itemshare" href="#wiki-itemshare"></a>Item Sharing  
 Party item sharing has two different modes that the party leader can choose between. Random and Equal.
