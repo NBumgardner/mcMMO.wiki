@@ -12,6 +12,10 @@ A mcMMO party can have the following features:
 
 A party can earn experience and level up, just like a player. Leveling up your party is really easy, every time a party member earns XP for him-/herself - the party earns XP as well. Depending on the server configuration, this only happens when other party members are nearby. The amount of XP needed to reach the next level is calculated with the exact same formula as the one used for a player, only it is multiplied by the amount of party members, plus 3 (configurable).
 
+![](http://imgur.com/v4iuiye)
+1. Current level of the party
+2. Experience percentage and progress towards the next level
+
 In order to access the party features, the party must earn enough XP to reach the required unlock level of each feature. Below are the unlock levels of each party features with the default settings.
 
 <table>
