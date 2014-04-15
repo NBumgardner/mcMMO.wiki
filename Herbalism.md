@@ -68,13 +68,17 @@ When harvesting fully-grown wheat, there is a chance for the player to instantly
 Your past experience with growth hormones has taught you how to get the most out of your food. This passive skill increases the amount of hunger herbalism foods restore as your Herbalism level increases.
 <table>
 <tbody>
-<tr><td><em>Herbalism Level</em></td><td><em>Rank</em></td><td><em>Bonus Hunger Restoration</em></td></tr>
-<tr><td>0 - 199</td><td>0</td><td>0</td></tr>
-<tr><td>200 - 399</td><td>1</td><td>0.5</td></tr>
-<tr><td>400 - 599</td><td>2</td><td>1</td></tr>
-<tr><td>600 - 799</td><td>3</td><td>1.5</td></tr>
-<tr><td>800 - 999</td><td>4</td><td>2</td></tr>
-<tr><td>> 1000</td><td>5</td><td>2.5</td></tr>
+<tr><td><em>Item</em></td><td><em>Base Hunger Restoration</em></td><td><em>Maximum Hunger Restoration</em></td></tr>
+<tr><td>Baked Potato</td><td>3 Hunger</td><td>5 1/2 Hunger</td></tr>
+<tr><td>Bread</td><td>2 1/2 Hunger</td><td>5 Hunger</td></tr>
+<tr><td>Carrot</td><td>2 Hunger</td><td>4 1/2 Hunger</td></tr>
+<tr><td>Golden Carrot</td><td>3 Hunger</td><td>5 1/2 Hunger</td></tr>
+<tr><td>Mushroom Soup</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
+<tr><td>>Pumpkin Pie</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
+<tr><td>>Cookie</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
+<tr><td>>Melon</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
+<tr><td>>Poisonous Potato</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
+<tr><td>>Potato</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
 </tbody>
 </table>
 
