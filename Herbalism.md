@@ -74,11 +74,11 @@ Your past experience with growth hormones has taught you how to get the most out
 <tr><td>Carrot</td><td>2 Hunger</td><td>4 1/2 Hunger</td></tr>
 <tr><td>Golden Carrot</td><td>3 Hunger</td><td>5 1/2 Hunger</td></tr>
 <tr><td>Mushroom Soup</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
-<tr><td>>Pumpkin Pie</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
-<tr><td>>Cookie</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
-<tr><td>>Melon</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
-<tr><td>>Poisonous Potato</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
-<tr><td>>Potato</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
+<tr><td>Pumpkin Pie</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
+<tr><td>Cookie</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
+<tr><td>Melon</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
+<tr><td>Poisonous Potato</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
+<tr><td>Potato</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
 </tbody>
 </table>
 
