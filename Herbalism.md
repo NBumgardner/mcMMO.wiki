@@ -69,16 +69,16 @@ Your past experience with growth hormones has taught you how to get the most out
 <table>
 <tbody>
 <tr><td><em>Item</em></td><td><em>Base Hunger Restoration</em></td><td><em>Maximum Hunger Restoration</em></td></tr>
-<tr><td>Baked Potato</td><td>3 Hunger</td><td>5 1/2 Hunger</td></tr>
-<tr><td>Bread</td><td>2 1/2 Hunger</td><td>5 Hunger</td></tr>
-<tr><td>Carrot</td><td>2 Hunger</td><td>4 1/2 Hunger</td></tr>
-<tr><td>Golden Carrot</td><td>3 Hunger</td><td>5 1/2 Hunger</td></tr>
-<tr><td>Mushroom Soup</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
-<tr><td>Pumpkin Pie</td><td>4 Hunger</td><td>6 1/2 Hunger</td></tr>
-<tr><td>Cookie</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
-<tr><td>Melon</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
-<tr><td>Poisonous Potato</td><td>1 Hunger</td><td>2 1/2 Hunger</td></tr>
-<tr><td>Potato</td><td>1/2 Hunger</td><td>2 Hunger</td></tr>
+<tr><td>Baked Potato</td><td>3</td><td>5 1/2</td></tr>
+<tr><td>Bread</td><td>2 1/2</td><td>5</td></tr>
+<tr><td>Carrot</td><td>2</td><td>4 1/2</td></tr>
+<tr><td>Golden Carrot</td><td>3</td><td>5 1/2</td></tr>
+<tr><td>Mushroom Soup</td><td>4</td><td>6 1/2</td></tr>
+<tr><td>Pumpkin Pie</td><td>4</td><td>6 1/2</td></tr>
+<tr><td>Cookie</td><td>1/2</td><td>2</td></tr>
+<tr><td>Melon</td><td>1</td><td>2 1/2</td></tr>
+<tr><td>Poisonous Potato</td><td>1</td><td>2 1/2</td></tr>
+<tr><td>Potato</td><td>1/2</td><td>2</td></tr>
 </tbody>
 </table>
 
