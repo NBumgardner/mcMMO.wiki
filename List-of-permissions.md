@@ -371,7 +371,7 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.smelting.doubledrops</code>
+      <code>mcmmo.ability.smelting.secondsmelt</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the smelting ability [[Second Smelt|Smelting]].</td>
@@ -2318,7 +2318,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
     <td>Everyone</td>
     <td>Implies access to all [[smelting|Smelting]] abilities.<br><br><b>Children:</b>
       <ul>
-        <li><code>mcmmo.ability.smelting.doubledrops</code></li>
+        <li><code>mcmmo.ability.smelting.secondsmelt</code></li>
         <li><code>mcmmo.ability.smelting.fluxmining</code></li>
         <li><code>mcmmo.ability.smelting.fuelefficiency</code></li>
         <li><code>mcmmo.ability.smelting.vanillaxpboost</code></li>
@@ -2327,12 +2327,12 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.smelting.secondsmelt</code>
+      <code>mcmmo.ability.smelting.doubledrops</code>
     </td>
     <td>False</td>
-    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.smelting.doubledrops</code> instead.<br><br>Implies access to the smelting ability [[Second Smelt|Smelting]]<br><br><b>Children:</b>
+    <td><b>Note:</b> This permission has been <b>deprecated</b>. Please use the permission <code>mcmmo.ability.smelting.secondsmelt</code> instead.<br><br>Implies access to the smelting ability [[Second Smelt|Smelting]]<br><br><b>Children:</b>
       <ul>
-        <li><code>mcmmo.ability.smelting.doubledrops</code></li>
+        <li><code>mcmmo.ability.smelting.secondsmelt</code></li>
       </ul>
     </td>
   </tr>
@@ -3621,7 +3621,7 @@ mcmmo.ability.repair.stonerepair
 mcmmo.ability.repair.stringrepair
 mcmmo.ability.repair.toolrepair
 mcmmo.ability.repair.woodrepair
-mcmmo.ability.smelting.doubledrops
+mcmmo.ability.smelting.secondsmelt
 mcmmo.ability.smelting.fluxmining
 mcmmo.ability.smelting.fuelefficiency
 mcmmo.ability.smelting.vanillaxpboost
