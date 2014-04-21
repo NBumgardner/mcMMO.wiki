@@ -322,7 +322,7 @@ These permission nodes are used to determine whether or not a player has access 
   </tr>
   <tr>
     <td>
-      <code>mcmmo.ability.repair.repairbonus</code>
+      <code>mcmmo.ability.repair.superrepair</code>
     </td>
     <td>Everyone</td>
     <td>Allows access to the repair ability [[Super Repair|Repair]].</td>
@@ -2290,7 +2290,7 @@ There are a lot of permissions in mcMMO that are never directly checked. These p
         <li><code>mcmmo.ability.repair.leatherrepair</code></li>
         <li><code>mcmmo.ability.repair.othermaterialrepair</code></li>
         <li><code>mcmmo.ability.repair.otherrepair</code></li>
-        <li><code>mcmmo.ability.repair.repairbonus</code></li>
+        <li><code>mcmmo.ability.repair.superrepair</code></li>
         <li><code>mcmmo.ability.repair.repairmastery</code></li>
         <li><code>mcmmo.ability.repair.salvage</code></li>
         <li><code>mcmmo.ability.repair.stonerepair</code></li>
@@ -3614,7 +3614,7 @@ mcmmo.ability.repair.ironrepair
 mcmmo.ability.repair.leatherrepair
 mcmmo.ability.repair.othermaterialrepair
 mcmmo.ability.repair.otherrepair
-mcmmo.ability.repair.repairbonus
+mcmmo.ability.repair.superrepair
 mcmmo.ability.repair.repairmastery
 mcmmo.ability.repair.salvage
 mcmmo.ability.repair.stonerepair
