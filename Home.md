@@ -12,7 +12,7 @@ This wiki is still under construction. If you want to help out, please send an e
 
 ## User Section
  * If you've never used mcMMO before you should check out the [[Basic mcMMO Tutorial|play]].
- * Looking for information about the [[skills?|skills]].
+ * Looking for information about the [[skills|skills]]?
  * Everything you need to know about the [[party system|party]].
  * A complete [[Command Reference]]
 
