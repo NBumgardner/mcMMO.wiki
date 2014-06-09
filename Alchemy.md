@@ -3,6 +3,10 @@
 ---
 **Alchemy** is about brewing potions. It provides a speed increase in the potion brew time, as well as the addition of new (previously) unobtainable potions.
 
+## XP Gain
+
+XP is gained by brewing potions. The amount of XP you receive depends on what stage of potion you are brewing. There are four stages of potions; base potion, regular potion, a potion with one amplifier and a potion with two amplifiers. There is also a special potion stage for when you switch amplifiers, e.g. you add redstone dust to a level II potion.
+
 ##Passive Abilities
 
 ###Catalysis
