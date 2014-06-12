@@ -9,7 +9,8 @@ XP is gained by brewing potions. The amount of XP you receive depends on what st
 
 There are four stages of potions; base potion, regular potion, a potion with one amplifier and a potion with two amplifiers. There is also a special potion stage for when you switch amplifiers, e.g. you add redstone dust to a level II potion.
 
-**Stage 1:**
+**Stage 1:**  
+Brewing an Awkward potion  
 ![Potion Stage 1](http://i.imgur.com/UVpZUjo.gif)
 
 ##Passive Abilities
