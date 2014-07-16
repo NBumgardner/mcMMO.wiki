@@ -49,30 +49,7 @@ There might be more than one drop per one dug block. Occasionally, Treasure Hunt
 <tr><td>Quartz</td><td>Dirt, Sand, Gravel, Mycelium or Soul Sand</td><td>850</td><td>100</td><td>0.5%</td></tr>
 </tablebody></table>
 
-*Note: If you are bewildered on why you are getting things not on the list (ie. coal from dirt, cobble from sand etc.),<span style="font-style: italic;"> </span>''please note that<span style="font-weight: bold;"> </span>''it is your server ''owner/admin'' modifying the plugin and it's not original McMMO.''
-
-##Leveling Table (Theoretical Time)
-A table of theorectical times for reaching levels.
-<table><tablebody>
-<tr><td>Level</td><td>Total Exp</td><td>Total Blocks*</td><td>Total Time(minutes)**</td></tr>
-<tr><td>1</td><td>1020</td><td>69</td><td>0</td></tr>
-<tr><td>10</td><td>11100</td><td>278</td><td>6</td></tr>
-<tr><td>25</td><td>31500</td><td>788</td><td>9</td></tr>
-<tr><td>50</td><td>75500</td><td>1716</td><td>14</td></tr>
-<tr><td>75</td><td>132000</td><td>3000</td><td>19</td></tr>
-<tr><td>100</td><td>101000</td><td>4569</td><td>30</td></tr>
-<tr><td>150</td><td>376500</td><td>8557</td><td>41</td></tr>
-<tr><td>175</td><td>483000</td><td>10978</td><td>93</td></tr>
-<tr><td>250</td><td>877500</td><td>19944</td><td>163</td></tr>
-<tr><td>350</td><td>1578500</td><td>32215</td><td>281</td></tr>
-<tr><td>500</td><td>3005000</td><td>59742</td><td>361</td></tr>
-<tr><td>650</td><td>4881500</td><td>75125</td><td>456</td></tr>
-<tr><td>750</td><td>6382500</td><td>89899</td><td>621</td></tr>
-<tr><td>850</td><td>8083500</td><td>117542</td><td>641</td></tr>
-<tr><td>1000</td><td>11010000</td><td>197312</td><td>721</td></tr>
-</tablebody></table>
-* The time is calculated assuming you are using a iron or diamond shovel and assumes constant digging.
-* The number of blocks you need to dig accounts for bonus exp gained from it.
+*Note: If you are bewildered on why you are getting things not on the list (ie. coal from dirt, cobble from sand etc.), please note that your server owner/admin can configure mcMMO and change Excavations treasures.
 
 ##Trivia
 * After skill level 350, the rate of diamond is 1 in 750 per source code. But very often you will get 1-3 diamonds within the lifespan of a normal diamond shovel. 
