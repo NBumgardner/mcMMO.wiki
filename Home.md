@@ -7,8 +7,15 @@ This wiki is still under construction. If you want to help out, please send an e
 ---
 <center>Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!</center>  
 
-### <center>Player? Start Here >> [[Tutorial|play]]</center>
-### <center>Admin? Start Here >> [[Tutorial|start]]</center>
+
+## Quick navigation
+
+| Player Guide               | Admin Guide              |
+|----------------------------|---------------------------------|
+| [[/images/player.png]]     | [[/images/admin.png]] |
+| [[Play!|play]]             | [[Start|start]]       |
+| Get started playing with mcMMO - what are skills and how to use them | Admin information, how to install and configure mcMMO for your server |
+
 
 ## User Section
  * If you've never used mcMMO before you should check out the [[Basic mcMMO Tutorial|play]].
