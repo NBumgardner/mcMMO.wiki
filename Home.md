@@ -12,7 +12,7 @@ This wiki is still under construction. If you want to help out, please send an e
 
 | Player Guide               | Admin Guide              |
 |----------------------------|---------------------------------|
-| [[/images/player.png]]     | [[/images/admin.png]] |
+| [[/images/player-64x.png]]     | [[/images/admin-64x.png]] |
 | [[Play!|play]]             | [[Start|start]]       |
 | Get started playing with mcMMO - what are skills and how to use them | Admin information, how to install and configure mcMMO for your server |
 
