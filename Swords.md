@@ -120,12 +120,7 @@ The Max Counter Attack Percentage is 30%
 <p>
 <br>
 </p>
-<h2>
-<span class="mw-headline" id="Leveling_Swords">Leveling Swords</span>
-</h2>
-<p>
-A good way to also level swords is to create a enderman farm outside of the edge of the end. Make a room about 50 blocks long, 5 blocks wide, 3 blocks tall and at the very end of one side make 2 spaces 2 blocks high where the enderman cannot hit you. Place water on top of the building so the enderman wont spawn ontop, then wait and enjoy. (you will have to run out from your 2 block safety to gain attraction of the enderman and make them come for you)
-</p>
+
 <h2>
 <span class="mw-headline" id="Trivia">Trivia</span>
 </h2>
