@@ -13,8 +13,6 @@ and hold shift while left clicking.
 Animals summoned with "Call of the Wild" will have a custom name.  
 ![Renamed pet](http://i.imgur.com/lCoiIcc.png)
 
-> **_New mcMMO 1.4.06 feature_**  
-
 ###Beast Lore
 
 Left click on pet to use. Shows the pets owner name and it's health.
