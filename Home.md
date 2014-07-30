@@ -7,8 +7,6 @@
 <center>Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!</center>  
 
 
-## Quick navigation
-
 | Player Guide               | Admin Guide              |
 |----------------------------|---------------------------------|
 | [[/images/player-64x.png]]     | [[/images/admin-64x.png]] |
