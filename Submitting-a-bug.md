@@ -26,8 +26,8 @@ Here are my permissions and config files posted on pastebin.com
 ### Checklist for your ticket:
 There are a couple of important things you should know before creating a new issue ticket. Use this list to make sure your ticket has all the information we need!
 1. [ ] mcMMO version number
-2. [ ] Server software version number (Craftbukkit / Spigot)
-3. [ ] Relevant logs, error logs, startup logs (use pastebin.com)
-4. [ ] Relevant config files (use pastebin.com)
-5. [ ] Ticket title is descriptive? Don't just use "mcMMO error" as the ticket title! Describe the error instead.
-6. [ ] If you're having issues related to permissions, post your permissions setup file.
+1. [ ] Server software version number (Craftbukkit / Spigot)
+1. [ ] Relevant logs, error logs, startup logs (use pastebin.com)
+1. [ ] Relevant config files (use pastebin.com)
+1. [ ] Ticket title is descriptive? Don't just use "mcMMO error" as the ticket title! Describe the error instead.
+1. [ ] If you're having issues related to permissions, post your permissions setup file.
