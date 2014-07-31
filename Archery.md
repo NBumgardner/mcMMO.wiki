@@ -9,6 +9,9 @@ In addition to this, higher levels of archery will let you retrieve arrows from 
 Archery's abilities are all passive abilities.
 
 
+## XP Gain
+Experience is gained by using a bow and arrow in combat.
+
 ## Passive Abilities
 
 ### <a name="Skill Shot"/> Skill Shot
