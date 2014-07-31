@@ -1,4 +1,3 @@
-
 **Getting Started**
 
 * [[Install]]
@@ -26,7 +25,7 @@
 
 **Child Skills**
 * [[Salvage]]
-* [[Smelting]]
+* [[Smelting]] **-new-**
 
 **Other**
 
