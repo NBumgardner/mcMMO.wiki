@@ -10,11 +10,11 @@ You can also ask us questions on IRC at #mcmmo on irc.esper.net - if we determin
 Bug reports that do not conform to the standard below may be linked to this page, and **we may not help you until you provide all the info below.**
 
 ## Sample Bug Report
-### (feel free to copy the lines below this to start your own bug report!)
+#### (feel free to copy the lines below this to start your own bug report!)
 ### Problem
 Hello,
 I'm having some trouble getting X, Y, and Z to work with mcMMO. I'm doing A and I expect to see B, but instead I get C.
 ### mcMMO Version and CraftBukkit version
 My mcMMO version is 1.3.13-1089 and my CraftBukkit version is 1.4.6-R0.3-b2586.
 ### My permissions file and configs
-Here are my permissions and config files posted on pastie.org 
+Here are my permissions and config files posted on pastebin.com 
