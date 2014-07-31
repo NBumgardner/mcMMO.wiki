@@ -1,7 +1,7 @@
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
-**Excavation** in McMMO provides a passive ability to dig more blocks and find treasures buried beneath the earth. What you find is based on your skill level and the type of material you are excavating.
+**Excavation** in mcMMO provides a passive ability to dig more blocks and find treasures buried beneath the earth. What you find is based on your skill level and the type of material you are excavating.
 
 ## Active Abilities
 
