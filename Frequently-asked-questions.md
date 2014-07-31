@@ -9,6 +9,7 @@ Please read this if you have a question, it might have been answered before.
 1. [When will you update?](#wiki-update)
 1. [How do the new Mob healthbars work?](#wiki-healthbars)
 1. [Why doesn't SuperBreaker insta-break Obsidian anymore!?](#wiki-superbreaker)
+1. [How do I use the mod import command `/mcimport`?](#wiki-mcimport)
 
 ## <a name="translate" href="#wiki-translate">•</a>Where can I translate mcMMO?
 We use [GetLocalization.com](http://www.getlocalization.com/mcmmo/) for the translation of mcMMO. Create an account on [GetLocalization.com](http://www.getlocalization.com/mcmmo/) and start translating mcMMO! We will put your changes in one of the next mcMMO updates for everyone to enjoy!
@@ -59,5 +60,9 @@ New Config Options (config.yml):
 `Mob_Healthbar.Display_Time` - the amount of time to show health display
 "
 
-## <a name="update" href="#wiki-superbreaker">•</a>Why doesn't SuperBreaker insta-break Obsidian anymore!?
+## <a name="superbreaker" href="#wiki-superbreaker">•</a>Why doesn't SuperBreaker insta-break Obsidian anymore!?
 This is intended behavior, we have changed how SuperBreaker works. This ability used to instantly break blocks (including Obsidian). SuperBreaker is now adds an Enchantment- or Potion-based speed boost when Mining. This works a lot better in combination with already enchanted tools opposed to the old system.
+
+
+## <a name="mcimport" href="#wiki-mcimport">•</a>How do I use the mod import command `/mcimport`?
+You can find information on how to use this command [here](https://github.com/mcMMO-Dev/mcMMO/wiki/Command-reference#-mcimport-command).
