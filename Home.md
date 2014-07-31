@@ -5,9 +5,9 @@
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
 <center>Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!</center>  
-
+<br></br>
 <center>Found a bug? [[Read the guidelines first|Submitting a Bug]]!<center>  
-<center>Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!<center>
+<center>Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!<center>  
 
 
 | Player Guide               | Admin Guide              |
