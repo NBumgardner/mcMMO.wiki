@@ -6,24 +6,15 @@ mcMMO's main function is to incorporate an RPG-like skill system that players wi
 Find out more about these skills here:
 
 ## Parent skills:
-### Gathering:
-* [[Mining|mining]]
-* [[Woodcutting|woodcutting]]
-* [[Herbalism|herbalism]]
-* [[Fishing|fishing]]
-* [[Excavation|excavation]]
 
-### Combat:
-* [[Unarmed|unarmed]]
-* [[Archery|archery]]
-* [[Swords|swords]]
-* [[Axes|axes]]
-* [[Taming|taming]]
+| Gathering                   | Combat              | Miscellaneous             |
+|-----------------------------|---------------------|---------------------------|
+| [[Mining|mining]]           | [[Unarmed|unarmed]] | [[Repair|repair]]         |
+| [[Woodcutting|woodcutting]] | [[Archery|archery]] | [[Acrobatics|acrobatics]] |
+| [[Herbalism|herbalism]]     | [[Swords|swords]]   | [[Alchemy|alchemy]]       |
+| [[Fishing|fishing]]         | [[Axes|axes]]       |                           |
+| [[Excavation|excavation]]   | [[Taming|taming]]   |                           |
 
-### Miscellaneous:
-* [[Repair|repair]]
-* [[Acrobatics|acrobatics]]
-* [[Alchemy|alchemy]]
 
 ## Child skills:
 * [[Salvage|salvage]] ([[Fishing|fishing]] + [[Repair|repair]]) **NEW**
