@@ -8,3 +8,6 @@ Please use the search function to search for similar issues. If you find somethi
 
  * **No multiple requests in a single ticket!**  
 Please create separate tickets for separate requests.
+
+ * **Don't try to add tags in the ticket title**  
+Please do not try to add tags like "[Feature]" or "Addition" in your ticket title. We read each and every single ticket and tag them ourselves accordingly. Use the ticket title to describe what your ticket is about in as less words as you can. Be succinct and be clear.
