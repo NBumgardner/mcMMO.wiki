@@ -24,8 +24,8 @@
 * [[Woodcutting]]
 
 **Child Skills**
-* [[Salvage]]
-* [[Smelting]] **-new-**
+* [[Salvage]] **-new-**
+* [[Smelting]]
 
 **Other**
 
