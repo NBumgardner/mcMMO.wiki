@@ -44,6 +44,7 @@ _Skill Commands_
 1. [skillreset Command](#wiki-skillreset)  
 1. [mcpurge Command](#wiki-mcpurge)  
 1. [mcconvert Command](#wiki-mcconvert)  
+1. [mcimport Command](#wiki-mcimport)  
  
 _(Commands with an **X** are missing a description on this page.)_
 
@@ -316,5 +317,29 @@ Convert between different database and formula types.
 `mcmmo.commands.mcconvert`  
 #### Details: 
 This command can be used to convert a flatfile database to MySQL, or the other way round. It is also used to convert from a linear XP formula to an exponential shaped formula curve.
+
+[Back to Top](#wiki-top)
+
+## <a name="mcimport" href="#wiki-mcimport">•</a> mcimport Command
+#### Description:
+Convert between different database and formula types.
+#### Usage:
+`/mcimport`
+#### Aliases:
+`none`   
+#### Permission:
+`mcmmo.commands.mcimport`  
+#### Details: 
+This command can be used to import and generate mod config files from your Cauldron server's startup log. You need to use at least 1.7.x for this to work.
+
+Create a folder called `import` inside `/mcMMO/mods/`. Place your latest Cauldron 1.7+ startup log in this folder and rename it to `import.log`.
+
+__It is worth noting that it's advisable to create a short log by starting and stopping the server once, or by manually editing the log file to only include material mapping in order to speed up the import process.__
+
+When the server is running, use the command `/mcimport`. You will see the import progress in the console, once it is done the files are created in `/mcMMO/mods/output/`.
+
+Any item that wasn't recognised gets placed in a `.unknown.yml` config file, you need to handle these manually.
+
+Now you should have a whole bunch of "empty" mod config files and you just need to fill in the XP gains.
 
 [Back to Top](#wiki-top)
