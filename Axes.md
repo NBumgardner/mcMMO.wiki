@@ -1,7 +1,7 @@
 ##
 <center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
 ---
-**Axes**
+**Axes** is a combat skill, players can use an axe as a weapon. Abilities such as Skull Splitter and Critical Strikes ensure that your trusty axe can obliterate any foe.
 
 ##Active Abilities
 
