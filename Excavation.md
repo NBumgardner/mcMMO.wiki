@@ -56,8 +56,5 @@ There might be more than one drop per one dug block. Occasionally, Treasure Hunt
 *Note: If you are bewildered on why you are getting things not on the list (ie. coal from dirt, cobble from sand etc.), please note that your server owner/admin can configure mcMMO and change Excavations treasures.
 
 ##Trivia
-* After skill level 350, the rate of diamond is 1 in 750 per source code. But very often you will get 1-3 diamonds within the lifespan of a normal diamond shovel. 
 * Giga Drill Breaker is a reference to the anime: "Tengen Toppa Gurren Lagann". 
-* Because of the low probability of getting Treasure when breaking a single block, the experience you get per block does not change much from level 1 to level 1000. You get 40XP at level one and between 50XP and 53.5XP on average at level 1000 for most block types. The odd one out is clay which gives 73.3XP on average at level 1000 because of the high drop rate of string and cobwebs. 
 * Digging up a cake is more rewarding than digging up a diamond, but diamonds are generally higher in demand. 
-* When using a shovel with Efficiency Level 4, you can run and dig. This is a great training method if you have a diamond shovel, and even better with unbreaking so you can dig even longer.
