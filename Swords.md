@@ -4,6 +4,10 @@
 
 **Swords** add abilities which allow you to add bleed effects to your attacks and counter the enemies hits.
 
+## XP Gain
+
+Experience is gained by using a sword in combat.
+
 
 ## Active skills
 
