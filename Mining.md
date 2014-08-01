@@ -7,27 +7,6 @@
 
 XP is gained by breaking stones and ores using a pickaxe.
 
-Experience Table
-<table>
-<tbody>
-<tr><td><em>Block Type</em></td><td><em>XP</em></td></tr>
-<tr><td>Netherrack</td><td>30</td></tr>
-<tr><td>Moss Stone</td><td>30</td></tr>
-<tr><td>Stone</td><td>30</td></tr>
-<tr><td>Sandstone</td><td>30</td></tr>
-<tr><td>Glowstone</td><td>30</td></tr>
-<tr><td>Coal Ore</td><td>100</td></tr>
-<tr><td>Redstone Ore</td><td>150</td></tr>
-<tr><td>End Stone</td><td>150</td></tr>
-<tr><td>Obsidian</td><td>150</td></tr>
-<tr><td>Iron Ore</td><td>250</td></tr>
-<tr><td>Gold Ore</td><td>350</td></tr>
-<tr><td>Lapis Lazuli</td><td>400</td></tr>
-<tr><td>Diamond Ore</td><td>750</td></tr>
-</tbody>
-</table>
-These are the default values, which can be altered in the configuration file.
-
 ## Active Abilities
 
 ### Super Breaker
@@ -62,3 +41,23 @@ Note that normally TNT drops 30% debris. Also, the blast radius of TNT increases
 Each time you level up in mining you get a 0.1% chance of getting 2 drops with every mine of an ore.
 For example, a level 500 miner will have a 50% chance to get a double drop from one ore! Double drops works on all materials that are gathered fastest with a pickaxe. (Stone, Ore, etc)
 
+## Experience Table
+<table>
+<tbody>
+<tr><td><em>Block Type</em></td><td><em>XP</em></td></tr>
+<tr><td>Netherrack</td><td>30</td></tr>
+<tr><td>Moss Stone</td><td>30</td></tr>
+<tr><td>Stone</td><td>30</td></tr>
+<tr><td>Sandstone</td><td>30</td></tr>
+<tr><td>Glowstone</td><td>30</td></tr>
+<tr><td>Coal Ore</td><td>100</td></tr>
+<tr><td>Redstone Ore</td><td>150</td></tr>
+<tr><td>End Stone</td><td>150</td></tr>
+<tr><td>Obsidian</td><td>150</td></tr>
+<tr><td>Iron Ore</td><td>250</td></tr>
+<tr><td>Gold Ore</td><td>350</td></tr>
+<tr><td>Lapis Lazuli</td><td>400</td></tr>
+<tr><td>Diamond Ore</td><td>750</td></tr>
+</tbody>
+</table>
+These are the default values, which can be altered in the configuration file.
