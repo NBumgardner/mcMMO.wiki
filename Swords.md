@@ -1,6 +1,8 @@
-<div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr">
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
 
-The Swords McMMO abilities allow you to add bleed effects to your attacks and counter the enemies hits.
+**Swords** add abilities which allow you to add bleed effects to your attacks and counter the enemies hits.
 
 
 <h2>
