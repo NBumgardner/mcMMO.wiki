@@ -1,5 +1,7 @@
-<div>
-<b>Unarmed</b> is a combat skill; it uses the player's empty hand as a weapon. It includes many perks, such as disarming, deflecting arrows, higher base unarmed attack, and more.
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
+**Unarmed** is a combat skill; it uses the player's empty hand as a weapon. It includes many perks, such as disarming, deflecting arrows, higher base unarmed attack, and more.
 
 
 ## XP Gain
