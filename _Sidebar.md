@@ -6,7 +6,7 @@
 * [[Configuration]]
 * [[Permissions]]
 
-**Skills**
+**[[Skills]]**
 
 * [[Acrobatics]]
 * [[Alchemy]]
