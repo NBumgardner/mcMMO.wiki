@@ -200,7 +200,7 @@ Modify the xp rate or start an event
 `mcmmo.commands.xprate.reset`  
 `mcmmo.commands.xprate.set`    
 #### Details: 
-With this command, you can start an XP rate event. Type `/xprate 2` to multiply XP gained with two. More XP for everyone!
+With this command, you can start an XP rate event. Type `/xprate 2` to multiply all XP gained with two while the XP event is active. More XP for everyone!
 
 [Back to Top](#wiki-top)
 
