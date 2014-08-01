@@ -1,8 +1,14 @@
+##
+<center>![mcMMO Banner](http://i.imgur.com/1tX0i.png)</center>
+---
+**Fishing** is a skill that enhances fishing in Minecraft. Fishing skills are all passive.
+
  "It's more than a challenge to make Fishing rewarding and interesting enough to spend time on, so what we've done is gone the traditional RPG route. When you fish you will have a chance to find treasure. Among this treasure you can find magic items. You will find better items as your skill progresses and the chance of finding magic items will also increase." - mcMMO Team.
 
 At skill level 150+ you will be able to hook items off of mobs, allowing an easier way to farm certain mob items. For example, if you desperately need eggs you can simply use the fishing rod to obtain the item by casting your line into a chicken.
 
-Fishing skills are all passive.
+## XP Gain
+Experienced is gained by catching fish or treasures with a fishing rod, or by shaking items off of monsters and animals.
 
 ## Passive Abilities
 
