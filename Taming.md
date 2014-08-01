@@ -3,6 +3,11 @@
 ---
 **Taming** allows you to summon, examine and use pets as effective support in combat.
 
+## XP Gain
+
+Experience is gained whenever one of your wolves damages an enemy.
+
+
 ##Active Abilities
 
 ###Call of the Wild
