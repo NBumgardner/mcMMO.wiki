@@ -3,6 +3,10 @@
 ---
 **Axes** is a combat skill, players can use an axe as a weapon. Abilities such as Skull Splitter and Critical Strikes ensure that your trusty axe can obliterate any foe.
 
+## XP Gain
+
+Experience is gained by using an Axe in combat.
+
 ##Active Abilities
 
 ###Skull Splitter
