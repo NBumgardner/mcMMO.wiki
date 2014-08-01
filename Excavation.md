@@ -3,6 +3,10 @@
 ---
 **Excavation** in mcMMO provides a passive ability to dig more blocks and find treasures buried beneath the earth. What you find is based on your skill level and the type of material you are excavating.
 
+## XP Gain
+
+Experience is gained by using a shovel to break dirt, grass, sand and clay.
+
 ## Active Abilities
 
 ###Giga Drill Breaker 
