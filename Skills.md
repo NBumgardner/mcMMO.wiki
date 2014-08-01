@@ -5,8 +5,6 @@ mcMMO's main function is to incorporate an RPG-like skill system that players wi
 
 Find out more about these skills here:
 
-
-
 ## Parent skills:
 
 | Gathering                   | Combat              | Miscellaneous             |
@@ -14,7 +12,7 @@ Find out more about these skills here:
 | ![](http://imgur.com/cuoRkEx.png)<br></br>[[Mining|mining]] | ![](http://imgur.com/8RB2LdV.png)<br></br>[[Unarmed|unarmed]] | ![](http://imgur.com/VGcto0D.png)<br></br>[[Repair|repair]]         |
 | ![](http://imgur.com/KS3dnHv.png)<br></br>[[Woodcutting|woodcutting]] | ![](http://imgur.com/TeycA2o.png)<br></br>[[Archery|archery]] | ![](http://imgur.com/hJVYxMR.png)<br></br>[[Acrobatics|acrobatics]] |
 | ![](http://imgur.com/fSzEpr9.png)<br></br>[[Herbalism|herbalism]]     | ![](http://imgur.com/lPJC3OL.png)<br></br>[[Swords|swords]]   | [[Alchemy|alchemy]]       |
-| [[Fishing|fishing]]         | ![](http://imgur.com/XIKIRYh.png)<br></br>[[Axes|axes]]       |                           |
+| ![](http://imgur.com/kBNwhVn)<br></br>[[Fishing|fishing]]         | ![](http://imgur.com/XIKIRYh.png)<br></br>[[Axes|axes]]       |                           |
 | ![](http://imgur.com/9r2lvVG.png)<br></br>[[Excavation|excavation]]   | ![](http://imgur.com/sLNbqq9.png)<br></br>[[Taming|taming]]   |                           |
 
 
