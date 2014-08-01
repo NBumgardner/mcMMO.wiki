@@ -5,47 +5,27 @@
 **Swords** add abilities which allow you to add bleed effects to your attacks and counter the enemies hits.
 
 
-<h2>
-<span class="mw-headline" id="Active_skills">Active skills</span>
-</h2>
-<h3>
-<span class="mw-headline" id="Serrated_Strikes">Serrated Strikes</span>
-</h3>
-<p>Activated by right-clicking while holding a sword then slashing a mob or player. Deals +25% damage and apply Bleed+ to enemies within a small radius of your target. Bleed+ will last 5 ticks regardless of level.
-</p>
-<p>With Serrated Strikes active, any person hit by the AoE Bleed will bleed for 150% the normal duration, 9 ticks or 4 and 1/2 hearts.
-</p>
-<p>Number of enemies you can apply Bleed+ to will depend on the Sword material. Hi
-</p>
-<h2>
-<span class="mw-headline" id="Passive_skills">Passive skills</span>
-</h2>
-<h3>
-<span class="mw-headline" id="Bleed">Bleed</span>
-</h3>
-<p>
+## Active skills
 
-- 
+### Serrated Strikes   
+Activated by right-clicking while holding a sword then slashing a mob or player. Deals +25% damage and apply Bleed+ to enemies within a small radius of your target. Bleed+ will last 5 ticks regardless of level.  
+With Serrated Strikes active, any person hit by the AoE Bleed will bleed for 150% the normal duration, 9 ticks or 4 and 1/2 hearts.  
+Number of enemies you can apply Bleed+ to will depend on the Sword material.  
 
-<i>
+## Passive skills  
 
-Stop it ... youre getting 
+### Bleed  
+Causes enemies to take damage every two seconds. If you apply bleed to a mob, it will bleed until the effect wears off or death, whichever comes first. The duration of the bleed is increased by your sword skill.
 
-<b>blood all over my new cape!</b>
-</i>
-</p>
-<p>Causes enemies to take damage every two seconds. If you apply bleed to a mob, it will bleed until the effect wears off or death, whichever comes first. The duration of the bleed is increased by your sword skill.
-</p>
-<p>At level 1000, Bleed will last for 6 ticks damaging 1/2 heart per second, for a total of 3 hearts. The chance to apply bleed is 0.1% for every skill level in Swords, with a max cap of 75% at level 750.
-</p>
-<p>Bleed normally lasts for two seconds, however if your Swords skill is above 750 it will last for one tick longer than normal.
-</p>
-<p>
+At level 1000, Bleed will last for 6 ticks damaging 1/2 heart per second, for a total of 3 hearts. The chance to apply bleed is 0.1% for every skill level in Swords, with a max cap of 75% at level 750.
+
+Bleed normally lasts for two seconds, however if your Swords skill is above 750 it will last for one tick longer than normal.
 
 Bleeds can have their duration increased if another Bleed is applied.
 
 <i> (e.g. if the player has Bleed with 3 ticks remaining and another 3-ticks Bleed was applied, Bleed will last for 6 ticks in total.)</i>
-</p>
+
+
 <table class="wikitable" style="text-align: center;">
 <tbody>
 <tr>
@@ -95,38 +75,17 @@ Bleeds can have their duration increased if another Bleed is applied.
 <p>
 <br>
 </p>
-<h3>
-<span class="mw-headline" id="Counter_Attack">Counter Attack</span>
-</h3>
-<p>
 
--
 
-<i>Stop hurting yourself</i>
-
--              
+### Counter Attack     
 A counter attack takes the damage done to you, and returns half to the attacking person or mob. It will not work if you have half a heart remaining. The chance to perform a counter attack depends on your Swords level, and increases by 0.05 per level.
 
-
-</p>
-<p>Counter attack will not work on projectiles (Ranged Weaponary, Arrows, Ghast's Fireballs etc.).
-</p>
-<p>
-<br>
-
+Counter attack will not work on projectiles (Ranged Weaponary, Arrows, Ghast's Fireballs etc.).
 
 The Max Counter Attack Percentage is 30%
 
+## Trivia  
 
-</p>
-<p>
-<br>
-</p>
-
-<h2>
-<span class="mw-headline" id="Trivia">Trivia</span>
-</h2>
-<ul>
 <li>Bleed no longer ignores armour and is affected by the protection enchantments of armour. Meaning if your foe is using protection IV armour the bleed will do no real addition damage to him.
 </li>
 <li>Counter attacks ignore other player's armour.
