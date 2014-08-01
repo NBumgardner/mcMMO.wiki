@@ -4,6 +4,9 @@
 
 Herbalism provides a series of benefits tied to food items in the minecraft universe, including improved healing from some food, extra effects on seeds, and improved harvesting on every kind of plant, including mushrooms.
 
+## XP Gain
+Experienced is gained by harvesting crops, picking up flowers or plants.
+
 ## Active Abilities
 
 ### Green Terra
@@ -98,9 +101,7 @@ _Flower pots_ break **Emeralds**, **Diamonds**, or **Gold Nuggets**.
 
 You have a 1% chance at level 100 for this drop to occur every time this block is broken, The chance goes up by 1% every 100 levels, so at level 1000% you'd have a 10% chance for the drop to occur.
 
----
-
-**Experience Table**
+## Experience Table
 This chart details the amount of experience gained from harvesting the respective crops.
 <table>
 <tbody>
