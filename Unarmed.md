@@ -4,7 +4,7 @@
 
 ## XP Gain
 
-XP is gained by hitting mobs with empty hands.
+Experience is gained by using your bare hands in combat. (E.g. fighting with empty hands)
 
 ##Active Skills
 
