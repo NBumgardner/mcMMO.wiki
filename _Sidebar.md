@@ -29,6 +29,7 @@
 
 **Other**
 
+* [[Diminished Returns|Diminished-Returns]]
 * [[Party]]
 * [[Chimaera Wing|Chimaera-Wing]]
 * [[Hardcore]]
