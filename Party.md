@@ -49,7 +49,12 @@ If you want to send just one quick message to your party, but don't feel like to
 allows party members to teleport to other party members.
 
 ###<a name="ally" href="#wiki-ally"></a>Alliance
-allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
+Allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
+Form an alliance by typing `/party alliance invite <leader-name>`, the party leader will receive a request to form an alliance with you. He will then have to confirm this by using `/party alliance accept`
+
+Use `/party alliance` to check your alliance status.  
+
+In case you want to disband your alliance, use `/party alliance disband`
 
 ###<a name="itemshare" href="#wiki-itemshare"></a>Item Sharing  
 Party item sharing has two different modes that the party leader can choose between. Random and Equal.
