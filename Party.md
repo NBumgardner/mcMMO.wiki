@@ -46,7 +46,15 @@ The party leaders name will be displayed in gold, to make it easy to distinguish
 If you want to send just one quick message to your party, but don't feel like toggling party chat on and off again, you can use `/party chat <message>` or `/pc <message>`. This will not toggle party chat on, it will only send that one message to your party. After it is send, chat is handled normally again.
 
 ###<a name="ptp" href="#wiki-ptp"></a>Party Teleport
-allows party members to teleport to other party members.
+Party teleportation is a great way to allow teleports to your party members. You can use `/ptp <name>` OR `/party teleport <name>` to request a teleport to the target player. The target player will have to type  `/ptp accept` OR `/party teleport accept` in order to accept this request.
+
+NOTE: `/ptp` is the same command as `/party teleport`, only shorter and faster to use.
+
+If you don't mind that your party members can teleport to you, you can disable the teleport request by using `/ptp acceptany`. When the teleport requests are disabled, the teleport process will commence immediately, because requests get accepted automatically. It is also possible that the server is configured in a way that player will not have to request and confirm teleports.
+
+When you want to stop other players from teleporting to you, or sending you requests to do so; you can disable party teleporting to you by using `/ptp toggle`. This will disable party teleportation for you.
+
+Players will not be able to teleport when they have been hurt recently, or if they have just respawned.
 
 ###<a name="ally" href="#wiki-ally"></a>Alliance
 Allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
