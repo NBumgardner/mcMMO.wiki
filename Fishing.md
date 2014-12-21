@@ -235,6 +235,10 @@ The below chart shows drops at Fishing level 150:
     <td>100% Raw Porkchop</td>
   </tr>
   <tr>
+    <td>Player</td>
+    <td>**OPTIONAL** 2% Player Skull, Chance to shake item from inventory</td>
+  </tr>
+  <tr>
     <td>Sheep</td>
     <td>100% Wool (1-6)</td>
   </tr>
