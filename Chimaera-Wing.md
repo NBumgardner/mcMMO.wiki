@@ -6,7 +6,7 @@
 **Chimaera Wings** allow you to teleport back to your bed, or if there's no bed found, to the spawn point.
 
 ###Craft
-![Crafting Recipe](/images/chimaerawing_recipe_animated.gif)  
+![Crafting Recipe](http://i.imgur.com/pvXWFyz.gif)  
 Players can craft a Chimaera Wing using 5 feather in a shapeless recipe.
 
 ###Teleport
