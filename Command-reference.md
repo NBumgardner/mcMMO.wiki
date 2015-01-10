@@ -322,7 +322,7 @@ This command can be used to convert a flatfile database to MySQL, or the other w
 
 ## <a name="mcimport" href="#wiki-mcimport">•</a> mcimport Command
 #### Description:
-Convert between different database and formula types.
+Automagically generate mod config files, ready to be filled in.
 #### Usage:
 `/mcimport`
 #### Aliases:
