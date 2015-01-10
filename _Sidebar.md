@@ -4,6 +4,7 @@
 * [[Start]]
 * [[FAQ|Frequently-asked-questions]]
 * [[Configuration]]
+* [[Commands|Command-reference]]
 * [[Permissions]]
 
 **[[Skills]]**
