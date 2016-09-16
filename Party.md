@@ -8,7 +8,7 @@ A mcMMO party can have the following features:
 * **Party teleport** - allows party members to teleport to other party members.
 * **Alliances** - allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
 * **Item Sharing** - Picked up items are distributed between the nearby party members.
-* **Xp Sharing** - Earned experience is shared with nearby party members.
+* **XP Sharing** - Earned experience is shared with nearby party members.
 
 A party can earn experience and level up, just like a player. Leveling up your party is really easy, every time a party member earns XP for him-/herself - the party earns XP as well. Depending on the server configuration, this only happens when other party members are nearby. The amount of XP needed to reach the next level is calculated with the exact same formula as the one used for a player, only it is multiplied by the amount of party members, plus 3 (configurable).
 
@@ -39,9 +39,9 @@ Now that you've joined a party, you can check the party's status with: `/party`.
 If you want to leave a party, use: `/party leave` or `/party quit` or `/party q`. If you were the party leader, leadership will be automatically transferred to another online party member.
 
 ###<a name="chat" href="#wiki-chat"></a>Party Chat
-The party chat feature allows party members to chat with each other. There are a few was to use this feature. You can toggle party chat on by using `/party chat` or `/pc`. All messages send in chat will be send to the party members while it's toggled on.
+The party chat feature allows party members to chat with each other. There are a few ways to use this feature. You can toggle party chat on by using `/party chat` or `/pc`. All messages sent in chat will be sent to the party members while it's toggled on.
 
-The party leaders name will be displayed in gold, to make it easy to distinguish.
+The party leader's name will be displayed in gold, to make it easy to distinguish.
 
 If you want to send just one quick message to your party, but don't feel like toggling party chat on and off again, you can use `/party chat <message>` or `/pc <message>`. This will not toggle party chat on, it will only send that one message to your party. After it is send, chat is handled normally again.
 
@@ -58,14 +58,14 @@ Players will not be able to teleport when they have been hurt recently, or if th
 
 ###<a name="ally" href="#wiki-ally"></a>Alliance
 Allows two parties to team up. Allies will have shared party chat and PVP is disabled between them.
-Form an alliance by typing `/party alliance invite <leader-name>`, the party leader will receive a request to form an alliance with you. He will then have to confirm this by using `/party alliance accept`
+Form an alliance by typing `/party alliance invite <leader-name>`, the party leader will receive a request to form an alliance with you. He will then have to confirm this by using `/party alliance accept`.
 
 Use `/party alliance` to check your alliance status.  
 
-In case you want to disband your alliance, use `/party alliance disband`
+In case you want to disband your alliance, use `/party alliance disband`.
 
 ###<a name="itemshare" href="#wiki-itemshare"></a>Item Sharing  
-Party item sharing has two different modes that the party leader can choose between. Random and Equal.
+Party item sharing has two different modes that the party leader can choose between: Random and Equal.
 
 #####Random
 With the random item share mode, all the near party members will have the same random chance of receiving the item, regardless of the values of the item.
@@ -73,7 +73,7 @@ With the random item share mode, all the near party members will have the same r
 Use `/party itemshare random` to activate.  
 
 #####Equal
-With the Equal item share mode, the chance of receiving an item is determined by it's value and how many valuable items a player has received.
+With the Equal item share mode, the chance of receiving an item is determined by its value and how many valuable items a player has received.
 If Player A receives the first diamond, Player B will have more chance to receive the second diamond. Resulting in equally shared items by rarity.   
 
 Use `/party itemshare equal` to activate.  
@@ -105,11 +105,11 @@ While XP sharing is enabled, a share bonus will get added to the shared XP.
 _Commands described here are limited to the party leader._
 
 As the party leader, you have a couple of tools at your disposal to manage your party.
-First off, to control who can join your party you can lock or unlock your party. `/party lock` and `/party unlock`. By locking your party, other players can only join the party if their are either invited by the party leader or if they know the party password.
+First off, to control who can join your party you can lock or unlock your party: `/party lock` and `/party unlock`. By locking your party, other players can only join the party if they're are either invited by the party leader or if they know the party password.
 
 If you don't want to be bothered inviting your friends to your locked party, set a party password with `/party password <password>`. Now other players can join any of the party's members by typing `/party join <player-name> <password>`.
 
-As the party leader, you can enable/disable item and XP sharing. How these two features work is described here and here respectively.
+As the party leader, you can enable/disable item and XP sharing. How these two features work is described above.
 
 Another party command which only the party leader can use is `/party rename <new-party-name>`, use this command to rename your party.
 
